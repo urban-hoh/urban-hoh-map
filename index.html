@@ -35,15 +35,15 @@
   .chip select{border:0;background:transparent;font:inherit;font-weight:700;outline:none;cursor:pointer}
   /* 사진 카드 마커 */
   .pin-card{background:transparent;border:0}
-  .card{position:relative;width:104px;border-radius:10px;overflow:hidden;background:#fff;
+  .card{position:relative;margin:0 auto;width:104px;height:72px;border-radius:10px;overflow:hidden;background:#fff;
     border:3px solid #999;box-shadow:0 3px 10px rgba(0,0,0,.35);cursor:pointer}
-  .card img{display:block;width:100%;height:66px;object-fit:cover}
-  .card .ph{height:66px;display:flex;align-items:center;justify-content:center;color:#fff;
+  .card img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+  .card .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;
     font-weight:800;font-size:13px;padding:4px;text-align:center}
-  .card .label{position:absolute;left:0;right:0;bottom:0;padding:12px 6px 4px;color:#fff;font-size:12px;
+  .card .label{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:12px 6px 4px;color:#fff;font-size:12px;
     font-weight:800;line-height:1.2;text-shadow:0 1px 3px rgba(0,0,0,.8);
     background:linear-gradient(180deg,transparent,rgba(0,0,0,.72));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .card .badge{position:absolute;top:4px;right:4px;background:rgba(255,255,255,.95);color:#222;
+  .card .badge{position:absolute;top:4px;right:4px;z-index:3;background:rgba(255,255,255,.95);color:#222;
     font-size:11px;font-weight:800;border-radius:999px;padding:1px 7px;box-shadow:0 1px 4px rgba(0,0,0,.3)}
   .dot-marker{border-radius:50%;border:2px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.4)}
   /* 하단 바 / 시트 */
@@ -70,7 +70,7 @@
   .record a{color:#2a72bd;font-weight:800;font-size:13px;text-decoration:none}
   .empty{color:#8a97a5;padding:18px 0;text-align:center}
   .leaflet-control-zoom{margin-top:118px!important}
-  @media(max-width:560px){.count{display:none}.logo{font-size:16px}.card{width:92px}.card img,.card .ph{height:58px}}
+  @media(max-width:560px){.count{display:none}.logo{font-size:16px}.card{width:92px;height:64px}}
 </style>
 </head>
 <body>
@@ -205,6 +205,9 @@
     state.cardMode=cardMode;
     var total=state.places.reduce(function(n,p){return n+p.records.length;},0)+state.unmapped.length;
     els.count.textContent="답사지 "+vis.length+"곳 · 기록 "+total+"건";
+    var q=els.search.value.trim().toLowerCase();
+    els.unmappedCount.textContent=state.unmapped.filter(function(r){
+      return recordMatches(r,q,state.year); }).length;
   }
 
   function recordHtml(r){
@@ -282,7 +285,6 @@
     .then(function(res){ if(!res.ok) throw new Error("data.json "+res.status); return res.json(); })
     .then(function(data){
       state.places=data.places||[]; state.unmapped=data.unmapped||[];
-      els.unmappedCount.textContent=state.unmapped.length;
       state.places.forEach(function(p){
         var m=L.marker([p.lat,p.lng],{icon:dotIcon(p),title:p.name});
         m.on("click",function(){ showDetail(p); });
