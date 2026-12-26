@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>urban_hoh map 지도 스타일 미리보기</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+body{font-family:system-ui,sans-serif;margin:16px;background:#f6f4ef;color:#222}
+h1{font-size:20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:#fff;border-radius:12px;padding:12px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.map{height:320px;border-radius:8px}
+h2{font-size:16px;margin:4px 0}p{font-size:13px;color:#555;margin:4px 0 8px}
+</style></head><body>
+<h1>지도 스타일 미리보기 — 서울·성남 일대</h1>
+<p>마음에 드는 번호를 골라주세요. 각 지도는 확대·이동할 수 있어요.</p>
+<div class="grid" id="grid"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+var styles=[
+ {n:"1. 현재 스타일 (Esri 거리지도)",d:"영어 지명, 도로·건물까지 자세함. 정보량이 많은 편.",
+  layers:[["https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}","Tiles © Esri"]]},
+ {n:"2. 미니멀 회색 (Esri Light Gray)",d:"영어 지명, 연한 회색 배경이라 색상 핀이 가장 잘 돋보임.",
+  layers:[["https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}","Tiles © Esri"],
+          ["https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",""]]},
+ {n:"3. 위성사진 + 지명",d:"실제 지형·건물이 보이는 위성영상 위에 영어 지명. 답사 현장감이 강함.",
+  layers:[["https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}","Tiles © Esri"],
+          ["https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",""]]},
+ {n:"4. 한국어 지도 (브이월드)",d:"국내 지명이 한국어로 표시. 해외 지역은 표시가 약할 수 있음.",
+  layers:[["https://xdworld.vworld.kr/2d/Base/service/{z}/{x}/{y}.png","© VWorld"]]},
+ {n:"5. 오픈스트리트맵 기본",d:"현지 언어 지명(국내=한국어, 일본=일본어). 건물·골목까지 가장 자세함.",
+  layers:[["https://tile.openstreetmap.org/{z}/{x}/{y}.png","© OpenStreetMap contributors"]]},
+ {n:"6. 지형도 (OpenTopoMap)",d:"등고선·지형 음영이 보이는 지도. 수변·지형 맥락을 읽기 좋음.",
+  layers:[["https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png","© OpenTopoMap (CC-BY-SA)"]]}
+];
+var grid=document.getElementById("grid");
+styles.forEach(function(s,i){
+ var card=document.createElement("div");card.className="card";
+ card.innerHTML="<h2>"+s.n+"</h2><p>"+s.d+"</p><div class='map' id='m"+i+"'></div>";
+ grid.appendChild(card);
+ var map=L.map("m"+i).setView([37.45,127.05],11);
+ s.layers.forEach(function(l){L.tileLayer(l[0],{maxZoom:19,attribution:l[1]}).addTo(map);});
+ [[37.5665,126.978,"서울"],[37.42,127.13,"성남"],[37.2636,127.0286,"수원"]].forEach(function(p){
+   L.circleMarker([p[0],p[1]],{radius:8,color:"#fff",weight:2,fillColor:"#2e7d5b",fillOpacity:.95}).addTo(map).bindTooltip(p[2]);
+ });
+});
+</script></body></html>
