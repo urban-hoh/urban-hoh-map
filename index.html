@@ -113,10 +113,16 @@
 
   var map = L.map("map",{zoomControl:true,maxZoom:21,zoomSnap:0.5,wheelPxPerZoomLevel:90}).setView([36.6,127.9],6);
   var basemaps={
-    "일반 지도":L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",{
-      maxZoom:21,maxNativeZoom:19,
+    "일반 지도":L.layerGroup([
+      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",{
+      maxZoom:13,
       attribution:'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012'
-    }),
+      }),
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{
+        minZoom:14,maxZoom:21,maxNativeZoom:19,
+        attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+      })
+    ]),
     "위성 지도":L.layerGroup([
       L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{
         maxZoom:21,maxNativeZoom:18,
