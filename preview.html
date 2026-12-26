@@ -9,37 +9,68 @@ h1{font-size:20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minma
 .card{background:#fff;border-radius:12px;padding:12px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
 .map{height:320px;border-radius:8px}
 h2{font-size:16px;margin:4px 0}p{font-size:13px;color:#555;margin:4px 0 8px}
+.group{grid-column:1/-1;font-size:17px;margin:14px 0 0;color:#1644D6}
 </style></head><body>
 <h1>지도 스타일 미리보기 — 서울·성남 일대</h1>
-<p>마음에 드는 번호를 골라주세요. 각 지도는 확대·이동할 수 있어요.</p>
+<p>API 키 없이 쓸 수 있는 배경 지도 14종입니다. 마음에 드는 번호를 골라주세요. 각 지도는 확대·이동할 수 있어요.</p>
 <div class="grid" id="grid"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
+var ESRI="https://server.arcgisonline.com/ArcGIS/rest/services/";
 var styles=[
- {n:"1. 현재 스타일 (Esri 거리지도)",d:"영어 지명, 도로·건물까지 자세함. 정보량이 많은 편.",
-  layers:[["https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}","Tiles © Esri"]]},
- {n:"2. 미니멀 회색 (Esri Light Gray)",d:"영어 지명, 연한 회색 배경이라 색상 핀이 가장 잘 돋보임.",
-  layers:[["https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}","Tiles © Esri"],
-          ["https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",""]]},
- {n:"3. 위성사진 + 지명",d:"실제 지형·건물이 보이는 위성영상 위에 영어 지명. 답사 현장감이 강함.",
-  layers:[["https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}","Tiles © Esri"],
-          ["https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",""]]},
- {n:"4. 한국어 지도 (브이월드)",d:"국내 지명이 한국어로 표시. 해외 지역은 표시가 약할 수 있음.",
-  layers:[["https://xdworld.vworld.kr/2d/Base/service/{z}/{x}/{y}.png","© VWorld"]]},
- {n:"5. 오픈스트리트맵 기본",d:"현지 언어 지명(국내=한국어, 일본=일본어). 건물·골목까지 가장 자세함.",
+ {g:"오픈스트리트맵 계열 (현지 언어 지명)"},
+ {n:"1. 오픈스트리트맵 기본",d:"현지 언어(국내=한국어, 일본=일본어). 건물·골목까지 가장 자세해 답사지 맥락 파악에 좋음.",
   layers:[["https://tile.openstreetmap.org/{z}/{x}/{y}.png","© OpenStreetMap contributors"]]},
- {n:"6. 지형도 (OpenTopoMap)",d:"등고선·지형 음영이 보이는 지도. 수변·지형 맥락을 읽기 좋음.",
-  layers:[["https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png","© OpenTopoMap (CC-BY-SA)"]]}
+ {n:"2. OSM HOT (인도주의)",d:"현지 언어, 대비가 강하고 건물·시설이 또렷함. 사진 카드와 함께 봐도 지도가 묻히지 않음.",
+  layers:[["https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png","© OpenStreetMap contributors, Tiles style by Humanitarian OpenStreetMap Team"]]},
+ {n:"3. CyclOSM (자전거·교통)",d:"현지 언어, 자전거도로·대중교통·등고선이 강조됨. TOD·교통 답사에 어울림.",
+  layers:[["https://{s}.tile-cyclosm.openstreetmap.fr/cyclosm/{z}/{x}/{y}.png","© OpenStreetMap contributors, CyclOSM"]]},
+ {n:"4. 철도지도 (OSM + OpenRailwayMap)",d:"현지 언어 기본지도 위에 철도 노선·역을 겹쳐 표시. 역세권·TOD 기록용으로 특화.",
+  layers:[["https://tile.openstreetmap.org/{z}/{x}/{y}.png","© OpenStreetMap contributors"],
+          ["https://{s}.tiles.openrailwaymap.org/standard/{z}/{x}/{y}.png","© OpenRailwayMap"]]},
+ {n:"5. OSM 독일식",d:"현지 언어, 차분한 색감에 지명 표기가 깔끔함. 기본 OSM보다 부드러운 인상.",
+  layers:[["https://tile.openstreetmap.de/{z}/{x}/{y}.png","© OpenStreetMap contributors"]]},
+ {g:"지형·자연 계열"},
+ {n:"6. OpenTopoMap 지형도",d:"현지 언어, 등고선·지형 음영 표시. 수변·지형 맥락을 읽기 좋음.",
+  layers:[["https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png","© OpenStreetMap contributors, SRTM | © OpenTopoMap (CC-BY-SA)"]]},
+ {n:"7. Esri 지형도 (World Topo)",d:"영어 지명, 지형 음영과 도로가 균형 있게 표시되는 범용 지형도.",
+  layers:[[ESRI+"World_Topo_Map/MapServer/tile/{z}/{y}/{x}","Tiles © Esri"]]},
+ {n:"8. Esri 내셔널지오그래픽",d:"영어 지명, 내셔널지오그래픽 특유의 따뜻한 지형 표현. 아틀라스 같은 분위기.",
+  layers:[[ESRI+"NatGeo_World_Map/MapServer/tile/{z}/{y}/{x}","Tiles © Esri, National Geographic"]]},
+ {n:"9. Esri 해양지도",d:"영어 지명, 바다·해안·수심이 강조됨. 수변도시·항만 답사에 어울림.",
+  layers:[[ESRI+"Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}","Tiles © Esri"],
+          [ESRI+"Ocean/World_Ocean_Reference/MapServer/tile/{z}/{y}/{x}",""]]},
+ {n:"10. Esri 물리지도",d:"영어 지명, 지형 기복만 보여주는 자연 지리 지도. 도시보다 땅의 형태가 주인공.",
+  layers:[[ESRI+"World_Physical_Map/MapServer/tile/{z}/{y}/{x}","Tiles © Esri"]]},
+ {g:"Esri 도시·미니멀 계열 (영어 지명)"},
+ {n:"11. Esri 거리지도 (현재 적용 중)",d:"영어 지명, 도로·건물까지 자세함. 정보량이 많은 편.",
+  layers:[[ESRI+"World_Street_Map/MapServer/tile/{z}/{y}/{x}","Tiles © Esri"]]},
+ {n:"12. Esri 미니멀 회색",d:"영어 지명, 연한 회색 배경이라 색상 핀·사진 카드가 가장 잘 돋보임.",
+  layers:[[ESRI+"Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}","Tiles © Esri"],
+          [ESRI+"Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",""]]},
+ {n:"13. Esri 다크 그레이",d:"영어 지명, 어두운 배경의 다크 모드 지도. 사진 카드가 강하게 떠 보임.",
+  layers:[[ESRI+"Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}","Tiles © Esri"],
+          [ESRI+"Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",""]]},
+ {g:"위성사진"},
+ {n:"14. Esri 위성사진 + 지명",d:"실제 지형·건물이 보이는 위성영상 위에 영어 지명. 답사 현장감이 가장 강함.",
+  layers:[[ESRI+"World_Imagery/MapServer/tile/{z}/{y}/{x}","Tiles © Esri"],
+          [ESRI+"Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",""]]}
 ];
 var grid=document.getElementById("grid");
-styles.forEach(function(s,i){
+var idx=0;
+styles.forEach(function(s){
+ if(s.g){
+  var h=document.createElement("h2");h.className="group";h.textContent=s.g;
+  grid.appendChild(h);return;
+ }
  var card=document.createElement("div");card.className="card";
- card.innerHTML="<h2>"+s.n+"</h2><p>"+s.d+"</p><div class='map' id='m"+i+"'></div>";
+ card.innerHTML="<h2>"+s.n+"</h2><p>"+s.d+"</p><div class='map' id='m"+idx+"'></div>";
  grid.appendChild(card);
- var map=L.map("m"+i).setView([37.45,127.05],11);
+ var map=L.map("m"+idx).setView([37.45,127.05],11);
  s.layers.forEach(function(l){L.tileLayer(l[0],{maxZoom:19,attribution:l[1]}).addTo(map);});
  [[37.5665,126.978,"서울"],[37.42,127.13,"성남"],[37.2636,127.0286,"수원"]].forEach(function(p){
    L.circleMarker([p[0],p[1]],{radius:8,color:"#fff",weight:2,fillColor:"#2e7d5b",fillOpacity:.95}).addTo(map).bindTooltip(p[2]);
  });
+ idx++;
 });
 </script></body></html>
