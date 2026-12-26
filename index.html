@@ -111,9 +111,9 @@
   function latestRec(p){ return p.records.slice().sort(function(a,b){return b.date<a.date?-1:1;})[0]; }
 
   var map = L.map("map",{zoomControl:true}).setView([36.6,127.9],6);
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",{
     maxZoom:19,
-    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    attribution:'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012'
   }).addTo(map);
 
   var state={places:[],unmapped:[],themes:new Set(),region:"",year:"",markers:{},cardMode:null,thumbs:{}};
