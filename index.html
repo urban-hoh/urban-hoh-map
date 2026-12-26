@@ -70,6 +70,7 @@
   .record a{color:#2a72bd;font-weight:800;font-size:13px;text-decoration:none}
   .empty{color:#8a97a5;padding:18px 0;text-align:center}
   .leaflet-control-zoom{margin-top:118px!important}
+  .leaflet-control-layers{margin-top:118px!important;border-radius:10px!important;box-shadow:0 1px 5px rgba(0,0,0,.25)!important;font-size:14px}
   @media(max-width:560px){.count{display:none}.logo{font-size:16px}.card{width:92px;height:64px}}
 </style>
 </head>
@@ -111,10 +112,22 @@
   function latestRec(p){ return p.records.slice().sort(function(a,b){return b.date<a.date?-1:1;})[0]; }
 
   var map = L.map("map",{zoomControl:true}).setView([36.6,127.9],6);
-  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",{
-    maxZoom:19,
-    attribution:'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012'
-  }).addTo(map);
+  var basemaps={
+    "Esri 거리지도":L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",{
+      maxZoom:19,
+      attribution:'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012'
+    }),
+    "오픈스트리트맵":L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{
+      maxZoom:19,
+      attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }),
+    "CyclOSM (교통)":L.tileLayer("https://{s}.tile-cyclosm.openstreetmap.fr/cyclosm/{z}/{x}/{y}.png",{
+      maxZoom:20,subdomains:"abc",
+      attribution:'<a href="https://www.cyclosm.org">CyclOSM</a> | &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    })
+  };
+  basemaps["Esri 거리지도"].addTo(map);
+  L.control.layers(basemaps,null,{position:"topright",collapsed:true}).addTo(map);
 
   var state={places:[],unmapped:[],themes:new Set(),region:"",year:"",markers:{},cardMode:null,thumbs:{}};
 
