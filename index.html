@@ -111,23 +111,23 @@
   function yearOf(d){ return String(d||"").slice(0,4); }
   function latestRec(p){ return p.records.slice().sort(function(a,b){return b.date<a.date?-1:1;})[0]; }
 
-  var map = L.map("map",{zoomControl:true}).setView([36.6,127.9],6);
+  var map = L.map("map",{zoomControl:true,maxZoom:21,zoomSnap:0.5,wheelPxPerZoomLevel:90}).setView([36.6,127.9],6);
   var basemaps={
     "일반 지도":L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",{
-      maxZoom:19,
+      maxZoom:21,maxNativeZoom:19,
       attribution:'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012'
     }),
     "위성 지도":L.layerGroup([
       L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{
-        maxZoom:19,
+        maxZoom:21,maxNativeZoom:18,
         attribution:'Tiles &copy; Esri &mdash; Source: Esri, i-cubed, USDA, USGS, AEX, GeoEye, Getmapping, Aerogrid, IGN, IGP, UPR-EGP, and the GIS User Community'
       }),
       L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{
-        maxZoom:19
+        maxZoom:21,maxNativeZoom:18
       })
     ]),
     "교통 지도":L.tileLayer("https://{s}.tile-cyclosm.openstreetmap.fr/cyclosm/{z}/{x}/{y}.png",{
-      maxZoom:20,subdomains:"abc",
+      maxZoom:21,maxNativeZoom:20,subdomains:"abc",
       attribution:'<a href="https://www.cyclosm.org">CyclOSM</a> | &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
     })
   };
