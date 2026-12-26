@@ -38,20 +38,20 @@
    "name": "공릉천",
    "locality": "경기도 고양시",
    "region": "수도권",
-   "theme": "수변",
+   "theme": "수변도시",
    "lat": 37.65023919,
    "lng": 126.87240159,
    "records": [
     {
      "date": "2022-02-03",
-     "category": "수변",
+     "category": "수변도시",
      "summary": "공릉천 일대 마을 안전 활동을 돕는 방범대 앱을 직접 만들어 본 과정.",
      "url": "https://www.instagram.com/p/CZeu5HchOjK/",
      "image": "thumbs/CZeu5HchOjK.jpg"
     },
     {
      "date": "2022-02-01",
-     "category": "수변",
+     "category": "수변도시",
      "summary": "공릉천의 가치를 알리고 보전을 촉구하는 카드뉴스 캠페인 활동 기록.",
      "url": "https://www.instagram.com/p/CZb-DrkFbH0/",
      "image": "thumbs/CZb-DrkFbH0.jpg"
@@ -99,13 +99,13 @@
    "name": "반포대교·잠수교",
    "locality": "서울특별시",
    "region": "수도권",
-   "theme": "수변",
+   "theme": "수변도시",
    "lat": 37.50605242,
    "lng": 127.00338704,
    "records": [
     {
      "date": "2023-04-01",
-     "category": "수변",
+     "category": "수변도시",
      "summary": "한강의 반포대교와 잠수교를 담은 짧은 수변 답사 기록.",
      "url": "https://www.instagram.com/p/CqhGj9ZrzdX/",
      "image": "thumbs/CqhGj9ZrzdX.jpg"
@@ -117,27 +117,27 @@
    "name": "성남시청",
    "locality": "경기도 성남시",
    "region": "수도권",
-   "theme": "행사·학술",
+   "theme": "학술활동•컨퍼런스",
    "lat": 37.42003381,
    "lng": 127.12665848,
    "records": [
     {
      "date": "2024-07-18",
-     "category": "행사·학술",
+     "category": "학술활동•컨퍼런스",
      "summary": "명예시장 업무를 위해 마련한 사업 계획서를 소개한 게시물.",
      "url": "https://www.instagram.com/p/C9jugcaygkk/",
      "image": "thumbs/C9jugcaygkk.jpg"
     },
     {
      "date": "2024-07-09",
-     "category": "행사·학술",
+     "category": "학술활동•컨퍼런스",
      "summary": "명예시장 활동으로 도시개발 사업 보고와 운동장 일대를 둘러본 기록.",
      "url": "https://www.instagram.com/p/C9QCAFMSgCu/",
      "image": "thumbs/C9QCAFMSgCu.jpg"
     },
     {
      "date": "2024-01-18",
-     "category": "스마트시티",
+     "category": "스마트시티•Urban AI",
      "summary": "성남시 명예시장 활동을 앞두고 스마트시티와 포용적 도시에 대한 포부를 밝힌 글.",
      "url": "https://www.instagram.com/p/C2P4eJpR5GQ/",
      "image": "thumbs/C2P4eJpR5GQ.jpg"
@@ -167,27 +167,27 @@
    "name": "부산 에코델타시티",
    "locality": "부산광역시 강서구",
    "region": "영남",
-   "theme": "스마트시티",
+   "theme": "스마트시티•Urban AI",
    "lat": 35.15005092,
    "lng": 128.91614325,
    "records": [
     {
      "date": "2025-07-16",
-     "category": "스마트시티",
+     "category": "스마트시티•Urban AI",
      "summary": "스마트빌리지와 수변공간을 관찰하며 기술 시도와 도시 형태의 간극을 평가.",
      "url": "https://www.instagram.com/p/DMVJAMKSv_e/",
      "image": "thumbs/DMVJAMKSv_e.jpg"
     },
     {
      "date": "2025-07-16",
-     "category": "스마트시티",
+     "category": "스마트시티•Urban AI",
      "summary": "에코델타시티 전망대에서 단계별 개발 계획과 교통 접근성 과제를 확인.",
      "url": "https://www.instagram.com/p/DMSxQWQyWHG/",
      "image": "thumbs/DMSxQWQyWHG.jpg"
     },
     {
      "date": "2024-02-29",
-     "category": "스마트시티",
+     "category": "스마트시티•Urban AI",
      "summary": "부산 에코델타시티 법정동 명칭 변경을 둘러싼 찬반 논의를 정리.",
      "url": "https://www.instagram.com/p/C377ipwRJcL/",
      "image": "thumbs/C377ipwRJcL.jpg"
@@ -199,13 +199,13 @@
    "name": "돈의동 쪽방촌",
    "locality": "서울특별시 종로구",
    "region": "수도권",
-   "theme": "정비·재생",
+   "theme": "도시정비•재생",
    "lat": 37.57188569,
    "lng": 126.99092955,
    "records": [
     {
      "date": "2024-04-06",
-     "category": "정비·재생",
+     "category": "도시정비•재생",
      "summary": "극도로 좁고 열악한 쪽방촌 주거 환경과 인근 번화가와의 대비를 확인한 답사.",
      "url": "https://www.instagram.com/p/C5a0ncjLG-K/",
      "image": "thumbs/C5a0ncjLG-K.jpg"
@@ -217,13 +217,13 @@
    "name": "수서역",
    "locality": "서울특별시 강남구",
    "region": "수도권",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 37.48736991,
    "lng": 127.10168037,
    "records": [
     {
      "date": "2024-04-06",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "개통 직후 GTX-A 수서~성남 구간을 타고 외곽 접근성과 도시 변화를 전망.",
      "url": "https://www.instagram.com/p/C5vZNhbL-Wm/",
      "image": "thumbs/C5vZNhbL-Wm.jpg"
@@ -235,13 +235,13 @@
    "name": "분당~수서간 도시고속화도로",
    "locality": "경기도 성남시 분당구",
    "region": "수도권",
-   "theme": "정비·재생",
+   "theme": "도시정비•재생",
    "lat": 37.37800451,
    "lng": 127.11484575,
    "records": [
     {
      "date": "2024-05-02",
-     "category": "정비·재생",
+     "category": "도시정비•재생",
      "summary": "분당수서로 지하화와 상부 공원화의 소음·여가·열섬 완화 효과를 평가.",
      "url": "https://www.instagram.com/p/C6fQVr0SrVQ/",
      "image": "thumbs/C6fQVr0SrVQ.jpg"
@@ -253,27 +253,27 @@
    "name": "서울도시건축전시관",
    "locality": "서울특별시 중구",
    "region": "수도권",
-   "theme": "행사·학술",
+   "theme": "학술활동•컨퍼런스",
    "lat": 37.56686494,
    "lng": 126.97667619,
    "records": [
     {
      "date": "2025-09-28",
-     "category": "행사·학술",
+     "category": "학술활동•컨퍼런스",
      "summary": "서울도시건축비엔날레 작품을 둘러보며 수직녹지의 가치 측정을 고민한 답사.",
      "url": "https://www.instagram.com/p/DPJjC9eEpGp/",
      "image": "thumbs/DPJjC9eEpGp.jpg"
     },
     {
      "date": "2024-12-20",
-     "category": "행사·학술",
+     "category": "학술활동•컨퍼런스",
      "summary": "신속통합기획 전시에서 공공성과 사업성의 균형, 시민참여 흐름을 확인.",
      "url": "https://www.instagram.com/p/DEAToBxSeUG/",
      "image": "thumbs/DEAToBxSeUG.jpg"
     },
     {
      "date": "2024-05-11",
-     "category": "행사·학술",
+     "category": "학술활동•컨퍼런스",
      "summary": "재개발 설계와 도시 모형, 건축상 전시를 관람한 전시관 방문 기록.",
      "url": "https://www.instagram.com/p/C61ce2HySZE/",
      "image": "thumbs/C61ce2HySZE.jpg"
@@ -285,20 +285,20 @@
    "name": "코엑스",
    "locality": "서울특별시 강남구",
    "region": "수도권",
-   "theme": "행사·학술",
+   "theme": "학술활동•컨퍼런스",
    "lat": 37.511802,
    "lng": 127.059147,
    "records": [
     {
      "date": "2026-10-06",
-     "category": "스마트시티",
+     "category": "스마트시티•Urban AI",
      "summary": "AI 공공행정과 도시데이터 사례를 통해 스마트시티의 연결·통제를 정리한 전시 기록.",
      "url": "https://www.instagram.com/p/DebLbCakuUm/",
      "image": "thumbs/DebLbCakuUm.jpg"
     },
     {
      "date": "2024-05-15",
-     "category": "행사·학술",
+     "category": "학술활동•컨퍼런스",
      "summary": "국토교통기술대전에서 선로 없는 전기 트램 등 교통·스마트시티 기술을 살펴본 기록.",
      "url": "https://www.instagram.com/p/C6_mhuZSYY6/",
      "image": "thumbs/C6_mhuZSYY6.jpg"
@@ -310,13 +310,13 @@
    "name": "건국대학교",
    "locality": "서울특별시 광진구",
    "region": "수도권",
-   "theme": "스마트시티",
+   "theme": "스마트시티•Urban AI",
    "lat": 37.54165507,
    "lng": 127.07881033,
    "records": [
     {
      "date": "2025-10-13",
-     "category": "스마트시티",
+     "category": "스마트시티•Urban AI",
      "summary": "도로 정보로 주정차 구역을 표시하는 디지털 정밀지도 구축 연구 소개.",
      "url": "https://www.instagram.com/p/DPx1V9-kkU9/",
      "image": "thumbs/DPx1V9-kkU9.jpg"
@@ -335,13 +335,13 @@
    "name": "오사카",
    "locality": "오사카시, 일본",
    "region": "일본",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 34.70243148,
    "lng": 135.49595519,
    "records": [
     {
      "date": "2025-07-29",
-     "category": "역사·문화",
+     "category": "도시역사•문화",
      "summary": "오사카 주택가 골목의 소규모 주차장과 상점, 주거 형태에서 생활문화를 읽은 기록.",
      "url": "https://www.instagram.com/p/DM5H9N2yeVx/",
      "image": "thumbs/DM5H9N2yeVx.jpg"
@@ -355,7 +355,7 @@
     },
     {
      "date": "2024-06-27",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "오사카 지하철의 요금·급행 체계와 복수 승강장 구조를 서울과 비교.",
      "url": "https://www.instagram.com/p/C9AUIybStbm/",
      "image": "thumbs/C9AUIybStbm.jpg"
@@ -421,20 +421,20 @@
    "name": "킨텍스",
    "locality": "경기도 고양시",
    "region": "수도권",
-   "theme": "스마트시티",
+   "theme": "스마트시티•Urban AI",
    "lat": 37.66857422,
    "lng": 126.74531053,
    "records": [
     {
      "date": "2025-09-27",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "공간정보·도시기술 박람회에서 레벨 4 자율주행 차량을 체험한 기록.",
      "url": "https://www.instagram.com/p/DPIIvvnEt_K/",
      "image": "thumbs/DPIIvvnEt_K.jpg"
     },
     {
      "date": "2024-09-04",
-     "category": "스마트시티",
+     "category": "스마트시티•Urban AI",
      "summary": "월드 스마트시티 엑스포에서 디지털트윈 등 도시 기술 활용 사례를 살펴본 기록.",
      "url": "https://www.instagram.com/p/C_lF2lOS0-O/",
      "image": "thumbs/C_lF2lOS0-O.jpg"
@@ -446,7 +446,7 @@
    "name": "국회의사당",
    "locality": "서울특별시 영등포구",
    "region": "수도권",
-   "theme": "역사·문화",
+   "theme": "도시역사•문화",
    "lat": 37.53300942,
    "lng": 126.91637023,
    "records": [
@@ -482,13 +482,13 @@
    "name": "포항운하",
    "locality": "경상북도 포항시",
    "region": "영남",
-   "theme": "수변",
+   "theme": "수변도시",
    "lat": 36.02921406,
    "lng": 129.37357436,
    "records": [
     {
      "date": "2025-02-05",
-     "category": "수변",
+     "category": "수변도시",
      "summary": "포항운하의 수로와 보행 공간을 살펴보고 머무를 이유와 연결성 부족을 지적.",
      "url": "https://www.instagram.com/p/DGlJsYsSrYL/",
      "image": "thumbs/DGlJsYsSrYL.jpg"
@@ -500,13 +500,13 @@
    "name": "문정동",
    "locality": "서울특별시 송파구",
    "region": "수도권",
-   "theme": "정비·재생",
+   "theme": "도시정비•재생",
    "lat": 37.48569975,
    "lng": 127.12043732,
    "records": [
     {
      "date": "2025-02-28",
-     "category": "정비·재생",
+     "category": "도시정비•재생",
      "summary": "가든파이브의 높은 공실을 통해 이용 방식까지 설계하지 못한 개발의 한계를 분석.",
      "url": "https://www.instagram.com/p/DGvSj56y4yi/",
      "image": "thumbs/DGvSj56y4yi.jpg"
@@ -532,20 +532,20 @@
    "name": "서울대학교 환경대학원",
    "locality": "서울특별시 관악구",
    "region": "수도권",
-   "theme": "행사·학술",
+   "theme": "학술활동•컨퍼런스",
    "lat": 37.46542,
    "lng": 126.95344,
    "records": [
     {
      "date": "2025-05-29",
-     "category": "행사·학술",
+     "category": "학술활동•컨퍼런스",
      "summary": "도시관측챌린지를 마치며 관찰과 기록의 습관을 돌아본 회고.",
      "url": "https://www.instagram.com/p/DKPa8XnSEMr/",
      "image": "thumbs/DKPa8XnSEMr.jpg"
     },
     {
      "date": "2025-03-21",
-     "category": "행사·학술",
+     "category": "학술활동•컨퍼런스",
      "summary": "환경대학원 오픈하우스에서 입시 설명과 공간을 둘러본 방문 기록.",
      "url": "https://www.instagram.com/p/DHdOIcwSAsV/",
      "image": "thumbs/DHdOIcwSAsV.jpg"
@@ -563,7 +563,7 @@
    "records": [
     {
      "date": "2025-03-22",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "판교 제2·3테크노밸리를 교통 관점에서 살펴본 답사와 보고서 정리.",
      "url": "https://www.instagram.com/p/DHh7Du0S68M/",
      "image": "thumbs/DHh7Du0S68M.jpg"
@@ -575,13 +575,13 @@
    "name": "자양동",
    "locality": "서울특별시 광진구",
    "region": "수도권",
-   "theme": "정비·재생",
+   "theme": "도시정비•재생",
    "lat": 37.53236876,
    "lng": 127.07608854,
    "records": [
     {
      "date": "2025-05-28",
-     "category": "역사·문화",
+     "category": "도시역사•문화",
      "summary": "좁은 골목과 낮은 주택이 섞인 자양동의 일상 풍경과 장소성을 기록.",
      "url": "https://www.instagram.com/p/DKM4duTS60d/",
      "image": "thumbs/DKM4duTS60d.jpg"
@@ -593,13 +593,13 @@
    "name": "이문·휘경·회기동",
    "locality": "서울특별시 동대문구",
    "region": "수도권",
-   "theme": "정비·재생",
+   "theme": "도시정비•재생",
    "lat": 37.597329,
    "lng": 127.057993,
    "records": [
     {
      "date": "2025-07-12",
-     "category": "정비·재생",
+     "category": "도시정비•재생",
      "summary": "대학가 주변 고층 아파트 개발과 지역 정체성 약화를 고민한 답사.",
      "url": "https://www.instagram.com/p/DMB0AVXSAjq/",
      "image": "thumbs/DMB0AVXSAjq.jpg"
@@ -611,13 +611,13 @@
    "name": "송파구",
    "locality": "서울특별시 송파구",
    "region": "수도권",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 37.51329555,
    "lng": 127.10017113,
    "records": [
     {
      "date": "2025-07-13",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "송파 자전거도로의 분리 방식을 비교하며 보행·자전거 안전 확보를 강조.",
      "url": "https://www.instagram.com/p/DMDbSyryp_r/",
      "image": "thumbs/DMDbSyryp_r.jpg"
@@ -629,13 +629,13 @@
    "name": "벡스코",
    "locality": "부산광역시 해운대구",
    "region": "영남",
-   "theme": "스마트시티",
+   "theme": "스마트시티•Urban AI",
    "lat": 35.16582436,
    "lng": 129.13506522,
    "records": [
     {
      "date": "2025-07-17",
-     "category": "스마트시티",
+     "category": "스마트시티•Urban AI",
      "summary": "스마트시티 엑스포에서 디지털트윈과 수요응답형 교통 전시를 살펴본 후기.",
      "url": "https://www.instagram.com/p/DMNeyItS1Sp/",
      "image": "thumbs/DMNeyItS1Sp.jpg"
@@ -647,13 +647,13 @@
    "name": "오사카 우메다",
    "locality": "일본 오사카부 오사카시",
    "region": "일본",
-   "theme": "정비·재생",
+   "theme": "도시정비•재생",
    "lat": 34.70566114,
    "lng": 135.49452221,
    "records": [
     {
      "date": "2025-07-29",
-     "category": "정비·재생",
+     "category": "도시정비•재생",
      "summary": "우메키타 재생과 우메다 지하 네트워크, 나카노시마 수변 공간을 살펴본 답사.",
      "url": "https://www.instagram.com/p/DNHl5tWy9IQ/",
      "image": "thumbs/DNHl5tWy9IQ.jpg"
@@ -689,7 +689,7 @@
    "records": [
     {
      "date": "2025-08-16",
-     "category": "수변",
+     "category": "수변도시",
      "summary": "십자형 운하가 생활 중심축으로 작동하는 청라와 침수·수질 과제를 함께 짚은 답사.",
      "url": "https://www.instagram.com/p/DNfalJuSspk/",
      "image": "thumbs/DNfalJuSspk.jpg"
@@ -707,14 +707,14 @@
    "records": [
     {
      "date": "2025-09-22",
-     "category": "역사·문화",
+     "category": "도시역사•문화",
      "summary": "문화·휴식 거점 Z Valley의 층별 구성과 공간 의도를 설명한 출품작 소개.",
      "url": "https://www.instagram.com/p/DO7mB0AElYp/",
      "image": "thumbs/DO7mB0AElYp.jpg"
     },
     {
      "date": "2025-09-22",
-     "category": "역사·문화",
+     "category": "도시역사•문화",
      "summary": "구로공단 노동자들의 기억을 되살리는 문화 거점 제안의 사이트 분석.",
      "url": "https://www.instagram.com/p/DO5yWMlko_N/",
      "image": "thumbs/DO5yWMlko_N.jpg"
@@ -726,13 +726,13 @@
    "name": "위례선",
    "locality": "경기도 성남시 수정구",
    "region": "수도권",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 37.46427793,
    "lng": 127.13973391,
    "records": [
     {
      "date": "2025-12-29",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "개통 예정 위례선 트램 공사 현장을 살펴보고 안전·역명 문제를 지적.",
      "url": "https://www.instagram.com/p/DS2gG0SEpFs/",
      "image": "thumbs/DS2gG0SEpFs.jpg"
@@ -744,13 +744,13 @@
    "name": "초량 이바구길",
    "locality": "부산광역시 동구",
    "region": "영남",
-   "theme": "정비·재생",
+   "theme": "도시정비•재생",
    "lat": 35.13855772,
    "lng": 129.04834837,
    "records": [
     {
      "date": "2025-12-30",
-     "category": "정비·재생",
+     "category": "도시정비•재생",
      "summary": "등하교 골목을 활용한 초량 골목놀이터 조성 사례를 살펴본 답사.",
      "url": "https://www.instagram.com/p/DS5DE5Kkn02/",
      "image": "thumbs/DS5DE5Kkn02.jpg"
@@ -762,13 +762,13 @@
    "name": "부산타워",
    "locality": "부산광역시 중구",
    "region": "영남",
-   "theme": "역사·문화",
+   "theme": "도시역사•문화",
    "lat": 35.10065877,
    "lng": 129.0324707,
    "records": [
     {
      "date": "2025-12-30",
-     "category": "역사·문화",
+     "category": "도시역사•문화",
      "summary": "부산타워 야경 속에서 시장 건축물들이 만드는 가로망과 도시 구조를 관찰.",
      "url": "https://www.instagram.com/p/DS57ZyTEu7r/",
      "image": "thumbs/DS57ZyTEu7r.jpg"
@@ -780,13 +780,13 @@
    "name": "광화문광장",
    "locality": "서울특별시 종로구",
    "region": "수도권",
-   "theme": "역사·문화",
+   "theme": "도시역사•문화",
    "lat": 37.57279789,
    "lng": 126.97690422,
    "records": [
     {
      "date": "2026-01-09",
-     "category": "역사·문화",
+     "category": "도시역사•문화",
      "summary": "광화문스퀘어 옥외전광판 사업을 두고 역사적 장소의 상업화 딜레마를 검토.",
      "url": "https://www.instagram.com/p/DTS0xW0kvkI/",
      "image": "thumbs/DTS0xW0kvkI.jpg"
@@ -798,27 +798,27 @@
    "name": "홍콩",
    "locality": "홍콩",
    "region": "홍콩",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 22.282025651257,
    "lng": 114.15807673289,
    "records": [
     {
      "date": "2026-01-27",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "고층·고밀 구조와 입체 보행망, 역 중심 복합개발이 만드는 홍콩의 도시 조직.",
      "url": "https://www.instagram.com/p/DUioYR6kiQR/",
      "image": "thumbs/DUioYR6kiQR.jpg"
     },
     {
      "date": "2026-01-27",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "홍콩 트램 운영을 위례선 계획과 비교하며 트램 유지의 복합 요인을 해석.",
      "url": "https://www.instagram.com/p/DUgDV8VknCn/",
      "image": "thumbs/DUgDV8VknCn.jpg"
     },
     {
      "date": "2026-01-27",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "보행 신호를 상부에 설치해 고장 위험을 줄이는 홍콩 방식을 관찰.",
      "url": "https://www.instagram.com/p/DUS-6CCkkUp/",
      "image": "thumbs/DUS-6CCkkUp.jpg"
@@ -866,13 +866,13 @@
    "name": "도쿄역",
    "locality": "일본 도쿄도 지요다구",
    "region": "일본",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 35.68102014,
    "lng": 139.7669598,
    "records": [
     {
      "date": "2026-03-16",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "도쿄역 마루노우치 광장과 야에스구치 그랑루프의 역 중심 개발을 살펴본 답사.",
      "url": "https://www.instagram.com/p/DWgo86fkpy_/",
      "image": "thumbs/DWgo86fkpy_.jpg"
@@ -884,13 +884,13 @@
    "name": "다카나와 게이트웨이역",
    "locality": "일본 도쿄도 미나토구",
    "region": "일본",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 35.63554617,
    "lng": 139.74063604,
    "records": [
     {
      "date": "2026-03-16",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "막구조 지붕과 개방적 체류 공간을 갖춘 다카나와 게이트웨이역 관찰.",
      "url": "https://www.instagram.com/p/DWlpJNqkvfx/",
      "image": "thumbs/DWlpJNqkvfx.jpg"
@@ -902,13 +902,13 @@
    "name": "신주쿠역",
    "locality": "일본 도쿄도 신주쿠구",
    "region": "일본",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 35.6896013,
    "lng": 139.7005712,
    "records": [
     {
      "date": "2026-03-16",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "교통 기능을 층별로 쌓아 올린 신주쿠역의 입체적 공간 활용 확인.",
      "url": "https://www.instagram.com/p/DWtZz3uktCC/",
      "image": "thumbs/DWtZz3uktCC.jpg"
@@ -920,13 +920,13 @@
    "name": "시부야역",
    "locality": "일본 도쿄도 시부야구",
    "region": "일본",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 35.65966559,
    "lng": 139.70079597,
    "records": [
     {
      "date": "2026-03-16",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "어반 코어를 중심으로 재편되는 시부야역의 고밀 복합개발과 동선 과제를 살펴본 답사.",
      "url": "https://www.instagram.com/p/DW1MxFjEtt-/",
      "image": "thumbs/DW1MxFjEtt-.jpg"
@@ -938,13 +938,13 @@
    "name": "교바시역",
    "locality": "일본 도쿄도 주오구",
    "region": "일본",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 35.67657231,
    "lng": 139.77005277,
    "records": [
     {
      "date": "2026-03-16",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "저층부를 비워 보행 통로를 관통시킨 교바시역 일대 개발 방식 관찰.",
      "url": "https://www.instagram.com/p/DW34J0jkqrl/",
      "image": "thumbs/DW34J0jkqrl.jpg"
@@ -956,13 +956,13 @@
    "name": "신요코하마역",
    "locality": "일본 가나가와현 요코하마시 고호쿠구",
    "region": "일본",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 35.50723572,
    "lng": 139.6175644,
    "records": [
     {
      "date": "2026-03-16",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "차량과 보행자를 층위별로 분리한 신요코하마역의 교통 적층 구조.",
      "url": "https://www.instagram.com/p/DW9DGUaEnAA/",
      "image": "thumbs/DW9DGUaEnAA.jpg"
@@ -974,13 +974,13 @@
    "name": "타마플라자역",
    "locality": "일본 가나가와현 요코하마시 아오바구",
    "region": "일본",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 35.57731458,
    "lng": 139.558563,
    "records": [
     {
      "date": "2026-03-16",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "반원형 광장이 역과 상업·주거를 잇는 타마플라자역의 생활 중심 TOD.",
      "url": "https://www.instagram.com/p/DXEHHJ2kUxW/",
      "image": "thumbs/DXEHHJ2kUxW.jpg"
@@ -992,13 +992,13 @@
    "name": "미나토미라이역",
    "locality": "일본 가나가와현 요코하마시 니시구",
    "region": "일본",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 35.45737034,
    "lng": 139.63277048,
    "records": [
     {
      "date": "2026-03-16",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "큰 보이드와 자연광으로 지하역 경험을 바꾼 미나토미라이역 관찰.",
      "url": "https://www.instagram.com/p/DXGjvoikYUR/",
      "image": "thumbs/DXGjvoikYUR.jpg"
@@ -1010,13 +1010,13 @@
    "name": "여의도선착장",
    "locality": "서울특별시 영등포구 여의도동",
    "region": "수도권",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 37.52836349,
    "lng": 126.93514373,
    "records": [
     {
      "date": "2026-04-16",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "한강버스를 직접 타 보고 통근 수단보다 관광 콘텐츠에 가깝다고 판단한 기록.",
      "url": "https://www.instagram.com/p/DXMOkPWkkLU/",
      "image": "thumbs/DXMOkPWkkLU.jpg"
@@ -1028,13 +1028,13 @@
    "name": "스타 페리 침사추이 선착장",
    "locality": "홍콩 침사추이",
    "region": "홍콩",
-   "theme": "TOD·교통",
+   "theme": "교통•역세권 개발",
    "lat": 22.29392051,
    "lng": 114.16848148,
    "records": [
     {
      "date": "2026-01-27",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "홍콩 스타 페리와 비교해 한강 수상교통의 재정의 필요성을 제시.",
      "url": "https://www.instagram.com/p/DXPJ_YMkoYy/",
      "image": "thumbs/DXPJ_YMkoYy.jpg"
@@ -1052,7 +1052,7 @@
    "records": [
     {
      "date": "2026-04-13",
-     "category": "TOD·교통",
+     "category": "교통•역세권 개발",
      "summary": "전용궤도와 별도 신호체계를 갖춘 위례 트램의 운영 방식과 개방성 과제.",
      "url": "https://www.instagram.com/p/DXRd5grktPN/",
      "image": "thumbs/DXRd5grktPN.jpg"
@@ -1064,13 +1064,13 @@
    "name": "종묘",
    "locality": "서울특별시 종로구",
    "region": "수도권",
-   "theme": "역사·문화",
+   "theme": "도시역사•문화",
    "lat": 37.57460454,
    "lng": 126.99397056,
    "records": [
     {
      "date": "2026-04-15",
-     "category": "역사·문화",
+     "category": "도시역사•문화",
      "summary": "종묘의 축선과 세운4구역 고층 재개발이 경관에 미칠 영향을 우려한 답사.",
      "url": "https://www.instagram.com/p/DXUSG8sEoPg/",
      "image": "thumbs/DXUSG8sEoPg.jpg"
@@ -1082,13 +1082,13 @@
    "name": "덕수궁",
    "locality": "서울특별시 중구",
    "region": "수도권",
-   "theme": "역사·문화",
+   "theme": "도시역사•문화",
    "lat": 37.56626951,
    "lng": 126.97480681,
    "records": [
     {
      "date": "2026-04-15",
-     "category": "역사·문화",
+     "category": "도시역사•문화",
      "summary": "덕수궁의 개방적 공간과 현대 경관의 공존을 종묘와 비교한 답사.",
      "url": "https://www.instagram.com/p/DXX4xQ5ktHX/",
      "image": "thumbs/DXX4xQ5ktHX.jpg"
@@ -1100,13 +1100,13 @@
    "name": "홍콩 WEEE PARK",
    "locality": "홍콩",
    "region": "홍콩",
-   "theme": "스마트시티",
+   "theme": "스마트시티•Urban AI",
    "lat": 22.36863008,
    "lng": 113.93160824,
    "records": [
     {
      "date": "2026-01-27",
-     "category": "스마트시티",
+     "category": "스마트시티•Urban AI",
      "summary": "홍콩 통합형 전자폐기물 처리 시설과 도시 단위 자원순환 네트워크를 제안한 프로젝트.",
      "url": "https://www.instagram.com/p/DXbwGR4kryQ/",
      "image": "thumbs/DXbwGR4kryQ.jpg"
@@ -1208,13 +1208,13 @@
    "name": "서울로7017",
    "locality": "서울특별시 중구",
    "region": "수도권",
-   "theme": "정비·재생",
+   "theme": "도시정비•재생",
    "lat": 37.5566826,
    "lng": 126.97005442,
    "records": [
     {
      "date": "2026-08-03",
-     "category": "정비·재생",
+     "category": "도시정비•재생",
      "summary": "옛 고가도로를 녹지 보행길로 바꾼 서울로7017의 운영·관리 중요성을 짚은 답사.",
      "url": "https://www.instagram.com/p/DdyBjlHElkI/",
      "image": "thumbs/DdyBjlHElkI.jpg"
@@ -1226,20 +1226,20 @@
    "name": "서울역사박물관",
    "locality": "서울특별시 종로구",
    "region": "수도권",
-   "theme": "역사·문화",
+   "theme": "도시역사•문화",
    "lat": 37.57042684,
    "lng": 126.97045818,
    "records": [
     {
      "date": "2026-11-30",
-     "category": "역사·문화",
+     "category": "도시역사•문화",
      "summary": "첫 서울도시기본계획의 목표와 실제 성장의 간극, 계획 수정의 필요성을 정리.",
      "url": "https://www.instagram.com/p/DgW8Iu-EmyK/",
      "image": "thumbs/DgW8Iu-EmyK.jpg"
     },
     {
      "date": "2026-11-26",
-     "category": "역사·문화",
+     "category": "도시역사•문화",
      "summary": "1966년 도시계획 전시와 시민 반응을 되짚은 대관람 기록.",
      "url": "https://www.instagram.com/p/DgM18YTktJq/",
      "image": "thumbs/DgM18YTktJq.jpg"
@@ -1251,13 +1251,13 @@
    "name": "aT센터",
    "locality": "서울특별시 서초구",
    "region": "수도권",
-   "theme": "정비·재생",
+   "theme": "도시정비•재생",
    "lat": 37.46835678,
    "lng": 127.03902097,
    "records": [
     {
      "date": "2026-11-13",
-     "category": "정비·재생",
+     "category": "도시정비•재생",
      "summary": "신속통합기획·모아타운 등 정비사업 제도와 생활 SOC 통합 배치 사례를 살핀 박람회 기록.",
      "url": "https://www.instagram.com/p/Dgo1feKEgtj/",
      "image": "thumbs/Dgo1feKEgtj.jpg"
@@ -1275,7 +1275,7 @@
   },
   {
    "date": "2026-03-16",
-   "category": "TOD·교통",
+   "category": "교통•역세권 개발",
    "summary": "일본 간토지방 TOD 답사를 종합한 보고서 전반부 소개.",
    "url": "https://www.instagram.com/p/DX6Mo3zkeUL/",
    "image": "thumbs/DX6Mo3zkeUL.jpg"
@@ -1331,14 +1331,14 @@
   },
   {
    "date": "2025-07-04",
-   "category": "스마트시티",
+   "category": "스마트시티•Urban AI",
    "summary": "메타버스가 사회적 공간으로 작용할 수 있는지 검토한 글.",
    "url": "https://www.instagram.com/p/DLsYL-jyHUz/",
    "image": "thumbs/DLsYL-jyHUz.jpg"
   },
   {
    "date": "2025-06-04",
-   "category": "TOD·교통",
+   "category": "교통•역세권 개발",
    "summary": "교통데이터로 판교 제2·3테크노밸리 주변 도로를 분석한 공모전 프로젝트.",
    "url": "https://www.instagram.com/p/DKfA7nAyFUf/",
    "image": "thumbs/DKfA7nAyFUf.jpg"
@@ -1359,7 +1359,7 @@
   },
   {
    "date": "2025-02-09",
-   "category": "행사·학술",
+   "category": "학술활동•컨퍼런스",
    "summary": "도시관측 챌린지 크루 참여와 오리엔테이션 참석 기록.",
    "url": "https://www.instagram.com/p/DF2AJSIS1A_/",
    "image": "thumbs/DF2AJSIS1A_.jpg"
@@ -1373,7 +1373,7 @@
   },
   {
    "date": "2025-01-26",
-   "category": "스마트시티",
+   "category": "스마트시티•Urban AI",
    "summary": "바닥형 보행신호등의 고장·비용·에너지 문제를 지적한 스마트시티 기술 비판.",
    "url": "https://www.instagram.com/p/DFSD0YaSVMW/",
    "image": "thumbs/DFSD0YaSVMW.jpg"
@@ -1387,7 +1387,7 @@
   },
   {
    "date": "2025-01-07",
-   "category": "행사·학술",
+   "category": "학술활동•컨퍼런스",
    "summary": "GIS 기초와 QGIS 활용법을 익히려는 학습 계획 소개.",
    "url": "https://www.instagram.com/p/DEjpp3VS_nE/",
    "image": "thumbs/DEjpp3VS_nE.jpg"
@@ -1401,7 +1401,7 @@
   },
   {
    "date": "2024-12-29",
-   "category": "행사·학술",
+   "category": "학술활동•컨퍼런스",
    "summary": "국내외 젠트리피케이션 사례와 대응 방안을 다룬 레포트 소개.",
    "url": "https://www.instagram.com/p/DEKQMnRy7VJ/",
    "image": "thumbs/DEKQMnRy7VJ.jpg"
@@ -1422,7 +1422,7 @@
   },
   {
    "date": "2024-10-26",
-   "category": "TOD·교통",
+   "category": "교통•역세권 개발",
    "summary": "서울 철도지하화 통합개발 계획의 비용과 상업시설 과잉 우려를 검토.",
    "url": "https://www.instagram.com/p/DBmGMtASm5F/",
    "image": "thumbs/DBmGMtASm5F.jpg"
@@ -1436,7 +1436,7 @@
   },
   {
    "date": "2024-10-08",
-   "category": "행사·학술",
+   "category": "학술활동•컨퍼런스",
    "summary": "행정 경계 너머로 도시를 이해하는 행성적 도시화 관점을 정리.",
    "url": "https://www.instagram.com/p/DA3gn14SP-b/",
    "image": "thumbs/DA3gn14SP-b.jpg"
@@ -1471,7 +1471,7 @@
   },
   {
    "date": "2024-02-20",
-   "category": "스마트시티",
+   "category": "스마트시티•Urban AI",
    "summary": "스마트시티가 지향해야 할 가치와 기술로 인한 도시 소외 문제를 다룬 글.",
    "url": "https://www.instagram.com/p/C3k8rdfxjtI/",
    "image": "thumbs/C3k8rdfxjtI.jpg"
@@ -1485,7 +1485,7 @@
   },
   {
    "date": "2022-12-23",
-   "category": "행사·학술",
+   "category": "학술활동•컨퍼런스",
    "summary": "시민 참여형 친환경 공원 아이디어로 참여한 새만금 ESG 공모전 기록.",
    "url": "https://www.instagram.com/p/Cmgh4XxruhN/",
    "image": "thumbs/Cmgh4XxruhN.jpg"
@@ -1499,14 +1499,14 @@
   },
   {
    "date": "2022-08-20",
-   "category": "스마트시티",
+   "category": "스마트시티•Urban AI",
    "summary": "스마트시티 개념을 책으로 꾸준히 공부하는 학습 기록.",
    "url": "https://www.instagram.com/p/Che97OiJ8kx/",
    "image": "thumbs/Che97OiJ8kx.jpg"
   },
   {
    "date": "2022-07-13",
-   "category": "행사·학술",
+   "category": "학술활동•컨퍼런스",
    "summary": "청소년방송에 기고한 글이 이달의 콘텐츠로 선정된 소식.",
    "url": "https://www.instagram.com/p/Cf-7e7QBnWW/",
    "image": "thumbs/Cf-7e7QBnWW.jpg"
@@ -1520,14 +1520,14 @@
   },
   {
    "date": "2022-04-15",
-   "category": "행사·학술",
+   "category": "학술활동•컨퍼런스",
    "summary": "도로 관련 의견 제출로 참여한 국토교통부 의견 수렴 이벤트 기록.",
    "url": "https://www.instagram.com/p/CcXjgbELJ-M/",
    "image": "thumbs/CcXjgbELJ-M.jpg"
   },
   {
    "date": "2022-03-12",
-   "category": "정비·재생",
+   "category": "도시정비•재생",
    "summary": "1기 신도시 용적률 상향 공약을 두고 밀집 우려와 공급 기대를 함께 검토한 글.",
    "url": "https://www.instagram.com/p/CbAsdX2pUe4/",
    "image": "thumbs/CbAsdX2pUe4.jpg"
