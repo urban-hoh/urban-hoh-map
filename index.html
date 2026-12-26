@@ -2,101 +2,97 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>urban_hoh map</title>
 <meta name="description" content="도시·공간 답사 기록을 지도에서 살펴보는 urban_hoh map">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
-  :root{
-    --bg:#f7f5f0; --panel:#ffffff; --ink:#1d2733; --muted:#687482;
-    --line:#e3ded2; --accent:#c75b39; --chip:#f0ece1;
-  }
   *{box-sizing:border-box}
-  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+  html,body{margin:0;padding:0;height:100%;overflow:hidden;color:#1d2733;
     font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
-  header{padding:18px 20px 10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
-  header h1{margin:0;font-size:26px;letter-spacing:-.02em}
-  header p{margin:0;color:var(--muted);font-size:14px}
-  .layout{display:grid;grid-template-columns:minmax(320px,420px) 1fr;gap:14px;
-    padding:6px 16px 16px;align-items:start}
-  .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;
-    padding:14px;box-shadow:0 1px 4px rgba(30,40,50,.05)}
-  #map{height:calc(100vh - 120px);min-height:420px;border-radius:14px;
-    border:1px solid var(--line);z-index:0}
-  .controls{display:flex;flex-direction:column;gap:10px;margin-bottom:12px}
-  .controls input[type=search],.controls select{
-    width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;
-    font-size:14px;background:#fff;color:var(--ink)}
-  .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-  .themes{display:flex;flex-wrap:wrap;gap:6px}
-  .theme-chip{border:1px solid var(--line);background:var(--chip);color:var(--muted);
-    border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer}
-  .theme-chip .dot{display:inline-block;width:9px;height:9px;border-radius:50%;
-    margin-right:6px;vertical-align:0}
-  .theme-chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-  .count{font-size:13px;color:var(--muted)}
-  .place-list{list-style:none;margin:0;padding:0;max-height:46vh;overflow:auto}
-  .place-list li{padding:10px 8px;border-top:1px solid var(--line);cursor:pointer}
-  .place-list li:hover{background:#faf8f2}
-  .place-list li.selected{background:#fdf1ea}
-  .place-list .name{font-weight:700;font-size:15px}
-  .place-list .meta{font-size:12.5px;color:var(--muted);margin-top:2px}
-  .badge{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:999px;
-    color:#fff;margin-right:6px;vertical-align:1px}
-  #detail{margin-top:14px}
-  #detail:empty{display:none}
-  #detail h2{margin:0 0 4px;font-size:20px}
-  #detail .meta{color:var(--muted);font-size:13px;margin-bottom:10px}
-  .record{border-top:1px solid var(--line);padding:10px 0}
-  .record .rmeta{font-size:12.5px;color:var(--muted);margin-bottom:4px}
-  .record .summary{font-size:14.5px;line-height:1.55}
-  .record a{color:var(--accent);font-weight:600;text-decoration:none;font-size:13.5px}
-  .record a:hover{text-decoration:underline}
-  .unmapped-wrap{padding:0 16px 28px}
-  .unmapped-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
-  .unmapped-grid .record{background:var(--panel);border:1px solid var(--line);
-    border-radius:12px;padding:12px}
-  h2.section{font-size:18px;margin:8px 0 12px}
-  .empty{color:var(--muted);font-size:14px;padding:14px 4px}
-  footer{padding:0 20px 26px;color:var(--muted);font-size:12.5px}
-  @media (max-width:820px){
-    .layout{grid-template-columns:1fr}
-    #map{height:52vh;min-height:340px;order:-1}
-    .place-list{max-height:none}
-  }
+  #map{position:fixed;inset:0;z-index:0;background:#e8e4da}
+  /* 상단 바 */
+  .topbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:linear-gradient(180deg,#2f7fd0,#2a72bd);
+    padding:10px 12px 8px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+  .toprow{display:flex;align-items:center;gap:10px;max-width:1100px;margin:0 auto}
+  .logo{color:#fff;font-weight:800;font-size:19px;letter-spacing:-.02em;white-space:nowrap;font-style:italic}
+  .logo small{display:block;font-size:10px;font-weight:600;font-style:normal;opacity:.85;letter-spacing:.02em}
+  .searchwrap{flex:1;position:relative}
+  .searchwrap input{width:100%;border:0;border-radius:999px;padding:11px 16px 11px 38px;font-size:15px;outline:none;
+    box-shadow:inset 0 1px 3px rgba(0,0,0,.12)}
+  .searchwrap .icon{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#8a97a5;font-size:15px}
+  .count{color:#eaf3fc;font-size:12px;white-space:nowrap}
+  /* 카테고리 칩 */
+  .chiprow{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 4px;max-width:1100px;margin:0 auto;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .chiprow::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;background:#fff;border:2px solid transparent;
+    border-radius:999px;padding:7px 13px;font-size:14px;font-weight:700;cursor:pointer;color:#333;
+    box-shadow:0 1px 5px rgba(0,0,0,.18);opacity:.45;transition:opacity .15s}
+  .chip.on{opacity:1}
+  .chip .dot{width:10px;height:10px;border-radius:50%}
+  .chip .n{color:#8a97a5;font-weight:600;font-size:13px}
+  .chip select{border:0;background:transparent;font:inherit;font-weight:700;outline:none;cursor:pointer}
+  /* 사진 카드 마커 */
+  .pin-card{background:transparent;border:0}
+  .card{position:relative;width:104px;border-radius:10px;overflow:hidden;background:#fff;
+    border:3px solid #999;box-shadow:0 3px 10px rgba(0,0,0,.35);cursor:pointer}
+  .card img{display:block;width:100%;height:66px;object-fit:cover}
+  .card .ph{height:66px;display:flex;align-items:center;justify-content:center;color:#fff;
+    font-weight:800;font-size:13px;padding:4px;text-align:center}
+  .card .label{position:absolute;left:0;right:0;bottom:0;padding:12px 6px 4px;color:#fff;font-size:12px;
+    font-weight:800;line-height:1.2;text-shadow:0 1px 3px rgba(0,0,0,.8);
+    background:linear-gradient(180deg,transparent,rgba(0,0,0,.72));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .card .badge{position:absolute;top:4px;right:4px;background:rgba(255,255,255,.95);color:#222;
+    font-size:11px;font-weight:800;border-radius:999px;padding:1px 7px;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+  .dot-marker{border-radius:50%;border:2px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.4)}
+  /* 하단 바 / 시트 */
+  .bottombar{position:fixed;left:50%;transform:translateX(-50%);bottom:0;z-index:1000;background:#fff;
+    border-radius:16px 16px 0 0;box-shadow:0 -3px 16px rgba(0,0,0,.2);padding:10px 22px 14px;
+    font-weight:800;font-size:15px;cursor:pointer;white-space:nowrap}
+  .bottombar .n{color:#2a72bd}
+  .sheet{position:fixed;left:0;right:0;bottom:0;z-index:1100;background:#fff;border-radius:18px 18px 0 0;
+    box-shadow:0 -6px 28px rgba(0,0,0,.28);max-height:72vh;overflow-y:auto;padding:8px 18px 26px;
+    transform:translateY(105%);transition:transform .28s ease}
+  .sheet.open{transform:translateY(0)}
+  @media(min-width:760px){.sheet{left:auto;right:18px;bottom:18px;width:400px;border-radius:18px;max-height:78vh}}
+  .grab{width:44px;height:5px;border-radius:99px;background:#d5dbe2;margin:6px auto 12px}
+  .sheet .close{position:absolute;top:12px;right:14px;border:0;background:#eef1f4;width:32px;height:32px;
+    border-radius:50%;font-size:16px;cursor:pointer;color:#445}
+  .sheet h2{margin:0 36px 4px 0;font-size:20px;letter-spacing:-.02em}
+  .meta{color:#687482;font-size:13px;margin-bottom:12px}
+  .tbadge{display:inline-block;color:#fff;font-size:12px;font-weight:800;border-radius:6px;padding:2px 8px;margin-right:6px}
+  .record{display:flex;gap:12px;padding:12px 0;border-top:1px solid #edf0f3}
+  .record img{width:84px;height:84px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+  .record .rph{width:84px;height:84px;border-radius:10px;flex:0 0 auto;background:#e8edf2}
+  .record .rmeta{font-size:12px;color:#8a97a5;font-weight:700}
+  .record .summary{font-size:14px;line-height:1.5;margin:3px 0 6px}
+  .record a{color:#2a72bd;font-weight:800;font-size:13px;text-decoration:none}
+  .empty{color:#8a97a5;padding:18px 0;text-align:center}
+  .leaflet-control-zoom{margin-top:118px!important}
+  @media(max-width:560px){.count{display:none}.logo{font-size:16px}.card{width:92px}.card img,.card .ph{height:58px}}
 </style>
 </head>
 <body>
-<header>
-  <h1>urban_hoh map</h1>
-  <p>도시·공간 답사 기록 지도</p>
+<div id="map"></div>
+
+<header class="topbar">
+  <div class="toprow">
+    <div class="logo">urban_hoh map<small>도시·공간 답사 기록 지도</small></div>
+    <div class="searchwrap"><span class="icon">⌕</span>
+      <input id="search" type="search" placeholder="장소·동네·키워드 검색" autocomplete="off"></div>
+    <div class="count" id="count"></div>
+  </div>
+  <div class="chiprow" id="chiprow"></div>
 </header>
 
-<div class="layout">
-  <aside>
-    <section class="panel">
-      <div class="controls">
-        <input type="search" id="search" placeholder="장소, 동네, 키워드 검색" aria-label="검색">
-        <div class="row">
-          <select id="region" aria-label="지역 필터"><option value="">전체 지역</option></select>
-          <select id="year" aria-label="연도 필터"><option value="">전체 연도</option></select>
-        </div>
-        <div class="themes" id="themes" aria-label="주제 레이어"></div>
-        <div class="count" id="count"></div>
-      </div>
-      <ul class="place-list" id="placeList"></ul>
-    </section>
-    <section class="panel" id="detail" aria-live="polite"></section>
-  </aside>
-  <div id="map" role="application" aria-label="답사지 지도"></div>
-</div>
+<div class="bottombar" id="bottombar">⌃ 지도 밖 기록 <span class="n" id="unmappedCount"></span></div>
 
-<section class="unmapped-wrap">
-  <h2 class="section">지도 밖 기록</h2>
-  <div class="unmapped-grid" id="unmapped"></div>
+<section class="sheet" id="sheet">
+  <div class="grab"></div>
+  <button class="close" id="sheetClose" aria-label="닫기">✕</button>
+  <div id="sheetBody"></div>
 </section>
-
-<footer>핀을 누르거나 목록에서 장소를 고르면 답사 기록과 게시글 링크를 볼 수 있습니다.</footer>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
@@ -107,184 +103,197 @@
     "스마트시티":"#7c4dbd", "정비·재생":"#c75b39", "역사·문화":"#a8842c",
     "행사·학술":"#8a6d3b", "기타":"#7a828c"
   };
-  function colorOf(theme){ return THEME_COLORS[theme] || "#7a828c"; }
-  function esc(s){
-    return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
-      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
-    });
-  }
-  function yearOf(d){ return String(d || "").slice(0,4); }
-  function latestDate(place){
-    return place.records.reduce(function(m,r){ return r.date > m ? r.date : m; }, "");
-  }
+  var CARD_ZOOM = 9; // 이 줌 이상에서 사진 카드, 미만에서는 점
+  function colorOf(t){ return THEME_COLORS[t] || "#7a828c"; }
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+  function yearOf(d){ return String(d||"").slice(0,4); }
+  function latestRec(p){ return p.records.slice().sort(function(a,b){return b.date<a.date?-1:1;})[0]; }
 
-  var map = L.map("map", {scrollWheelZoom:true}).setView([36.6,127.9], 7);
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  var map = L.map("map",{zoomControl:true}).setView([36.6,127.9],6);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{
+    maxZoom:19,
+    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
   }).addTo(map);
 
-  var state = { places:[], unmapped:[], themes:new Set(), selectedId:null, markers:{} };
-  var els = {
-    search: document.getElementById("search"),
-    region: document.getElementById("region"),
-    year: document.getElementById("year"),
-    themes: document.getElementById("themes"),
-    count: document.getElementById("count"),
-    list: document.getElementById("placeList"),
-    detail: document.getElementById("detail"),
-    unmapped: document.getElementById("unmapped")
-  };
+  var state={places:[],unmapped:[],themes:new Set(),region:"",year:"",markers:{},cardMode:null,thumbs:{}};
 
-  function recordMatches(r, q, year){
-    if (year && yearOf(r.date) !== year) return false;
-    if (!q) return true;
-    return (r.category + " " + r.summary).toLowerCase().indexOf(q) !== -1;
+  // 썸네일은 thumbs.json(shortcode -> data URI)에서 비동기로 불러온다.
+  // 로딩 전에는 플레이스홀더로 렌더링하고, 도착하면 사진으로 교체한다.
+  function shortcodeOf(r){
+    if(!r) return null;
+    var m=/thumbs\/([^\/]+)\.jpg/.exec(r.image||"");
+    if(m) return m[1];
+    m=/instagram\.com\/(?:p|reel|reels)\/([^\/\?]+)/.exec(r.url||"");
+    return m?m[1]:null;
   }
-  function placeMatches(p, q, region, year){
-    if (!state.themes.has(p.theme)) return false;
-    if (region && p.region !== region) return false;
-    if (year && !p.records.some(function(r){ return yearOf(r.date) === year; })) return false;
-    if (!q) return true;
-    var hay = (p.name + " " + p.locality + " " + p.region + " " + p.theme).toLowerCase();
-    if (hay.indexOf(q) !== -1) return true;
-    return p.records.some(function(r){ return recordMatches(r, q, ""); });
+  function imageSrc(r){
+    var code=shortcodeOf(r);
+    return code && state.thumbs[code] ? state.thumbs[code] : null;
+  }
+  Promise.all([0,1,2,3,4,5,6,7].map(function(i){
+      return fetch("thumbs-parts/thumbs-"+i+".json?v="+Date.now(),{cache:"no-store"})
+        .then(function(res){ return res.ok ? res.json() : {}; })
+        .catch(function(){ return {}; });
+    }))
+    .then(function(parts){
+      var thumbs={};
+      parts.forEach(function(p){ Object.assign(thumbs,p); });
+      return thumbs;
+    })
+    .then(function(thumbs){
+      state.thumbs=thumbs||{};
+      // 지도 카드 아이콘을 사진 버전으로 다시 그림
+      if(state.places.length){ state.cardMode=null; refreshMarkers(); }
+      // 열려 있는 시트의 플레이스홀더를 사진으로 교체
+      Array.prototype.forEach.call(document.querySelectorAll("[data-thumb]"),function(el){
+        var src=state.thumbs[el.getAttribute("data-thumb")];
+        if(!src) return;
+        var img=document.createElement("img");
+        img.src=src; img.alt=""; img.loading="lazy";
+        el.parentNode.replaceChild(img,el);
+      });
+    })
+    .catch(function(){ /* 썸네일 없이 플레이스홀더로 계속 표시 */ });
+  var els={search:document.getElementById("search"),count:document.getElementById("count"),
+    chiprow:document.getElementById("chiprow"),sheet:document.getElementById("sheet"),
+    sheetBody:document.getElementById("sheetBody"),bottombar:document.getElementById("bottombar"),
+    unmappedCount:document.getElementById("unmappedCount")};
+
+  function recordMatches(r,q,year){
+    if(year && yearOf(r.date)!==year) return false;
+    if(!q) return true;
+    return (r.category+" "+r.summary).toLowerCase().indexOf(q)!==-1;
+  }
+  function placeMatches(p,q){
+    if(!state.themes.has(p.theme)) return false;
+    if(state.region && p.region!==state.region) return false;
+    if(state.year && !p.records.some(function(r){return yearOf(r.date)===state.year;})) return false;
+    if(!q) return true;
+    var hay=(p.name+" "+p.locality+" "+p.region+" "+p.theme).toLowerCase();
+    return hay.indexOf(q)!==-1 || p.records.some(function(r){return recordMatches(r,q,"");});
+  }
+  function visiblePlaces(){
+    var q=els.search.value.trim().toLowerCase();
+    return state.places.filter(function(p){return placeMatches(p,q);});
+  }
+
+  function cardIcon(p){
+    var rec=latestRec(p), color=colorOf(p.theme), src=imageSrc(rec);
+    var inner = src
+      ? '<img src="'+esc(src)+'" alt="" loading="lazy">'
+      : '<div class="ph" style="background:'+color+'">'+esc(p.name)+'</div>';
+    var badge = p.records.length>1 ? '<span class="badge">+'+(p.records.length-1)+'</span>' : '';
+    return L.divIcon({className:"pin-card",iconSize:[104,72],iconAnchor:[52,72],
+      html:'<div class="card" style="border-color:'+color+'">'+inner+badge+
+           '<div class="label">'+esc(p.name)+'</div></div>'});
+  }
+  function dotIcon(p){
+    return L.divIcon({className:"pin-card",iconSize:[16,16],iconAnchor:[8,8],
+      html:'<div class="dot-marker" style="width:16px;height:16px;background:'+colorOf(p.theme)+'"></div>'});
+  }
+  function refreshMarkers(){
+    var cardMode = map.getZoom()>=CARD_ZOOM;
+    var vis = visiblePlaces();
+    var visIds = {}; vis.forEach(function(p){visIds[p.id]=true;});
+    state.places.forEach(function(p){
+      var m=state.markers[p.id]; if(!m) return;
+      if(visIds[p.id]){ if(!map.hasLayer(m)) m.addTo(map); }
+      else if(map.hasLayer(m)) map.removeLayer(m);
+      if(state.cardMode!==cardMode) m.setIcon(cardMode?cardIcon(p):dotIcon(p));
+    });
+    state.cardMode=cardMode;
+    var total=state.places.reduce(function(n,p){return n+p.records.length;},0)+state.unmapped.length;
+    els.count.textContent="답사지 "+vis.length+"곳 · 기록 "+total+"건";
   }
 
   function recordHtml(r){
-    return '<div class="record">' +
-      '<div class="rmeta">' + esc(r.date) + ' · ' + esc(r.category) + '</div>' +
-      '<div class="summary">' + esc(r.summary) + '</div>' +
-      (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener noreferrer">게시글 보기</a>' : '') +
-      '</div>';
+    var src=imageSrc(r), code=shortcodeOf(r);
+    var thumb = src ? '<img src="'+esc(src)+'" alt="" loading="lazy">'
+              : code ? '<div class="rph" data-thumb="'+esc(code)+'"></div>' : '';
+    return '<div class="record">'+thumb+
+      '<div><div class="rmeta">'+esc(r.date)+' · '+esc(r.category)+'</div>'+
+      '<div class="summary">'+esc(r.summary)+'</div>'+
+      (r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">게시글 보기 →</a>':'')+
+      '</div></div>';
   }
+  function openSheet(html){ els.sheetBody.innerHTML=html; els.sheet.classList.add("open"); els.sheet.scrollTop=0; }
+  function closeSheet(){ els.sheet.classList.remove("open"); }
+  document.getElementById("sheetClose").addEventListener("click",closeSheet);
+  map.on("click",closeSheet);
 
-  function showDetail(place){
-    state.selectedId = place.id;
-    var recs = place.records.slice().sort(function(a,b){ return b.date < a.date ? -1 : 1; });
-    els.detail.innerHTML =
-      '<h2>' + esc(place.name) + '</h2>' +
-      '<div class="meta"><span class="badge" style="background:' + colorOf(place.theme) + '">' +
-        esc(place.theme) + '</span>' + esc(place.locality) + ' · 기록 ' + recs.length + '건</div>' +
-      recs.map(recordHtml).join("");
-    Array.prototype.forEach.call(els.list.children, function(li){
-      li.classList.toggle("selected", Number(li.dataset.id) === place.id);
-    });
+  function showDetail(p){
+    var recs=p.records.slice().sort(function(a,b){return b.date<a.date?-1:1;});
+    openSheet('<h2>'+esc(p.name)+'</h2><div class="meta"><span class="tbadge" style="background:'+
+      colorOf(p.theme)+'">'+esc(p.theme)+'</span>'+esc(p.locality)+' · 기록 '+recs.length+'건</div>'+
+      recs.map(recordHtml).join(""));
   }
+  els.bottombar.addEventListener("click",function(){
+    var q=els.search.value.trim().toLowerCase();
+    var un=state.unmapped.filter(function(r){return recordMatches(r,q,state.year);})
+      .sort(function(a,b){return b.date<a.date?-1:1;});
+    openSheet('<h2>지도 밖 기록</h2><div class="meta">특정 장소로 찍기 어려운 종합·비교 기록 '+un.length+'건</div>'+
+      (un.length?un.map(recordHtml).join(""):'<div class="empty">조건에 맞는 기록이 없습니다.</div>'));
+  });
 
-  function render(){
-    var q = els.search.value.trim().toLowerCase();
-    var region = els.region.value;
-    var year = els.year.value;
-    var visible = state.places.filter(function(p){ return placeMatches(p, q, region, year); });
-    visible.sort(function(a,b){ return latestDate(b) < latestDate(a) ? -1 : 1; });
-
-    Object.keys(state.markers).forEach(function(id){
-      var p = state.places.find(function(x){ return String(x.id) === id; });
-      var show = p && visible.indexOf(p) !== -1;
-      var m = state.markers[id];
-      if (show && !map.hasLayer(m)) m.addTo(map);
-      if (!show && map.hasLayer(m)) map.removeLayer(m);
-    });
-
-    els.count.textContent = "답사지 " + visible.length + "곳 · 전체 기록 " +
-      (state.places.reduce(function(n,p){ return n + p.records.length; }, 0) + state.unmapped.length) + "건";
-    els.list.innerHTML = visible.length ? visible.map(function(p){
-      return '<li data-id="' + p.id + '"' + (p.id === state.selectedId ? ' class="selected"' : '') + '>' +
-        '<div class="name"><span class="badge" style="background:' + colorOf(p.theme) + '">' +
-        esc(p.theme) + '</span>' + esc(p.name) + '</div>' +
-        '<div class="meta">' + esc(p.locality) + ' · ' + esc(latestDate(p)) +
-        ' · 기록 ' + p.records.length + '건</div></li>';
-    }).join("") : '<li class="empty">조건에 맞는 답사지가 없습니다.</li>';
-
-    Array.prototype.forEach.call(els.list.children, function(li){
-      if (!li.dataset.id) return;
-      li.addEventListener("click", function(){
-        var p = state.places.find(function(x){ return x.id === Number(li.dataset.id); });
-        if (!p) return;
-        showDetail(p);
-        map.flyTo([p.lat, p.lng], Math.max(map.getZoom(), 12));
-        if (window.innerWidth <= 820) {
-          els.detail.scrollIntoView({behavior:"smooth", block:"start"});
-        }
-      });
-    });
-
-    var un = state.unmapped.filter(function(r){ return recordMatches(r, q, year); })
-      .sort(function(a,b){ return b.date < a.date ? -1 : 1; });
-    els.unmapped.innerHTML = un.length ? un.map(recordHtml).join("")
-      : '<div class="empty">조건에 맞는 기록이 없습니다.</div>';
-  }
-
-  function buildControls(){
-    var regions = Array.from(new Set(state.places.map(function(p){ return p.region; }))).sort();
-    regions.forEach(function(r){
-      var o = document.createElement("option"); o.value = r; o.textContent = r;
-      els.region.appendChild(o);
-    });
-    var years = new Set();
-    state.places.forEach(function(p){ p.records.forEach(function(r){ years.add(yearOf(r.date)); }); });
-    state.unmapped.forEach(function(r){ years.add(yearOf(r.date)); });
-    Array.from(years).filter(Boolean).sort().reverse().forEach(function(y){
-      var o = document.createElement("option"); o.value = y; o.textContent = y + "년";
-      els.year.appendChild(o);
-    });
-    var themes = Array.from(new Set(state.places.map(function(p){ return p.theme; })));
-    themes.forEach(function(t){
-      state.themes.add(t);
-      var b = document.createElement("button");
-      b.type = "button"; b.className = "theme-chip on";
-      b.innerHTML = '<span class="dot" style="background:' + colorOf(t) + '"></span>' + esc(t);
-      b.addEventListener("click", function(){
-        if (state.themes.has(t)) state.themes.delete(t); else state.themes.add(t);
-        b.classList.toggle("on", state.themes.has(t));
-        render();
-      });
-      els.themes.appendChild(b);
-    });
-    [els.search, els.region, els.year].forEach(function(el){
-      el.addEventListener("input", render);
-      el.addEventListener("change", render);
-    });
-  }
-
-  fetch("data.json?v=" + Date.now(), {cache:"no-store"})
-    .then(function(res){
-      if (!res.ok) throw new Error("data.json " + res.status);
-      return res.json();
-    })
-    .then(function(data){
-      state.places = data.places || [];
-      state.unmapped = data.unmapped || [];
-      state.places.forEach(function(p){
-        var m = L.circleMarker([p.lat, p.lng], {
-          radius: 8, color: "#ffffff", weight: 2,
-          fillColor: colorOf(p.theme), fillOpacity: 0.92
+  function buildChips(){
+    var counts={};
+    state.places.forEach(function(p){counts[p.theme]=(counts[p.theme]||0)+1;});
+    Object.keys(THEME_COLORS).filter(function(t){return counts[t];})
+      .concat(Object.keys(counts).filter(function(t){return !THEME_COLORS[t];}))
+      .forEach(function(t){
+        state.themes.add(t);
+        var b=document.createElement("button");
+        b.type="button"; b.className="chip on"; b.style.borderColor=colorOf(t);
+        b.innerHTML='<span class="dot" style="background:'+colorOf(t)+'"></span>'+esc(t)+
+                    ' <span class="n">'+counts[t]+'</span>';
+        b.addEventListener("click",function(){
+          if(state.themes.has(t)) state.themes.delete(t); else state.themes.add(t);
+          b.classList.toggle("on",state.themes.has(t)); refreshMarkers();
         });
-        m.bindTooltip(p.name, {direction:"top", offset:[0,-8]});
-        var popupRecs = p.records.slice().sort(function(a,b){ return b.date < a.date ? -1 : 1; });
-        m.bindPopup(
-          '<div class="popup"><strong>' + esc(p.name) + '</strong>' +
-          '<div class="meta">' + esc(p.locality) + ' · ' + esc(p.theme) + '</div>' +
-          popupRecs.map(function(r){
-            return '<div class="popup-record">' + esc(r.date) + ' · ' + esc(r.category) +
-              (r.url ? ' <a href="' + esc(r.url) + '" target="_blank" rel="noopener noreferrer">게시글 보기</a>' : '') +
-              '</div>';
-          }).join("") + '</div>',
-          {maxWidth: 300}
-        );
-        m.on("click", function(){ showDetail(p); });
-        m.addTo(map);
-        state.markers[p.id] = m;
+        els.chiprow.appendChild(b);
       });
-      buildControls();
-      render();
-      var bounds = L.latLngBounds(state.places.map(function(p){ return [p.lat, p.lng]; }));
-      if (bounds.isValid()) map.fitBounds(bounds.pad(0.08));
+    function addSelect(label,values,onChange){
+      var wrap=document.createElement("span"); wrap.className="chip on";
+      var sel=document.createElement("select");
+      sel.innerHTML='<option value="">'+label+'</option>'+values.map(function(v){
+        return '<option value="'+esc(v)+'">'+esc(v)+'</option>'; }).join("");
+      sel.addEventListener("change",function(){ onChange(sel.value); refreshMarkers(); });
+      wrap.appendChild(sel); els.chiprow.appendChild(wrap);
+    }
+    addSelect("전체 지역",Array.from(new Set(state.places.map(function(p){return p.region;}))).sort(),
+      function(v){state.region=v;});
+    var years=new Set();
+    state.places.forEach(function(p){p.records.forEach(function(r){years.add(yearOf(r.date));});});
+    state.unmapped.forEach(function(r){years.add(yearOf(r.date));});
+    addSelect("전체 연도",Array.from(years).filter(Boolean).sort().reverse().map(function(y){return y;}),
+      function(v){state.year=v;});
+  }
+
+  els.search.addEventListener("input",refreshMarkers);
+  els.search.addEventListener("keydown",function(e){
+    if(e.key!=="Enter") return;
+    var vis=visiblePlaces();
+    if(vis.length){ map.flyTo([vis[0].lat,vis[0].lng],Math.max(map.getZoom(),11)); showDetail(vis[0]); }
+  });
+  map.on("zoomend",refreshMarkers);
+
+  fetch("data.json?v="+Date.now(),{cache:"no-store"})
+    .then(function(res){ if(!res.ok) throw new Error("data.json "+res.status); return res.json(); })
+    .then(function(data){
+      state.places=data.places||[]; state.unmapped=data.unmapped||[];
+      els.unmappedCount.textContent=state.unmapped.length;
+      state.places.forEach(function(p){
+        var m=L.marker([p.lat,p.lng],{icon:dotIcon(p),title:p.name});
+        m.on("click",function(){ showDetail(p); });
+        state.markers[p.id]=m;
+      });
+      buildChips();
+      var bounds=L.latLngBounds(state.places.map(function(p){return [p.lat,p.lng];}));
+      if(bounds.isValid()) map.fitBounds(bounds.pad(0.08));
+      refreshMarkers();
     })
-    .catch(function(err){
-      els.count.textContent = "데이터를 불러오지 못했습니다. (" + err.message + ")";
-    });
+    .catch(function(err){ els.count.textContent="데이터를 불러오지 못했습니다. ("+err.message+")"; });
 })();
 </script>
 </body>
