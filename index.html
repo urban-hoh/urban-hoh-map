@@ -119,9 +119,10 @@
   }
 
   var map = L.map("map", {scrollWheelZoom:true}).setView([36.6,127.9], 7);
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
+    maxZoom: 20,
+    subdomains: "abcd",
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
   }).addTo(map);
 
   var state = { places:[], unmapped:[], themes:new Set(), selectedId:null, markers:{} };
@@ -262,6 +263,17 @@
           fillColor: colorOf(p.theme), fillOpacity: 0.92
         });
         m.bindTooltip(p.name, {direction:"top", offset:[0,-8]});
+        var popupRecs = p.records.slice().sort(function(a,b){ return b.date < a.date ? -1 : 1; });
+        m.bindPopup(
+          '<div class="popup"><strong>' + esc(p.name) + '</strong>' +
+          '<div class="meta">' + esc(p.locality) + ' · ' + esc(p.theme) + '</div>' +
+          popupRecs.map(function(r){
+            return '<div class="popup-record">' + esc(r.date) + ' · ' + esc(r.category) +
+              (r.url ? ' <a href="' + esc(r.url) + '" target="_blank" rel="noopener noreferrer">게시글 보기</a>' : '') +
+              '</div>';
+          }).join("") + '</div>',
+          {maxWidth: 300}
+        );
         m.on("click", function(){ showDetail(p); });
         m.addTo(map);
         state.markers[p.id] = m;
