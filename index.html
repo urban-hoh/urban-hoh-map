@@ -36,12 +36,12 @@
   .chip select{border:0;background:transparent;font:inherit;font-weight:700;outline:none;cursor:pointer}
   /* 사진 카드 마커 */
   .pin-card{background:transparent;border:0}
-  .card{position:relative;margin:0 auto;width:104px;height:72px;border-radius:10px;overflow:hidden;background:#fff;
+  .card{position:relative;margin:0 auto;width:84px;height:84px;border-radius:10px;overflow:hidden;background:#fff;
     border:3px solid #999;box-shadow:0 3px 10px rgba(0,0,0,.35);cursor:pointer}
-  .card img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+  .card img{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;object-position:center}
   .card .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;
     font-weight:800;font-size:13px;padding:4px;text-align:center}
-  .card .label{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:12px 6px 4px;color:#fff;font-size:12px;
+  .card .label{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:14px 5px 4px;color:#fff;font-size:11px;
     font-weight:800;line-height:1.2;text-shadow:0 1px 3px rgba(0,0,0,.8);
     background:linear-gradient(180deg,transparent,rgba(0,0,0,.72));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .card .badge{position:absolute;top:4px;right:4px;z-index:3;background:rgba(255,255,255,.95);color:#222;
@@ -102,7 +102,7 @@
     color:#fff;font-size:34px;font-weight:800;line-height:1;text-shadow:0 1px 4px rgba(0,0,0,.35);display:none}
   .bm-opt.on .bm-check{display:block}
   .bm-opt.on .bm-label{color:#2a72bd}
-  @media(max-width:560px){.count{display:none}.logo{font-size:16px}.card{width:92px;height:64px}}
+  @media(max-width:560px){.count{display:none}.logo{font-size:16px}.card{width:76px;height:76px}}
 </style>
 </head>
 <body>
@@ -299,7 +299,7 @@
       ? '<img src="'+esc(src)+'" alt="" loading="lazy">'
       : '<div class="ph" style="background:'+color+'">'+esc(p.name)+'</div>';
     var badge = p.records.length>1 ? '<span class="badge">+'+(p.records.length-1)+'</span>' : '';
-    return L.divIcon({className:"pin-card",iconSize:[104,72],iconAnchor:[52,72],
+    return L.divIcon({className:"pin-card",iconSize:[84,84],iconAnchor:[42,84],
       html:'<div class="card" style="border-color:'+color+'">'+inner+badge+
            '<div class="label">'+esc(p.name)+'</div></div>'});
   }
