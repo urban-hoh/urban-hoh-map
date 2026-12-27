@@ -325,16 +325,23 @@
       var wrap=document.createElement("span"); wrap.className="chip on";
       var sel=document.createElement("select");
       sel.innerHTML='<option value="">'+label+'</option>'+values.map(function(v){
-        return '<option value="'+esc(v)+'">'+esc(v)+'</option>'; }).join("");
+        var val=Array.isArray(v)?v[0]:v, lab=Array.isArray(v)?v[1]:v;
+        return '<option value="'+esc(val)+'">'+esc(lab)+'</option>'; }).join("");
       sel.addEventListener("change",function(){ onChange(sel.value); refreshMarkers(); });
       wrap.appendChild(sel); els.chiprow.appendChild(wrap);
     }
-    addSelect("전체 지역",Array.from(new Set(state.places.map(function(p){return p.region;}))).sort(),
+    var regionCounts={};
+    state.places.forEach(function(p){regionCounts[p.region]=(regionCounts[p.region]||0)+1;});
+    addSelect("전체 지역 ("+state.places.length+")",
+      Object.keys(regionCounts).sort().map(function(r){return [r,r+" ("+regionCounts[r]+")"]; }),
       function(v){state.region=v;});
-    var years=new Set();
-    state.places.forEach(function(p){p.records.forEach(function(r){years.add(yearOf(r.date));});});
-    state.unmapped.forEach(function(r){years.add(yearOf(r.date));});
-    addSelect("전체 연도",Array.from(years).filter(Boolean).sort().reverse().map(function(y){return y;}),
+    var yearCounts={};
+    state.places.forEach(function(p){
+      var ys=new Set(p.records.map(function(r){return yearOf(r.date);}));
+      ys.forEach(function(y){ if(y) yearCounts[y]=(yearCounts[y]||0)+1; });
+    });
+    addSelect("전체 연도",
+      Object.keys(yearCounts).sort().reverse().map(function(y){return [y,y+" ("+yearCounts[y]+")"]; }),
       function(v){state.year=v;});
   }
 
