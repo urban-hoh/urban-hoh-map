@@ -78,7 +78,7 @@
   },
   {
    "id": 4,
-   "name": "야탑동",
+   "name": "NC백화점 야탑점",
    "locality": "경기도 성남시 분당구",
    "region": "수도권",
    "theme": "기타",
@@ -341,7 +341,7 @@
    "records": [
     {
      "date": "2025-07-29",
-     "category": "도시역사•문화",
+     "category": "도시 장소성",
      "summary": "오사카 주택가 골목의 소규모 주차장과 상점, 주거 형태에서 생활문화를 읽은 기록.",
      "url": "https://www.instagram.com/p/DM5H9N2yeVx/",
      "image": "thumbs/DM5H9N2yeVx.jpg"
@@ -400,7 +400,7 @@
   },
   {
    "id": 18,
-   "name": "필리핀 막탄 뉴타운",
+   "name": "막탄 뉴타운",
    "locality": "라푸라푸시, 필리핀",
    "region": "필리핀",
    "theme": "신도시",
@@ -446,7 +446,7 @@
    "name": "국회의사당",
    "locality": "서울특별시 영등포구",
    "region": "수도권",
-   "theme": "도시역사•문화",
+   "theme": "도시 장소성",
    "lat": 37.53300942,
    "lng": 126.91637023,
    "records": [
@@ -529,7 +529,7 @@
   },
   {
    "id": 24,
-   "name": "서울대학교",
+   "name": "서울대학교 환경대학원",
    "locality": "서울특별시 관악구",
    "region": "수도권",
    "theme": "학술활동•컨퍼런스",
@@ -581,7 +581,7 @@
    "records": [
     {
      "date": "2025-05-28",
-     "category": "도시역사•문화",
+     "category": "도시 장소성",
      "summary": "좁은 골목과 낮은 주택이 섞인 자양동의 일상 풍경과 장소성을 기록.",
      "url": "https://www.instagram.com/p/DKM4duTS60d/",
      "image": "thumbs/DKM4duTS60d.jpg"
@@ -707,14 +707,14 @@
    "records": [
     {
      "date": "2025-09-22",
-     "category": "도시역사•문화",
+     "category": "도시 장소성",
      "summary": "문화·휴식 거점 Z Valley의 층별 구성과 공간 의도를 설명한 출품작 소개.",
      "url": "https://www.instagram.com/p/DO7mB0AElYp/",
      "image": "thumbs/DO7mB0AElYp.jpg"
     },
     {
      "date": "2025-09-22",
-     "category": "도시역사•문화",
+     "category": "도시 장소성",
      "summary": "구로공단 노동자들의 기억을 되살리는 문화 거점 제안의 사이트 분석.",
      "url": "https://www.instagram.com/p/DO5yWMlko_N/",
      "image": "thumbs/DO5yWMlko_N.jpg"
@@ -723,7 +723,7 @@
   },
   {
    "id": 34,
-   "name": "위례신도시",
+   "name": "위례선",
    "locality": "경기도 성남시 수정구",
    "region": "수도권",
    "theme": "교통•역세권 개발",
@@ -762,13 +762,13 @@
    "name": "부산타워",
    "locality": "부산광역시 중구",
    "region": "영남",
-   "theme": "도시역사•문화",
+   "theme": "도시 장소성",
    "lat": 35.10065877,
    "lng": 129.0324707,
    "records": [
     {
      "date": "2025-12-30",
-     "category": "도시역사•문화",
+     "category": "도시 장소성",
      "summary": "부산타워 야경 속에서 시장 건축물들이 만드는 가로망과 도시 구조를 관찰.",
      "url": "https://www.instagram.com/p/DS57ZyTEu7r/",
      "image": "thumbs/DS57ZyTEu7r.jpg"
@@ -780,13 +780,13 @@
    "name": "광화문광장",
    "locality": "서울특별시 종로구",
    "region": "수도권",
-   "theme": "도시역사•문화",
+   "theme": "도시 장소성",
    "lat": 37.57279789,
    "lng": 126.97690422,
    "records": [
     {
      "date": "2026-01-09",
-     "category": "도시역사•문화",
+     "category": "도시 장소성",
      "summary": "광화문스퀘어 옥외전광판 사업을 두고 역사적 장소의 상업화 딜레마를 검토.",
      "url": "https://www.instagram.com/p/DTS0xW0kvkI/",
      "image": "thumbs/DTS0xW0kvkI.jpg"
@@ -1064,13 +1064,13 @@
    "name": "종묘",
    "locality": "서울특별시 종로구",
    "region": "수도권",
-   "theme": "도시역사•문화",
+   "theme": "도시 장소성",
    "lat": 37.57460454,
    "lng": 126.99397056,
    "records": [
     {
      "date": "2026-04-15",
-     "category": "도시역사•문화",
+     "category": "도시 장소성",
      "summary": "종묘의 축선과 세운4구역 고층 재개발이 경관에 미칠 영향을 우려한 답사.",
      "url": "https://www.instagram.com/p/DXUSG8sEoPg/",
      "image": "thumbs/DXUSG8sEoPg.jpg"
@@ -1082,13 +1082,13 @@
    "name": "덕수궁",
    "locality": "서울특별시 중구",
    "region": "수도권",
-   "theme": "도시역사•문화",
+   "theme": "도시 장소성",
    "lat": 37.56626951,
    "lng": 126.97480681,
    "records": [
     {
      "date": "2026-04-15",
-     "category": "도시역사•문화",
+     "category": "도시 장소성",
      "summary": "덕수궁의 개방적 공간과 현대 경관의 공존을 종묘와 비교한 답사.",
      "url": "https://www.instagram.com/p/DXX4xQ5ktHX/",
      "image": "thumbs/DXX4xQ5ktHX.jpg"
@@ -1226,20 +1226,20 @@
    "name": "서울역사박물관",
    "locality": "서울특별시 종로구",
    "region": "수도권",
-   "theme": "도시역사•문화",
+   "theme": "도시 장소성",
    "lat": 37.57042684,
    "lng": 126.97045818,
    "records": [
     {
      "date": "2026-11-30",
-     "category": "도시역사•문화",
+     "category": "도시 장소성",
      "summary": "첫 서울도시기본계획의 목표와 실제 성장의 간극, 계획 수정의 필요성을 정리.",
      "url": "https://www.instagram.com/p/DgW8Iu-EmyK/",
      "image": "thumbs/DgW8Iu-EmyK.jpg"
     },
     {
      "date": "2026-11-26",
-     "category": "도시역사•문화",
+     "category": "도시 장소성",
      "summary": "1966년 도시계획 전시와 시민 반응을 되짚은 대관람 기록.",
      "url": "https://www.instagram.com/p/DgM18YTktJq/",
      "image": "thumbs/DgM18YTktJq.jpg"
