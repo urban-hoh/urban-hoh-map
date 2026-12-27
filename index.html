@@ -148,6 +148,11 @@
   };
   var CARD_ZOOM = 9; // 이 줌 이상에서 사진 카드, 미만에서는 점
   function colorOf(t){ return THEME_COLORS[t] || "#7a828c"; }
+  // theme/category는 문자열 또는 배열(다중 카테고리) 모두 허용
+  function asArray(v){ return Array.isArray(v) ? v.filter(Boolean) : (v ? [v] : []); }
+  function themesOf(p){ return asArray(p && p.theme); }
+  function primaryTheme(p){ return themesOf(p)[0]; }
+  function catsOf(r){ return asArray(r && r.category); }
   function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){
     return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
   function yearOf(d){ return String(d||"").slice(0,4); }
@@ -273,14 +278,14 @@
   function recordMatches(r,q,year){
     if(year && yearOf(r.date)!==year) return false;
     if(!q) return true;
-    return (r.category+" "+r.summary).toLowerCase().indexOf(q)!==-1;
+    return (catsOf(r).join(" ")+" "+r.summary).toLowerCase().indexOf(q)!==-1;
   }
   function placeMatches(p,q){
-    if(state.themes.size && !state.themes.has(p.theme)) return false;
+    if(state.themes.size && !themesOf(p).some(function(t){return state.themes.has(t);})) return false;
     if(state.region && p.region!==state.region) return false;
     if(state.year && !p.records.some(function(r){return yearOf(r.date)===state.year;})) return false;
     if(!q) return true;
-    var hay=(p.name+" "+p.locality+" "+p.region+" "+p.theme).toLowerCase();
+    var hay=(p.name+" "+p.locality+" "+p.region+" "+themesOf(p).join(" ")).toLowerCase();
     return hay.indexOf(q)!==-1 || p.records.some(function(r){return recordMatches(r,q,"");});
   }
   function visiblePlaces(){
@@ -289,7 +294,7 @@
   }
 
   function cardIcon(p){
-    var rec=latestRec(p), color=colorOf(p.theme), src=imageSrc(rec);
+    var rec=latestRec(p), color=colorOf(primaryTheme(p)), src=imageSrc(rec);
     var inner = src
       ? '<img src="'+esc(src)+'" alt="" loading="lazy">'
       : '<div class="ph" style="background:'+color+'">'+esc(p.name)+'</div>';
@@ -300,7 +305,7 @@
   }
   function dotIcon(p){
     return L.divIcon({className:"pin-card",iconSize:[16,16],iconAnchor:[8,8],
-      html:'<div class="dot-marker" style="width:16px;height:16px;background:'+colorOf(p.theme)+'"></div>'});
+      html:'<div class="dot-marker" style="width:16px;height:16px;background:'+colorOf(primaryTheme(p))+'"></div>'});
   }
   function refreshMarkers(){
     var cardMode = map.getZoom()>=CARD_ZOOM;
@@ -325,7 +330,7 @@
     var thumb = src ? '<img src="'+esc(src)+'" alt="" loading="lazy">'
               : code ? '<div class="rph" data-thumb="'+esc(code)+'"></div>' : '';
     return '<div class="record">'+thumb+
-      '<div><div class="rmeta">'+esc(r.date)+' · '+esc(r.category)+'</div>'+
+      '<div><div class="rmeta">'+esc(r.date)+' · '+esc(catsOf(r).join(", "))+'</div>'+
       '<div class="summary">'+esc(r.summary)+'</div>'+
       (r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">게시글 보기 →</a>':'')+
       '</div></div>';
@@ -337,8 +342,10 @@
 
   function showDetail(p){
     var recs=p.records.slice().sort(function(a,b){return b.date<a.date?-1:1;});
-    openSheet('<h2>'+esc(p.name)+'</h2><div class="meta"><span class="tbadge" style="background:'+
-      colorOf(p.theme)+'">'+esc(p.theme)+'</span>'+esc(p.locality)+' · 기록 '+recs.length+'건</div>'+
+    var badges=themesOf(p).map(function(t){
+      return '<span class="tbadge" style="background:'+colorOf(t)+'">'+esc(t)+'</span>';
+    }).join("");
+    openSheet('<h2>'+esc(p.name)+'</h2><div class="meta">'+badges+esc(p.locality)+' · 기록 '+recs.length+'건</div>'+
       recs.map(recordHtml).join(""));
   }
   els.bottombar.addEventListener("click",function(){
@@ -351,7 +358,7 @@
 
   function buildChips(){
     var counts={};
-    state.places.forEach(function(p){counts[p.theme]=(counts[p.theme]||0)+1;});
+    state.places.forEach(function(p){themesOf(p).forEach(function(t){counts[t]=(counts[t]||0)+1;});});
     Object.keys(THEME_COLORS).filter(function(t){return counts[t];})
       .concat(Object.keys(counts).filter(function(t){return !THEME_COLORS[t];}))
       .forEach(function(t){
