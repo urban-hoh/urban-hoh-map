@@ -113,8 +113,7 @@
     background:rgba(30,34,40,.92);color:#fff;font-size:13px;font-weight:700;padding:9px 16px;border-radius:999px;
     opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;white-space:nowrap}
   .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-  .gps-dot{width:18px;height:18px;border-radius:50%;background:#2a72bd;border:3px solid #fff;
-    box-shadow:0 1px 6px rgba(0,0,0,.45)}
+  .gps-arrow{width:30px;height:30px;filter:drop-shadow(0 1px 3px rgba(0,0,0,.45));transition:transform .3s}
   @media(max-width:560px){.count{display:none}.logo{font-size:16px}.card{width:76px;height:76px}}
 </style>
 </head>
@@ -260,11 +259,13 @@
   function onGpsPos(pos){
     var latlng=[pos.coords.latitude,pos.coords.longitude];
     if(!gpsMarker){
-      gpsMarker=L.marker(latlng,{icon:L.divIcon({className:"",html:'<div class="gps-dot"></div>',iconSize:[18,18],iconAnchor:[9,9]}),interactive:false}).addTo(map);
-      gpsCircle=L.circle(latlng,{radius:pos.coords.accuracy||0,color:"#2a72bd",weight:1,fillColor:"#2a72bd",fillOpacity:.15,interactive:false}).addTo(map);
+      gpsMarker=L.marker(latlng,{icon:L.divIcon({className:"",html:'<div class="gps-arrow" id="gpsArrow"><svg viewBox="0 0 30 30" width="30" height="30"><circle cx="15" cy="15" r="13" fill="rgba(255,255,255,.92)" stroke="#e03131" stroke-width="2"/><path d="M15 4 L20 21 L15 17.5 L10 21 Z" fill="#e03131"/></svg></div>',iconSize:[30,30],iconAnchor:[15,15]}),interactive:false,zIndexOffset:1000}).addTo(map);
+      gpsCircle=L.circle(latlng,{radius:pos.coords.accuracy||0,color:"#e03131",weight:1,fillColor:"#e03131",fillOpacity:.15,interactive:false}).addTo(map);
     }else{
       gpsMarker.setLatLng(latlng); gpsCircle.setLatLng(latlng); gpsCircle.setRadius(pos.coords.accuracy||0);
     }
+    var el=document.getElementById("gpsArrow");
+    if(el && pos.coords.heading!=null && !isNaN(pos.coords.heading)) el.style.transform="rotate("+pos.coords.heading+"deg)";
     if(gpsFirstFix){ gpsFirstFix=false; map.flyTo(latlng,Math.max(map.getZoom(),15)); }
   }
   function onGpsErr(){ stopGps(); showToast("위치 권한이 필요해요"); }
