@@ -214,7 +214,7 @@
       btn.innerHTML=LAYERS_SVG;
       btn.addEventListener("click",function(){
         updateBmSelected();
-        bmSheet.classList.toggle("open");
+        closeSheet(); bmSheet.classList.toggle("open");
       });
       div.appendChild(btn);
       L.DomEvent.disableClickPropagation(div);
@@ -329,7 +329,7 @@
       (r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">게시글 보기 →</a>':'')+
       '</div></div>';
   }
-  function openSheet(html){ els.sheetBody.innerHTML=html; els.sheet.classList.add("open"); els.sheet.scrollTop=0; }
+  function openSheet(html){ closeBmSheet(); els.sheetBody.innerHTML=html; els.sheet.classList.add("open"); els.sheet.scrollTop=0; }
   function closeSheet(){ els.sheet.classList.remove("open"); }
   document.getElementById("sheetClose").addEventListener("click",closeSheet);
   map.on("click",closeSheet);
