@@ -190,7 +190,7 @@
     return (r.category+" "+r.summary).toLowerCase().indexOf(q)!==-1;
   }
   function placeMatches(p,q){
-    if(!state.themes.has(p.theme)) return false;
+    if(state.themes.size && !state.themes.has(p.theme)) return false;
     if(state.region && p.region!==state.region) return false;
     if(state.year && !p.records.some(function(r){return yearOf(r.date)===state.year;})) return false;
     if(!q) return true;
@@ -269,14 +269,15 @@
     Object.keys(THEME_COLORS).filter(function(t){return counts[t];})
       .concat(Object.keys(counts).filter(function(t){return !THEME_COLORS[t];}))
       .forEach(function(t){
-        state.themes.add(t);
         var b=document.createElement("button");
-        b.type="button"; b.className="chip on"; b.style.borderColor=colorOf(t);
+        b.type="button"; b.className="chip on"; b.dataset.theme=t; b.style.borderColor=colorOf(t);
         b.innerHTML='<span class="dot" style="background:'+colorOf(t)+'"></span>'+esc(t)+
                     ' <span class="n">'+counts[t]+'</span>';
         b.addEventListener("click",function(){
           if(state.themes.has(t)) state.themes.delete(t); else state.themes.add(t);
-          b.classList.toggle("on",state.themes.has(t)); refreshMarkers();
+          els.chiprow.querySelectorAll("button.chip").forEach(function(c){
+            c.classList.toggle("on",!state.themes.size||state.themes.has(c.dataset.theme)); });
+          refreshMarkers();
         });
         els.chiprow.appendChild(b);
       });
