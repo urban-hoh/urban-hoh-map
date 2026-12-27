@@ -63,13 +63,19 @@
    "name": "서울대학교",
    "locality": "서울특별시 관악구",
    "region": "수도권",
-   "theme": "기타",
+   "theme": [
+    "학술활동•컨퍼런스",
+    "기타"
+   ],
    "lat": 37.464223,
    "lng": 126.952242,
    "records": [
     {
      "date": "2022-02-04",
-     "category": "기타",
+     "category": [
+      "학술활동•컨퍼런스",
+      "기타"
+     ],
      "summary": "넓은 캠퍼스의 길 찾기와 중앙부 건물 접근성을 체감한 서울대 방문 기록.",
      "url": "https://www.instagram.com/p/CZjnaiwhTN6/",
      "image": "thumbs/CZjnaiwhTN6.jpg"
@@ -146,16 +152,22 @@
   },
   {
    "id": 7,
-   "name": "토지주택박물관",
+   "name": "LH 토지주택박물관",
    "locality": "경상남도 진주시",
    "region": "영남",
-   "theme": "신도시",
+   "theme": [
+    "신도시",
+    "학술활동•컨퍼런스"
+   ],
    "lat": 35.17822767,
    "lng": 128.14782742,
    "records": [
     {
      "date": "2024-01-24",
-     "category": "신도시",
+     "category": [
+      "신도시",
+      "학술활동•컨퍼런스"
+     ],
      "summary": "한국형 신도시와 아파트 주거의 발전 과정을 살펴본 박물관 관람 기록.",
      "url": "https://www.instagram.com/p/C2fJFIxLBMu/",
      "image": "thumbs/C2fJFIxLBMu.jpg"
@@ -169,6 +181,7 @@
    "region": "영남",
    "theme": [
     "신도시",
+    "교통•역세권 개발",
     "수변도시",
     "스마트시티•Urban AI"
    ],
