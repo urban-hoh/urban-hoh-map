@@ -164,26 +164,27 @@
         attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
       })
     ]),
-    "위성 지도":L.layerGroup([
-      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{
-        maxZoom:21,maxNativeZoom:17,
-        attribution:'Tiles &copy; Esri &mdash; Source: Esri, i-cubed, USDA, USGS, AEX, GeoEye, Getmapping, Aerogrid, IGN, IGP, UPR-EGP, and the GIS User Community'
+    "위성 지도":L.tileLayer("https://mt{s}.google.com/vt/lyrs=y&x={x}&y={y}&z={z}",{
+      maxZoom:21,maxNativeZoom:20,subdomains:"0123",
+      attribution:'Imagery &copy; Google'
+    }),
+    "교통 지도":L.layerGroup([
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{
+        maxZoom:21,maxNativeZoom:19,
+        attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
       }),
-      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{
-        maxZoom:21,maxNativeZoom:17
+      L.tileLayer("https://{s}.tiles.openrailwaymap.org/standard/{z}/{x}/{y}.png",{
+        maxZoom:21,maxNativeZoom:19,subdomains:"abc",opacity:0.9,
+        attribution:'<a href="https://www.openrailwaymap.org/">OpenRailwayMap</a>'
       })
-    ]),
-    "교통 지도":L.tileLayer("https://{s}.tile-cyclosm.openstreetmap.fr/cyclosm/{z}/{x}/{y}.png",{
-      maxZoom:21,maxNativeZoom:20,subdomains:"abc",updateWhenIdle:false,keepBuffer:4,
-      attribution:'<a href="https://www.cyclosm.org">CyclOSM</a> | &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-    })
+    ])
   };
   basemaps["일반 지도"].addTo(map);
   var currentBase="일반 지도";
   var bmPreviews={
     "일반 지도":"https://tile.openstreetmap.org/15/27951/12692.png",
-    "위성 지도":"https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/15/12692/27951",
-    "교통 지도":"https://a.tile-cyclosm.openstreetmap.fr/cyclosm/15/27951/12692.png"
+    "위성 지도":"https://mt1.google.com/vt/lyrs=y&x=27951&y=12692&z=15",
+    "교통 지도":"https://a.tiles.openrailwaymap.org/standard/15/27951/12692.png"
   };
   var bmSheet=document.getElementById("bmSheet");
   var bmOptions=document.getElementById("bmOptions");
