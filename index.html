@@ -71,6 +71,16 @@
   .empty{color:#8a97a5;padding:18px 0;text-align:center}
   .leaflet-control-zoom{margin-top:118px!important}
   .leaflet-control-layers{margin-top:118px!important;border-radius:10px!important;box-shadow:0 1px 5px rgba(0,0,0,.25)!important;font-size:14px}
+  .basemap-ctl{margin-top:118px;background:#fff;border-radius:10px;box-shadow:0 1px 5px rgba(0,0,0,.25);overflow:hidden}
+  .basemap-ctl .bm-btn{width:36px;height:36px;border:0;background:#fff;cursor:pointer;font-size:18px}
+  .basemap-ctl .bm-panel{display:none;padding:8px}
+  .basemap-ctl.open .bm-panel{display:block}
+  .basemap-ctl.open .bm-btn{display:none}
+  .bm-opt{display:block;width:132px;border:2px solid transparent;border-radius:8px;padding:0;margin:0 0 8px;background:#fff;cursor:pointer;text-align:center;font:inherit}
+  .bm-opt:last-child{margin-bottom:0}
+  .bm-opt img{display:block;width:100%;height:72px;object-fit:cover;border-radius:6px}
+  .bm-opt span{display:block;padding:4px 0 2px;font-size:13px;font-weight:700;color:#333}
+  .bm-opt.on{border-color:#1644D6}
   @media(max-width:560px){.count{display:none}.logo{font-size:16px}.card{width:92px;height:64px}}
 </style>
 </head>
@@ -138,7 +148,37 @@
     })
   };
   basemaps["일반 지도"].addTo(map);
-  L.control.layers(basemaps,null,{position:"topright",collapsed:true}).addTo(map);
+  var currentBase="일반 지도";
+  var bmPreviews={
+    "일반 지도":"https://tile.openstreetmap.org/15/27951/12692.png",
+    "위성 지도":"https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/15/12692/27951",
+    "교통 지도":"https://a.tile-cyclosm.openstreetmap.fr/cyclosm/15/27951/12692.png"
+  };
+  var BasemapControl=L.Control.extend({
+    options:{position:"topright"},
+    onAdd:function(){
+      var div=L.DomUtil.create("div","basemap-ctl");
+      div.innerHTML='<button type="button" class="bm-btn" title="지도 종류" aria-label="지도 종류">\u{1F5FA}</button><div class="bm-panel"></div>';
+      var panel=div.querySelector(".bm-panel");
+      Object.keys(basemaps).forEach(function(name){
+        var b=document.createElement("button"); b.type="button";
+        b.className="bm-opt"+(name===currentBase?" on":""); b.dataset.name=name;
+        b.innerHTML='<img src="'+bmPreviews[name]+'" alt="'+name+' 미리보기 (건국대학교)"><span>'+name+'</span>';
+        b.addEventListener("click",function(){
+          if(name!==currentBase){ map.removeLayer(basemaps[currentBase]); basemaps[name].addTo(map); currentBase=name; }
+          panel.querySelectorAll(".bm-opt").forEach(function(o){o.classList.toggle("on",o.dataset.name===currentBase);});
+          div.classList.remove("open");
+        });
+        panel.appendChild(b);
+      });
+      div.querySelector(".bm-btn").addEventListener("click",function(){ div.classList.add("open"); });
+      L.DomEvent.disableClickPropagation(div);
+      L.DomEvent.disableScrollPropagation(div);
+      return div;
+    }
+  });
+  map.addControl(new BasemapControl());
+  map.on("click",function(){ var d=document.querySelector(".basemap-ctl"); if(d) d.classList.remove("open"); });
 
   var state={places:[],unmapped:[],themes:new Set(),region:"",year:"",markers:{},cardMode:null,thumbs:{}};
 
