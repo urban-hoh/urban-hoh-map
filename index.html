@@ -115,10 +115,13 @@
   .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
   .gps-arrow{width:30px;height:30px;filter:drop-shadow(0 1px 3px rgba(0,0,0,.45));transition:transform .3s}
   @media(max-width:560px){.count{display:none}.logo{font-size:16px}.card{width:76px;height:76px}}
+
+  #credit{position:absolute;left:8px;bottom:8px;z-index:800;font-size:10px;font-weight:700;
+    color:rgba(0,0,0,.55);text-shadow:0 1px 2px rgba(255,255,255,.9);pointer-events:none;letter-spacing:.02em}
 </style>
 </head>
 <body>
-<div id="map"></div>
+<div id="map"></div><div id="credit">© OpenStreetMap · Esri</div>
 
 <header class="topbar">
   <div class="toprow">
@@ -172,7 +175,7 @@
   function yearOf(d){ return String(d||"").slice(0,4); }
   function latestRec(p){ return p.records.slice().sort(function(a,b){return b.date<a.date?-1:1;})[0]; }
 
-  var map = L.map("map",{zoomControl:true,maxZoom:21,zoomSnap:0.5,wheelPxPerZoomLevel:90}).setView([36.6,127.9],6);
+  var map = L.map("map",{zoomControl:true,attributionControl:false,maxZoom:21,zoomSnap:0.5,wheelPxPerZoomLevel:90}).setView([36.6,127.9],6);
   var basemaps={
     "일반 지도":L.layerGroup([
       L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",{
@@ -213,6 +216,7 @@
       if(name!==currentBase){
         map.removeLayer(basemaps[currentBase]);
         basemaps[name].addTo(map);
+        document.getElementById("credit").textContent={"일반 지도":"© OpenStreetMap · Esri","위성 지도":"Imagery © Google","교통 지도":"© MeMoMaps · OpenStreetMap"}[name]||"";
         if(basemaps[name].eachLayer) basemaps[name].eachLayer(function(l){ if(l.bringToBack) l.bringToBack(); });
         else if(basemaps[name].bringToBack) basemaps[name].bringToBack();
         currentBase=name;
