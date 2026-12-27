@@ -74,7 +74,7 @@
   /* 지도 유형 전환 버튼 (줌 버튼 반대편 오른쪽) */
   .leaflet-top .basemap-ctl{margin-top:118px!important;margin-right:12px!important}
   .basemap-ctl .bm-btn{display:flex;align-items:center;justify-content:center;width:44px;height:44px;
-    border:0;border-radius:50%;background:#1644D6;color:#fff;cursor:pointer;padding:0;
+    border:0;border-radius:50%;background:#fff;color:#666;cursor:pointer;padding:0;
     box-shadow:0 3px 10px rgba(0,0,0,.35)}
   .basemap-ctl .bm-btn:active{transform:scale(.96)}
   .basemap-ctl .bm-btn svg{width:24px;height:24px;display:block}
@@ -168,23 +168,17 @@
       maxZoom:21,maxNativeZoom:20,subdomains:"0123",
       attribution:'Imagery &copy; Google'
     }),
-    "교통 지도":L.layerGroup([
-      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{
-        maxZoom:21,maxNativeZoom:19,
-        attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-      }),
-      L.tileLayer("https://{s}.tiles.openrailwaymap.org/standard/{z}/{x}/{y}.png",{
-        maxZoom:21,maxNativeZoom:19,subdomains:"abc",opacity:0.9,
-        attribution:'<a href="https://www.openrailwaymap.org/">OpenRailwayMap</a>'
-      })
-    ])
+    "교통 지도":L.tileLayer("https://tile.memomaps.de/tilegen/{z}/{x}/{y}.png",{
+      maxZoom:21,maxNativeZoom:18,
+      attribution:'&copy; <a href="https://memomaps.de/">MeMoMaps</a> | &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    })
   };
   basemaps["일반 지도"].addTo(map);
   var currentBase="일반 지도";
   var bmPreviews={
     "일반 지도":"https://tile.openstreetmap.org/15/27951/12692.png",
     "위성 지도":"https://mt1.google.com/vt/lyrs=y&x=27951&y=12692&z=15",
-    "교통 지도":"https://a.tiles.openrailwaymap.org/standard/15/27951/12692.png"
+    "교통 지도":"https://tile.memomaps.de/tilegen/15/27951/12692.png"
   };
   var bmSheet=document.getElementById("bmSheet");
   var bmOptions=document.getElementById("bmOptions");
