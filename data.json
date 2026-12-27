@@ -167,27 +167,42 @@
    "name": "부산 에코델타시티",
    "locality": "부산광역시 강서구",
    "region": "영남",
-   "theme": "스마트시티•Urban AI",
+   "theme": [
+    "신도시",
+    "수변도시",
+    "스마트시티•Urban AI"
+   ],
    "lat": 35.15005092,
    "lng": 128.91614325,
    "records": [
     {
      "date": "2025-07-16",
-     "category": "스마트시티•Urban AI",
+     "category": [
+      "신도시",
+      "스마트시티•Urban AI"
+     ],
      "summary": "스마트빌리지와 수변공간을 관찰하며 기술 시도와 도시 형태의 간극을 평가.",
      "url": "https://www.instagram.com/p/DMVJAMKSv_e/",
      "image": "thumbs/DMVJAMKSv_e.jpg"
     },
     {
      "date": "2025-07-16",
-     "category": "스마트시티•Urban AI",
+     "category": [
+      "신도시",
+      "교통•역세권 개발",
+      "수변도시",
+      "스마트시티•Urban AI"
+     ],
      "summary": "에코델타시티 전망대에서 단계별 개발 계획과 교통 접근성 과제를 확인.",
      "url": "https://www.instagram.com/p/DMSxQWQyWHG/",
      "image": "thumbs/DMSxQWQyWHG.jpg"
     },
     {
      "date": "2024-02-29",
-     "category": "스마트시티•Urban AI",
+     "category": [
+      "신도시",
+      "스마트시티•Urban AI"
+     ],
      "summary": "부산 에코델타시티 법정동 명칭 변경을 둘러싼 찬반 논의를 정리.",
      "url": "https://www.instagram.com/p/C377ipwRJcL/",
      "image": "thumbs/C377ipwRJcL.jpg"
