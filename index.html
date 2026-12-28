@@ -175,7 +175,7 @@
   function yearOf(d){ return String(d||"").slice(0,4); }
   function latestRec(p){ return p.records.slice().sort(function(a,b){return b.date<a.date?-1:1;})[0]; }
 
-  var map = L.map("map",{zoomControl:true,attributionControl:false,maxZoom:21,zoomSnap:0.5,wheelPxPerZoomLevel:90}).setView([36.6,127.9],6);
+  var map = L.map("map",{zoomControl:true,attributionControl:false,maxZoom:21,zoomSnap:0.5,wheelPxPerZoomLevel:90}).setView(new URLSearchParams(location.search).get("embed")==="seoul"?[37.574,126.985]:[36.6,127.9],new URLSearchParams(location.search).get("embed")==="seoul"?13:6);
   var basemaps={
     "일반 지도":L.layerGroup([
       L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",{
