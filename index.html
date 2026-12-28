@@ -469,7 +469,7 @@
       });
       buildChips();
       var bounds=L.latLngBounds(state.places.map(function(p){return [p.lat,p.lng];}));
-      if(bounds.isValid()) map.fitBounds(bounds.pad(0.08));
+      if(bounds.isValid()&&new URLSearchParams(location.search).get("embed")!=="seoul") map.fitBounds(bounds.pad(0.08));
       refreshMarkers();
     })
     .catch(function(err){ els.count.textContent="데이터를 불러오지 못했습니다. ("+err.message+")"; });
