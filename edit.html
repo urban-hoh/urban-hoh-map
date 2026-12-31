@@ -279,9 +279,10 @@
     div.appendChild(thumbRow(r));
     div.appendChild(field("카테고리 (복수 선택 가능)",
       categoryCheckboxes(r.category,function(v){r.category=v;})));
+    div.appendChild(field("제목",textInput(r.title,function(v){r.title=v;})));
     var ta=document.createElement("textarea"); ta.value=r.summary||"";
     ta.addEventListener("input",function(){ r.summary=ta.value; markDirty(); });
-    div.appendChild(field("요약",ta));
+    div.appendChild(field("요약 (지도에는 표시 안 됨)",ta));
     return div;
   }
   function render(){
@@ -289,7 +290,7 @@
     els.placeList.innerHTML=""; els.unmappedList.innerHTML="";
     data.places.forEach(function(p){
       var hay=(p.name+" "+(p.locality||"")+" "+asArray(p.theme).join(" ")+" "+
-        p.records.map(function(r){return asArray(r.category).join(" ")+" "+r.summary;}).join(" ")).toLowerCase();
+        p.records.map(function(r){return asArray(r.category).join(" ")+" "+(r.title||"")+" "+(r.summary||"");}).join(" ")).toLowerCase();
       if(q && hay.indexOf(q)===-1) return;
       var det=document.createElement("details"); det.className="place";
       if(q) det.open=true;
@@ -309,7 +310,7 @@
       els.placeList.appendChild(det);
     });
     data.unmapped.forEach(function(r){
-      var hay=(asArray(r.category).join(" ")+" "+(r.summary||"")).toLowerCase();
+      var hay=(asArray(r.category).join(" ")+" "+(r.title||"")+" "+(r.summary||"")).toLowerCase();
       if(q && hay.indexOf(q)===-1) return;
       els.unmappedList.appendChild(recordEl(r));
     });

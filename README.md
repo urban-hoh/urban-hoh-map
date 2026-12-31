@@ -33,12 +33,12 @@ GitHub Pages 같은 정적 호스팅에 이 폴더를 그대로 올리면 됩니
       "lat": 37.39,
       "lng": 127.11,
       "records": [
-        {"date": "2025-01-12", "category": "신도시", "summary": "요약", "url": "https://www.instagram.com/p/.../"}
+        {"date": "2025-01-12", "category": "신도시", "title": "기록 제목", "summary": "요약", "url": "https://www.instagram.com/p/.../"}
       ]
     }
   ],
   "unmapped": [
-    {"date": "2025-01-01", "category": "기타", "summary": "요약", "url": "https://www.instagram.com/p/.../"}
+    {"date": "2025-01-01", "category": "기타", "title": "기록 제목", "summary": "요약", "url": "https://www.instagram.com/p/.../"}
   ]
 }
 ```
@@ -47,7 +47,7 @@ GitHub Pages 같은 정적 호스팅에 이 폴더를 그대로 올리면 됩니
   도시정비•재생, 도시 장소성, 학술활동•컨퍼런스, 기타.
 - 새 답사 게시물이 생기면 해당 장소의 `records`에 항목을 추가하거나,
   새 장소 객체를 `places`에 추가한 뒤 `data.json`만 다시 배포하면 됩니다.
-- 데이터에는 장소, 카테고리, 날짜, 요약, 게시글 링크만 담습니다.
+- 데이터에는 장소, 카테고리, 날짜, 제목, 요약, 게시글 링크만 담습니다. 지도 카드에는 요약 대신 제목만 표시합니다.
   게시물 원문과 개인 메모는 포함하지 않으며, 사진은 썸네일만
   `thumbs.json`에 담습니다.
 

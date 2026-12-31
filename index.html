@@ -70,8 +70,8 @@
   .record{display:flex;gap:12px;padding:12px 0;border-top:1px solid #edf0f3}
   .record img{width:84px;height:84px;object-fit:cover;border-radius:10px;flex:0 0 auto}
   .record .rph{width:84px;height:84px;border-radius:10px;flex:0 0 auto;background:#e8edf2}
-  .record .rmeta{font-size:12px;color:#8a97a5;font-weight:700}
-  .record .summary{font-size:14px;line-height:1.5;margin:3px 0 6px}
+  .record .rmeta{font-size:12px;color:#8a97a5;font-weight:700;margin-bottom:5px}
+  .record .rtitle{font-size:16px;font-weight:800;line-height:1.35;letter-spacing:-.01em;margin:1px 0 4px;word-break:keep-all}
   .record a{color:#2a72bd;font-weight:800;font-size:13px;text-decoration:none}
   .empty{color:#8a97a5;padding:18px 0;text-align:center}
   .leaflet-control-zoom{margin-top:96px!important}
@@ -334,7 +334,7 @@
   function recordMatches(r,q,year){
     if(year && yearOf(r.date)!==year) return false;
     if(!q) return true;
-    return (catsOf(r).join(" ")+" "+r.summary).toLowerCase().indexOf(q)!==-1;
+    return (catsOf(r).join(" ")+" "+(r.title||"")+" "+(r.summary||"")).toLowerCase().indexOf(q)!==-1;
   }
   function placeMatches(p,q){
     if(state.themes.size && !themesOf(p).some(function(t){return state.themes.has(t);})) return false;
@@ -386,8 +386,8 @@
     var thumb = src ? '<img src="'+esc(src)+'" alt="" loading="lazy">'
               : code ? '<div class="rph" data-thumb="'+esc(code)+'"></div>' : '';
     return '<div class="record">'+thumb+
-      '<div><div class="rmeta">'+esc(r.date)+' · '+esc(catsOf(r).join(", "))+'</div>'+
-      '<div class="summary">'+esc(r.summary)+'</div>'+
+      '<div><div class="rtitle">'+esc(r.title||r.summary||"")+'</div>'+
+      '<div class="rmeta">'+esc(r.date)+' · '+esc(catsOf(r).join(", "))+'</div>'+
       (r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">게시글 보기 →</a>':'')+
       '</div></div>';
   }
