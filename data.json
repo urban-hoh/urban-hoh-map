@@ -33,13 +33,13 @@
    "name": "NC백화점 야탑점",
    "locality": "경기도 성남시 분당구",
    "region": "수도권",
-   "theme": "기타",
+   "theme": "기타·학술활동",
    "lat": 37.41037819,
    "lng": 127.12728346,
    "records": [
     {
      "date": "2023-01-16",
-     "category": "기타",
+     "category": "기타·학술활동",
      "title": "백화점 천장 균열이 묻는 대형 상업시설 안전",
      "summary": "백화점 천장 균열 문제를 계기로 대형 상업시설의 구조 안전과 보수 필요성을 지적.",
      "url": "https://www.instagram.com/p/CnexZT3P0Nk/",
@@ -174,13 +174,13 @@
    "name": "서울도시건축전시관",
    "locality": "서울특별시 중구",
    "region": "수도권",
-   "theme": "학술활동•컨퍼런스",
+   "theme": "기타·학술활동",
    "lat": 37.56686494,
    "lng": 126.97667619,
    "records": [
     {
      "date": "2025-09-28",
-     "category": "학술활동•컨퍼런스",
+     "category": "기타·학술활동",
      "title": "비엔날레 수직녹지의 가치는 어떻게 잴까",
      "summary": "서울도시건축비엔날레 작품을 둘러보며 수직녹지의 가치 측정을 고민한 답사.",
      "url": "https://www.instagram.com/p/DPJjC9eEpGp/",
@@ -188,7 +188,7 @@
     },
     {
      "date": "2024-12-20",
-     "category": "학술활동•컨퍼런스",
+     "category": "기타·학술활동",
      "title": "신속통합기획, 공공성과 사업성은 함께 갈 수 있을까",
      "summary": "신속통합기획 전시에서 공공성과 사업성의 균형, 시민참여 흐름을 확인.",
      "url": "https://www.instagram.com/p/DEAToBxSeUG/",
@@ -196,7 +196,7 @@
     },
     {
      "date": "2024-05-11",
-     "category": "학술활동•컨퍼런스",
+     "category": "기타·학술활동",
      "title": "재개발 설계·도시 모형·건축상 전시 관람",
      "summary": "재개발 설계와 도시 모형, 건축상 전시를 관람한 전시관 방문 기록.",
      "url": "https://www.instagram.com/p/C61ce2HySZE/",
@@ -209,7 +209,7 @@
    "name": "코엑스",
    "locality": "서울특별시 강남구",
    "region": "수도권",
-   "theme": "학술활동•컨퍼런스",
+   "theme": "기타·학술활동",
    "lat": 37.511802,
    "lng": 127.059147,
    "records": [
@@ -223,7 +223,7 @@
     },
     {
      "date": "2024-05-15",
-     "category": "학술활동•컨퍼런스",
+     "category": "기타·학술활동",
      "title": "국토교통기술대전에서 만난 선로 없는 전기 트램",
      "summary": "국토교통기술대전에서 선로 없는 전기 트램 등 교통·스마트시티 기술을 살펴본 기록.",
      "url": "https://www.instagram.com/p/C6_mhuZSYY6/",
@@ -250,7 +250,7 @@
     },
     {
      "date": "2024-06-27",
-     "category": "기타",
+     "category": "기타·학술활동",
      "title": "격자 도로망과 근린주구론은 어떻게 다를까",
      "summary": "오사카의 격자형 도로망과 근린 구조를 근린주구론과 대조한 관찰.",
      "url": "https://www.instagram.com/p/C9DPF69StZx/",
@@ -388,7 +388,7 @@
     },
     {
      "date": "2025-02-28",
-     "category": "기타",
+     "category": "기타·학술활동",
      "title": "변화 있는 입면·공개공지가 줄이는 고밀의 답답함",
      "summary": "변화 있는 입면과 공개공지가 고밀 지역의 답답함을 줄이는 방식을 관찰.",
      "url": "https://www.instagram.com/p/DGs32bJSh_Y/",
@@ -396,7 +396,7 @@
     },
     {
      "date": "2025-02-28",
-     "category": "기타",
+     "category": "기타·학술활동",
      "title": "고도제한·용적률이 만든 파크하비오 벽 같은 건물",
      "summary": "고도제한과 용적률이 만든 파크하비오의 벽 같은 건물과 공실 문제를 분석.",
      "url": "https://www.instagram.com/p/DGn-dy5SI0v/",
@@ -561,7 +561,7 @@
    "name": "구로디지털단지",
    "locality": "서울특별시 구로구",
    "region": "수도권",
-   "theme": "기타",
+   "theme": "기타·학술활동",
    "lat": 37.48481468,
    "lng": 126.90194881,
    "records": [
@@ -1173,7 +1173,7 @@
  "unmapped": [
   {
    "date": "2025-02-09",
-   "category": "학술활동•컨퍼런스",
+   "category": "기타·학술활동",
    "title": "도시관측 챌린지 크루 오리엔테이션 참석 기록",
    "summary": "도시관측 챌린지 크루 참여와 오리엔테이션 참석 기록.",
    "url": "https://www.instagram.com/p/DF2AJSIS1A_/",
