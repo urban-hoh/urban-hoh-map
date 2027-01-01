@@ -117,13 +117,13 @@
    "name": "돈의동 쪽방촌",
    "locality": "서울특별시 종로구",
    "region": "수도권",
-   "theme": "도시정비•재생",
+   "theme": "도시재생·장소성",
    "lat": 37.57188569,
    "lng": 126.99092955,
    "records": [
     {
      "date": "2024-04-06",
-     "category": "도시정비•재생",
+     "category": "도시재생·장소성",
      "title": "번화가 옆 극도로 좁은 쪽방의 주거 현실",
      "summary": "극도로 좁고 열악한 쪽방촌 주거 환경과 인근 번화가와의 대비를 확인한 답사.",
      "url": "https://www.instagram.com/p/C5a0ncjLG-K/",
@@ -155,13 +155,13 @@
    "name": "분당~수서간 도시고속화도로",
    "locality": "경기도 성남시 분당구",
    "region": "수도권",
-   "theme": "도시정비•재생",
+   "theme": "도시재생·장소성",
    "lat": 37.37800451,
    "lng": 127.11484575,
    "records": [
     {
      "date": "2024-05-02",
-     "category": "도시정비•재생",
+     "category": "도시재생·장소성",
      "title": "분당수서로 지하화, 상부 공원이 줄일 소음·열섬",
      "summary": "분당수서로 지하화와 상부 공원화의 소음·여가·열섬 완화 효과를 평가.",
      "url": "https://www.instagram.com/p/C6fQVr0SrVQ/",
@@ -242,7 +242,7 @@
    "records": [
     {
      "date": "2025-07-29",
-     "category": "도시 장소성",
+     "category": "도시재생·장소성",
      "title": "주택가 골목 주차장·상점이 보여주는 생활문화",
      "summary": "오사카 주택가 골목의 소규모 주차장과 상점, 주거 형태에서 생활문화를 읽은 기록.",
      "url": "https://www.instagram.com/p/DM5H9N2yeVx/",
@@ -374,13 +374,13 @@
    "name": "문정동",
    "locality": "서울특별시 송파구",
    "region": "수도권",
-   "theme": "도시정비•재생",
+   "theme": "도시재생·장소성",
    "lat": 37.48569975,
    "lng": 127.12043732,
    "records": [
     {
      "date": "2025-02-28",
-     "category": "도시정비•재생",
+     "category": "도시재생·장소성",
      "title": "가든파이브 공실이 보여준 설계되지 않은 이용 방식",
      "summary": "가든파이브의 높은 공실을 통해 이용 방식까지 설계하지 못한 개발의 한계를 분석.",
      "url": "https://www.instagram.com/p/DGvSj56y4yi/",
@@ -428,13 +428,13 @@
    "name": "자양동",
    "locality": "서울특별시 광진구",
    "region": "수도권",
-   "theme": "도시정비•재생",
+   "theme": "도시재생·장소성",
    "lat": 37.53236876,
    "lng": 127.07608854,
    "records": [
     {
      "date": "2025-05-28",
-     "category": "도시 장소성",
+     "category": "도시재생·장소성",
      "title": "좁은 골목·낮은 주택이 만든 자양동 장소성",
      "summary": "좁은 골목과 낮은 주택이 섞인 자양동의 일상 풍경과 장소성을 기록.",
      "url": "https://www.instagram.com/p/DKM4duTS60d/",
@@ -447,13 +447,13 @@
    "name": "이문·휘경·회기동",
    "locality": "서울특별시 동대문구",
    "region": "수도권",
-   "theme": "도시정비•재생",
+   "theme": "도시재생·장소성",
    "lat": 37.597329,
    "lng": 127.057993,
    "records": [
     {
      "date": "2025-07-12",
-     "category": "도시정비•재생",
+     "category": "도시재생·장소성",
      "title": "대학가 고층 아파트 개발은 지역 정체성을 지울까",
      "summary": "대학가 주변 고층 아파트 개발과 지역 정체성 약화를 고민한 답사.",
      "url": "https://www.instagram.com/p/DMB0AVXSAjq/",
@@ -504,13 +504,13 @@
    "name": "오사카 우메다",
    "locality": "일본 오사카부 오사카시",
    "region": "일본",
-   "theme": "도시정비•재생",
+   "theme": "도시재생·장소성",
    "lat": 34.70566114,
    "lng": 135.49452221,
    "records": [
     {
      "date": "2025-07-29",
-     "category": "도시정비•재생",
+     "category": "도시재생·장소성",
      "title": "우메키타 재생과 지하 네트워크, 나카노시마 수변",
      "summary": "우메키타 재생과 우메다 지하 네트워크, 나카노시마 수변 공간을 살펴본 답사.",
      "url": "https://www.instagram.com/p/DNHl5tWy9IQ/",
@@ -567,7 +567,7 @@
    "records": [
     {
      "date": "2025-09-22",
-     "category": "도시 장소성",
+     "category": "도시재생·장소성",
      "title": "구로공단 노동의 기억을 되살리는 문화 거점 제안",
      "summary": "구로공단 노동자들의 기억을 되살리는 문화 거점 제안의 사이트 분석.",
      "url": "https://www.instagram.com/p/DO5yWMlko_N/",
@@ -599,13 +599,13 @@
    "name": "초량 이바구길",
    "locality": "부산광역시 동구",
    "region": "영남",
-   "theme": "도시정비•재생",
+   "theme": "도시재생·장소성",
    "lat": 35.13855772,
    "lng": 129.04834837,
    "records": [
     {
      "date": "2025-12-30",
-     "category": "도시정비•재생",
+     "category": "도시재생·장소성",
      "title": "등하교 골목을 활용한 초량 골목놀이터 사례",
      "summary": "등하교 골목을 활용한 초량 골목놀이터 조성 사례를 살펴본 답사.",
      "url": "https://www.instagram.com/p/DS5DE5Kkn02/",
@@ -618,13 +618,13 @@
    "name": "부산타워",
    "locality": "부산광역시 중구",
    "region": "영남",
-   "theme": "도시 장소성",
+   "theme": "도시재생·장소성",
    "lat": 35.10065877,
    "lng": 129.0324707,
    "records": [
     {
      "date": "2025-12-30",
-     "category": "도시 장소성",
+     "category": "도시재생·장소성",
      "title": "타워 야경 속 시장 건축물이 만든 가로망 읽기",
      "summary": "부산타워 야경 속에서 시장 건축물들이 만드는 가로망과 도시 구조를 관찰.",
      "url": "https://www.instagram.com/p/DS57ZyTEu7r/",
@@ -637,13 +637,13 @@
    "name": "광화문광장",
    "locality": "서울특별시 종로구",
    "region": "수도권",
-   "theme": "도시 장소성",
+   "theme": "도시재생·장소성",
    "lat": 37.57279789,
    "lng": 126.97690422,
    "records": [
     {
      "date": "2026-01-09",
-     "category": "도시 장소성",
+     "category": "도시재생·장소성",
      "title": "광화문스퀘어 전광판, 역사 장소 상업화 딜레마",
      "summary": "광화문스퀘어 옥외전광판 사업을 두고 역사적 장소의 상업화 딜레마를 검토.",
      "url": "https://www.instagram.com/p/DTS0xW0kvkI/",
@@ -938,13 +938,13 @@
    "name": "종묘",
    "locality": "서울특별시 종로구",
    "region": "수도권",
-   "theme": "도시 장소성",
+   "theme": "도시재생·장소성",
    "lat": 37.57460454,
    "lng": 126.99397056,
    "records": [
     {
      "date": "2026-04-15",
-     "category": "도시 장소성",
+     "category": "도시재생·장소성",
      "title": "세운4구역 고층 재개발은 종묘 축선을 가릴까",
      "summary": "종묘의 축선과 세운4구역 고층 재개발이 경관에 미칠 영향을 우려한 답사.",
      "url": "https://www.instagram.com/p/DXUSG8sEoPg/",
@@ -957,13 +957,13 @@
    "name": "덕수궁",
    "locality": "서울특별시 중구",
    "region": "수도권",
-   "theme": "도시 장소성",
+   "theme": "도시재생·장소성",
    "lat": 37.56626951,
    "lng": 126.97480681,
    "records": [
     {
      "date": "2026-04-15",
-     "category": "도시 장소성",
+     "category": "도시재생·장소성",
      "title": "개방적 궁궐 공간과 현대 경관, 종묘와 비교",
      "summary": "덕수궁의 개방적 공간과 현대 경관의 공존을 종묘와 비교한 답사.",
      "url": "https://www.instagram.com/p/DXX4xQ5ktHX/",
@@ -1090,13 +1090,13 @@
    "name": "서울로7017",
    "locality": "서울특별시 중구",
    "region": "수도권",
-   "theme": "도시정비•재생",
+   "theme": "도시재생·장소성",
    "lat": 37.5566826,
    "lng": 126.97005442,
    "records": [
     {
      "date": "2026-08-03",
-     "category": "도시정비•재생",
+     "category": "도시재생·장소성",
      "title": "고가도로 녹지 보행길, 운영·관리가 왜 중요할까",
      "summary": "옛 고가도로를 녹지 보행길로 바꾼 서울로7017의 운영·관리 중요성을 짚은 답사.",
      "url": "https://www.instagram.com/p/DdyBjlHElkI/",
@@ -1109,13 +1109,13 @@
    "name": "서울역사박물관",
    "locality": "서울특별시 종로구",
    "region": "수도권",
-   "theme": "도시 장소성",
+   "theme": "도시재생·장소성",
    "lat": 37.57042684,
    "lng": 126.97045818,
    "records": [
     {
      "date": "2026-11-30",
-     "category": "도시 장소성",
+     "category": "도시재생·장소성",
      "title": "첫 도시기본계획 목표와 실제 성장의 간극",
      "summary": "첫 서울도시기본계획의 목표와 실제 성장의 간극, 계획 수정의 필요성을 정리.",
      "url": "https://www.instagram.com/p/DgW8Iu-EmyK/",
@@ -1123,7 +1123,7 @@
     },
     {
      "date": "2026-11-26",
-     "category": "도시 장소성",
+     "category": "도시재생·장소성",
      "title": "1966년 도시계획 전시와 시민 반응 되짚기",
      "summary": "1966년 도시계획 전시와 시민 반응을 되짚은 대관람 기록.",
      "url": "https://www.instagram.com/p/DgM18YTktJq/",
@@ -1136,13 +1136,13 @@
    "name": "aT센터",
    "locality": "서울특별시 서초구",
    "region": "수도권",
-   "theme": "도시정비•재생",
+   "theme": "도시재생·장소성",
    "lat": 37.46835678,
    "lng": 127.03902097,
    "records": [
     {
      "date": "2026-11-13",
-     "category": "도시정비•재생",
+     "category": "도시재생·장소성",
      "title": "신속통합기획·모아타운과 생활 SOC 통합 배치",
      "summary": "신속통합기획·모아타운 등 정비사업 제도와 생활 SOC 통합 배치 사례를 살핀 박람회 기록.",
      "url": "https://www.instagram.com/p/Dgo1feKEgtj/",
