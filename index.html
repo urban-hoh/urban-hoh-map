@@ -302,8 +302,9 @@
     var code=shortcodeOf(r);
     return code && state.thumbs[code] ? state.thumbs[code] : null;
   }
+  var THUMBS_VERSION="2027-01-01-1"; /* 썸네일 파일을 바꾸면 이 값을 올려 캐시를 갱신한다 */
   Promise.all([0,1,2,3,4,5,6,7].map(function(i){
-      return fetch("thumbs-parts/thumbs-"+i+".json?v="+Date.now(),{cache:"no-store"})
+      return fetch("thumbs-parts/thumbs-"+i+".json?v="+THUMBS_VERSION)
         .then(function(res){ return res.ok ? res.json() : {}; })
         .catch(function(){ return {}; });
     }))
@@ -337,7 +338,7 @@
     return (catsOf(r).join(" ")+" "+(r.title||"")+" "+(r.summary||"")).toLowerCase().indexOf(q)!==-1;
   }
   function placeMatches(p,q){
-    if(state.themes.size && !themesOf(p).some(function(t){return state.themes.has(t);})) return false;
+    if(state.themes.size && !p.records.some(function(r){return catsOf(r).some(function(t){return state.themes.has(t);});})) return false; /* 카테고리 필터는 기록 기준 */
     if(state.region && p.region!==state.region) return false;
     if(state.year && !p.records.some(function(r){return yearOf(r.date)===state.year;})) return false;
     if(!q) return true;
@@ -414,7 +415,7 @@
 
   function buildChips(){
     var counts={};
-    state.places.forEach(function(p){themesOf(p).forEach(function(t){counts[t]=(counts[t]||0)+1;});});
+    state.places.forEach(function(p){var seen={};p.records.forEach(function(r){catsOf(r).forEach(function(t){if(!seen[t]){seen[t]=1;counts[t]=(counts[t]||0)+1;}});});}); /* 칩 숫자는 해당 카테고리 기록이 있는 장소 수 */
     Object.keys(THEME_COLORS).filter(function(t){return counts[t];})
       .concat(Object.keys(counts).filter(function(t){return !THEME_COLORS[t];}))
       .forEach(function(t){
@@ -490,7 +491,7 @@
         state.markers[p.id]=m;
       });
       buildChips();
-      var bounds=L.latLngBounds(state.places.map(function(p){return [p.lat,p.lng];}));
+      var bounds=L.latLngBounds(state.places.filter(function(p){return p.lat>33&&p.lat<39.5&&p.lng>124&&p.lng<132;}).map(function(p){return [p.lat,p.lng];})); /* 첫 화면은 국내 중심, 해외는 지역 필터로 */
       if(new URLSearchParams(location.search).get("embed")==="seoul"){ map.setView([37.574,126.985],13); var bb=document.getElementById("bottombar"); if(bb) bb.style.display="none"; } else if(bounds.isValid()){ map.fitBounds(bounds.pad(0.08)); }
       refreshMarkers();
     })
