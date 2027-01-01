@@ -26,6 +26,8 @@
   .suggest button{display:flex;justify-content:space-between;gap:10px;width:100%;border:0;background:#fff;padding:10px 14px;font-size:13.5px;font-weight:600;color:#222;cursor:pointer;text-align:left}
   .suggest button:hover{background:#eef4fc}
   .suggest button span{color:#8a97a5;font-weight:500;font-size:12px;white-space:nowrap}
+  .suggest button .stitle{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .suggest .sempty{padding:12px 14px;font-size:13.5px;font-weight:600;color:#8a97a5;text-align:center}
   .count{position:relative;z-index:2;flex:0 0 auto;background:rgba(255,255,255,.92);color:#1644D6;font-weight:800;font-size:12px;white-space:nowrap;padding:6px 10px;border-radius:999px;box-shadow:0 1px 5px rgba(0,0,0,.18)}
   /* 카테고리 칩 */
   .chiprow{display:flex;gap:8px;overflow-x:auto;padding:7px 2px 3px;max-width:1100px;margin:0 auto;
@@ -45,9 +47,11 @@
   .card img{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;object-position:center}
   .card .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;
     font-weight:800;font-size:13px;padding:4px;text-align:center}
-  .card .label{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:14px 5px 4px;color:#fff;font-size:10px;
-    font-weight:800;line-height:1.2;text-shadow:0 1px 3px rgba(0,0,0,.8);
-    background:linear-gradient(180deg,transparent,rgba(0,0,0,.72));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .card .label{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:18px 6px 5px;color:#fff;font-size:11.5px;
+    font-weight:800;line-height:1.25;letter-spacing:-.01em;word-break:keep-all;
+    text-shadow:0 1px 2px rgba(0,0,0,.95),0 0 6px rgba(0,0,0,.75),0 2px 8px rgba(0,0,0,.6);
+    background:linear-gradient(180deg,transparent,rgba(0,0,0,.55) 42%,rgba(0,0,0,.86));
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis}
   .card .badge{position:absolute;top:4px;right:4px;z-index:3;background:rgba(255,255,255,.95);color:#222;
     font-size:11px;font-weight:800;border-radius:999px;padding:1px 7px;box-shadow:0 1px 4px rgba(0,0,0,.3)}
   .dot-marker{border-radius:50%;border:2px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.4)}
@@ -73,6 +77,9 @@
   .record .rmeta{font-size:12px;color:#8a97a5;font-weight:700;margin-bottom:5px}
   .record .rtitle{font-size:16px;font-weight:800;line-height:1.35;letter-spacing:-.01em;margin:1px 0 4px;word-break:keep-all}
   .record a{color:#2a72bd;font-weight:800;font-size:13px;text-decoration:none}
+  .record a.rthumb{flex:0 0 auto;display:block;border-radius:10px}
+  .record a.rtitle-link{color:inherit;font-size:inherit;font-weight:inherit}
+  .record a.rtitle-link:hover{text-decoration:underline}
   .empty{color:#8a97a5;padding:18px 0;text-align:center}
   .leaflet-control-zoom{margin-top:96px!important}
   .leaflet-control-layers{margin-top:96px!important;border-radius:10px!important;box-shadow:0 1px 5px rgba(0,0,0,.25)!important;font-size:14px}
@@ -118,7 +125,8 @@
     opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;white-space:nowrap}
   .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
   .gps-arrow{width:30px;height:30px;filter:drop-shadow(0 1px 3px rgba(0,0,0,.45));transition:transform .3s}
-  @media(max-width:560px){.count{display:none}.logo{font-size:16px}.card{width:76px;height:76px}}
+  @media(max-width:560px){.logo{font-size:16px}.logo span{display:none}
+    .count{font-size:11px;padding:5px 8px}.card{width:76px;height:76px}}
 
   #credit{position:absolute;left:8px;bottom:8px;z-index:800;font-size:10px;font-weight:700;
     color:rgba(0,0,0,.55);text-shadow:0 1px 2px rgba(255,255,255,.9);pointer-events:none;letter-spacing:.02em}
@@ -167,7 +175,7 @@
     "스마트시티•Urban AI":"#7c4dbd", "도시정비•재생":"#c75b39", "도시 장소성":"#a8842c",
     "학술활동•컨퍼런스":"#8a6d3b", "기타":"#7a828c"
   };
-  var CARD_ZOOM = 9; // 이 줌 이상에서 사진 카드, 미만에서는 점
+  var CARD_ZOOM = 10; // 이 줌 이상에서 사진 카드(겹치는 곳은 점 유지), 미만에서는 점
   function colorOf(t){ return THEME_COLORS[t] || "#7a828c"; }
   // theme/category는 문자열 또는 배열(다중 카테고리) 모두 허용
   function asArray(v){ return Array.isArray(v) ? v.filter(Boolean) : (v ? [v] : []); }
@@ -177,6 +185,8 @@
   function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){
     return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
   function yearOf(d){ return String(d||"").slice(0,4); }
+  function fmtDate(d){ var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(d||""));
+    return m ? m[1]+"."+m[2]+"."+m[3]+"." : String(d||""); }
   function latestRec(p){ return p.records.slice().sort(function(a,b){return b.date<a.date?-1:1;})[0]; }
 
   var map = L.map("map",{zoomControl:true,attributionControl:false,maxZoom:21,zoomSnap:0.5,wheelPxPerZoomLevel:90}).setView(new URLSearchParams(location.search).get("embed")==="seoul"?[37.574,126.985]:[36.6,127.9],new URLSearchParams(location.search).get("embed")==="seoul"?13:6);
@@ -287,7 +297,7 @@
   });
 
 
-  var state={places:[],unmapped:[],themes:new Set(),region:"",year:"",markers:{},cardMode:null,thumbs:{}};
+  var state={places:[],unmapped:[],themes:new Set(),region:"",year:"",markers:{},cardMode:null,markerMode:{},thumbs:{}};
 
   // 썸네일은 thumbs.json(shortcode -> data URI)에서 비동기로 불러온다.
   // 로딩 전에는 플레이스홀더로 렌더링하고, 도착하면 사진으로 교체한다.
@@ -316,7 +326,7 @@
     .then(function(thumbs){
       state.thumbs=thumbs||{};
       // 지도 카드 아이콘을 사진 버전으로 다시 그림
-      if(state.places.length){ state.cardMode=null; refreshMarkers(); }
+      if(state.places.length){ state.cardMode=null; state.markerMode={}; refreshMarkers(); }
       // 열려 있는 시트의 플레이스홀더를 사진으로 교체
       Array.prototype.forEach.call(document.querySelectorAll("[data-thumb]"),function(el){
         var src=state.thumbs[el.getAttribute("data-thumb")];
@@ -349,6 +359,47 @@
     var q=els.search.value.trim().toLowerCase();
     return state.places.filter(function(p){return placeMatches(p,q);});
   }
+  // 검색 관련도: 장소명 일치 > 기록 제목 일치 > 지역·동네 > 요약 순
+  function searchScore(p,q){
+    if(!q) return 0;
+    var name=p.name.toLowerCase(), score=0;
+    if(name===q) score=Math.max(score,100);
+    else if(name.indexOf(q)===0) score=Math.max(score,85);
+    else if(name.indexOf(q)>=0) score=Math.max(score,70);
+    p.records.forEach(function(r){
+      var t=(r.title||"").toLowerCase();
+      if(t===q) score=Math.max(score,80);
+      else if(t.indexOf(q)===0) score=Math.max(score,65);
+      else if(t.indexOf(q)>=0) score=Math.max(score,55);
+      if((r.summary||"").toLowerCase().indexOf(q)>=0) score=Math.max(score,25);
+      if(catsOf(r).join(" ").toLowerCase().indexOf(q)>=0) score=Math.max(score,15);
+    });
+    if(((p.locality||"")+" "+(p.region||"")).toLowerCase().indexOf(q)>=0) score=Math.max(score,40);
+    return score;
+  }
+  function rankedPlaces(q){
+    return visiblePlaces().slice().sort(function(a,b){
+      return searchScore(b,q)-searchScore(a,q) || b.records.length-a.records.length ||
+        (a.name<b.name?-1:a.name>b.name?1:0); });
+  }
+  // 현재 필터(카테고리·연도·검색)에 맞는 기록 수. 장소명 자체가 검색에 걸리면 그 장소 기록은 전부 센다.
+  function filteredRecordCount(vis,q){
+    var n=0;
+    vis.forEach(function(p){
+      var placeHit=!q || (p.name+" "+p.locality+" "+p.region+" "+themesOf(p).join(" ")).toLowerCase().indexOf(q)>=0;
+      p.records.forEach(function(r){
+        if(state.themes.size && !catsOf(r).some(function(t){return state.themes.has(t);})) return;
+        if(state.year && yearOf(r.date)!==state.year) return;
+        if(q && !placeHit && !recordMatches(r,q,"")) return;
+        n++;
+      });
+    });
+    state.unmapped.forEach(function(r){
+      if(state.themes.size && !catsOf(r).some(function(t){return state.themes.has(t);})) return;
+      if(recordMatches(r,q,state.year)) n++;
+    });
+    return n;
+  }
 
   function cardIcon(p){
     var rec=latestRec(p), color=colorOf(primaryTheme(p)), src=imageSrc(rec);
@@ -368,27 +419,48 @@
     var cardMode = map.getZoom()>=CARD_ZOOM;
     var vis = visiblePlaces();
     var visIds = {}; vis.forEach(function(p){visIds[p.id]=true;});
+    // 카드 겹침 방지: 기록 많은 장소부터 카드를 놓고, 이미 놓인 카드와 겹치면 점으로 유지
+    var cardIds={};
+    if(cardMode){
+      var size=window.innerWidth<=560?76:84, half=size/2, placed=[];
+      vis.slice().sort(function(a,b){return b.records.length-a.records.length ||
+          (a.name<b.name?-1:a.name>b.name?1:0);})
+        .forEach(function(p){
+          var pt=map.latLngToContainerPoint([p.lat,p.lng]);
+          var rect={x1:pt.x-half-3,x2:pt.x+half+3,y1:pt.y-size-3,y2:pt.y+3};
+          var overlap=placed.some(function(r){
+            return rect.x1<r.x2 && rect.x2>r.x1 && rect.y1<r.y2 && rect.y2>r.y1; });
+          if(!overlap){ placed.push(rect); cardIds[p.id]=true; }
+        });
+    }
     state.places.forEach(function(p){
       var m=state.markers[p.id]; if(!m) return;
       if(visIds[p.id]){ if(!map.hasLayer(m)) m.addTo(map); }
       else if(map.hasLayer(m)) map.removeLayer(m);
-      if(state.cardMode!==cardMode) m.setIcon(cardMode?cardIcon(p):dotIcon(p));
+      var mode=cardIds[p.id]?"card":"dot";
+      if(state.markerMode[p.id]!==mode){ m.setIcon(mode==="card"?cardIcon(p):dotIcon(p)); state.markerMode[p.id]=mode; }
     });
     state.cardMode=cardMode;
-    var total=state.places.reduce(function(n,p){return n+p.records.length;},0)+state.unmapped.length;
-    els.count.textContent="답사지 "+vis.length+"곳 · 기록 "+total+"건";
     var q=els.search.value.trim().toLowerCase();
+    els.count.textContent="답사지 "+vis.length+"곳 · 기록 "+filteredRecordCount(vis,q)+"건";
     els.unmappedCount.textContent=state.unmapped.filter(function(r){
       return recordMatches(r,q,state.year); }).length;
+    var allChip=els.chiprow.querySelector(".chip-all");
+    if(allChip) allChip.classList.toggle("on",
+      !state.themes.size && !state.region && !state.year && !q);
   }
 
   function recordHtml(r){
     var src=imageSrc(r), code=shortcodeOf(r);
     var thumb = src ? '<img src="'+esc(src)+'" alt="" loading="lazy">'
               : code ? '<div class="rph" data-thumb="'+esc(code)+'"></div>' : '';
+    var open = r.url ? '<a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer"' : null;
+    if(thumb && open) thumb=open+' class="rthumb" aria-label="게시글 열기">'+thumb+'</a>';
+    var title = esc(r.title||r.summary||"");
+    if(open) title=open+' class="rtitle-link">'+title+'</a>';
     return '<div class="record">'+thumb+
-      '<div><div class="rtitle">'+esc(r.title||r.summary||"")+'</div>'+
-      '<div class="rmeta">'+esc(r.date)+' · '+esc(catsOf(r).join(", "))+'</div>'+
+      '<div><div class="rtitle">'+title+'</div>'+
+      '<div class="rmeta">'+esc(fmtDate(r.date))+' · '+esc(catsOf(r).join(", "))+'</div>'+
       (r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">게시글 보기 →</a>':'')+
       '</div></div>';
   }
@@ -414,23 +486,19 @@
   });
 
   function buildChips(){
+    // 전체(필터 초기화) 칩
+    var allBtn=document.createElement("button");
+    allBtn.type="button"; allBtn.className="chip chip-all on"; allBtn.title="모든 필터 초기화";
+    allBtn.innerHTML='전체 <span class="n">'+state.places.length+'곳</span>';
+    allBtn.addEventListener("click",function(){
+      state.themes.clear(); state.region=""; state.year=""; els.search.value="";
+      els.chiprow.querySelectorAll("button.chip[data-theme]").forEach(function(c){c.classList.add("on");});
+      els.chiprow.querySelectorAll("select").forEach(function(sel){sel.value="";});
+      hideSuggest(); refreshMarkers();
+    });
+    els.chiprow.appendChild(allBtn);
     var counts={};
     state.places.forEach(function(p){var seen={};p.records.forEach(function(r){catsOf(r).forEach(function(t){if(!seen[t]){seen[t]=1;counts[t]=(counts[t]||0)+1;}});});}); /* 칩 숫자는 해당 카테고리 기록이 있는 장소 수 */
-    Object.keys(THEME_COLORS).filter(function(t){return counts[t];})
-      .concat(Object.keys(counts).filter(function(t){return !THEME_COLORS[t];}))
-      .forEach(function(t){
-        var b=document.createElement("button");
-        b.type="button"; b.className="chip on"; b.dataset.theme=t; b.style.borderColor=colorOf(t);
-        b.innerHTML='<span class="dot" style="background:'+colorOf(t)+'"></span>'+esc(t)+
-                    ' <span class="n">'+counts[t]+'</span>';
-        b.addEventListener("click",function(){
-          if(state.themes.has(t)) state.themes.delete(t); else state.themes.add(t);
-          els.chiprow.querySelectorAll("button.chip").forEach(function(c){
-            c.classList.toggle("on",!state.themes.size||state.themes.has(c.dataset.theme)); });
-          refreshMarkers();
-        });
-        els.chiprow.appendChild(b);
-      });
     function addSelect(label,values,onChange){
       var wrap=document.createElement("span"); wrap.className="chip on";
       var sel=document.createElement("select");
@@ -442,8 +510,8 @@
     }
     var regionCounts={};
     state.places.forEach(function(p){regionCounts[p.region]=(regionCounts[p.region]||0)+1;});
-    addSelect("전체 지역 ("+state.places.length+")",
-      Object.keys(regionCounts).sort().map(function(r){return [r,r+" ("+regionCounts[r]+")"]; }),
+    addSelect("전체 지역 ("+state.places.length+"곳)",
+      Object.keys(regionCounts).sort().map(function(r){return [r,r+" ("+regionCounts[r]+"곳)"]; }),
       function(v){state.region=v;});
     var yearCounts={};
     state.places.forEach(function(p){
@@ -451,8 +519,25 @@
       ys.forEach(function(y){ if(y) yearCounts[y]=(yearCounts[y]||0)+1; });
     });
     addSelect("전체 연도",
-      Object.keys(yearCounts).sort().reverse().map(function(y){return [y,y+" ("+yearCounts[y]+")"]; }),
+      Object.keys(yearCounts).sort().reverse().map(function(y){return [y,y+" ("+yearCounts[y]+"곳)"]; }),
       function(v){state.year=v;});
+    Object.keys(THEME_COLORS).filter(function(t){return counts[t];})
+      .concat(Object.keys(counts).filter(function(t){return !THEME_COLORS[t];}))
+      .forEach(function(t){
+        var b=document.createElement("button");
+        b.type="button"; b.className="chip on"; b.dataset.theme=t; b.style.borderColor=colorOf(t);
+        b.title=t+" 기록이 있는 장소 "+counts[t]+"곳";
+        b.innerHTML='<span class="dot" style="background:'+colorOf(t)+'"></span>'+esc(t)+
+                    ' <span class="n">'+counts[t]+'곳</span>';
+        b.addEventListener("click",function(){
+          if(state.themes.has(t)) state.themes.delete(t); else state.themes.add(t);
+          els.chiprow.querySelectorAll("button.chip").forEach(function(c){
+            c.classList.toggle("on",!state.themes.size||state.themes.has(c.dataset.theme)); });
+          refreshMarkers();
+        });
+        els.chiprow.appendChild(b);
+      });
+
   }
 
   var suggestEl=document.getElementById("suggest");
@@ -460,13 +545,30 @@
   function showSuggest(){
     var q=els.search.value.trim().toLowerCase();
     if(!q){ hideSuggest(); return; }
-    var hits=state.places.filter(function(p){return p.name.toLowerCase().indexOf(q)>=0;}).slice(0,8);
-    if(!hits.length){ hideSuggest(); return; }
+    // 장소명 일치와 기록 제목 일치를 함께, 관련도 순으로 최대 8개
+    var items=[];
+    state.places.forEach(function(p){
+      if(p.name.toLowerCase().indexOf(q)>=0)
+        items.push({p:p,label:p.name,sub:p.region||"",value:p.name,score:searchScore(p,q)});
+      p.records.forEach(function(r){
+        if(r.title && r.title.toLowerCase().indexOf(q)>=0 && r.title!==p.name)
+          items.push({p:p,label:r.title,sub:p.name,value:r.title,score:searchScore(p,q)-1});
+      });
+    });
+    items.sort(function(a,b){return b.score-a.score;});
+    items=items.slice(0,8);
     suggestEl.innerHTML="";
-    hits.forEach(function(p){
+    if(!items.length){
+      var empty=document.createElement("div"); empty.className="sempty";
+      empty.textContent="검색 결과가 없습니다.";
+      suggestEl.appendChild(empty);
+      suggestEl.style.display="block";
+      return;
+    }
+    items.forEach(function(it){
       var b=document.createElement("button"); b.type="button";
-      b.innerHTML=esc(p.name)+(p.region?"<span>"+esc(p.region)+"</span>":"");
-      b.addEventListener("mousedown",function(e){ e.preventDefault(); els.search.value=p.name; hideSuggest(); refreshMarkers(); map.flyTo([p.lat,p.lng],Math.max(map.getZoom(),13)); showDetail(p); });
+      b.innerHTML='<span class="stitle">'+esc(it.label)+'</span>'+(it.sub?"<span>"+esc(it.sub)+"</span>":"");
+      b.addEventListener("mousedown",function(e){ e.preventDefault(); els.search.value=it.value; hideSuggest(); refreshMarkers(); map.flyTo([it.p.lat,it.p.lng],Math.max(map.getZoom(),13)); showDetail(it.p); });
       suggestEl.appendChild(b);
     });
     suggestEl.style.display="block";
@@ -476,10 +578,14 @@
   els.search.addEventListener("blur",function(){ setTimeout(hideSuggest,150); });
   els.search.addEventListener("keydown",function(e){
     if(e.key!=="Enter") return;
-    var vis=visiblePlaces();
-    if(vis.length){ map.flyTo([vis[0].lat,vis[0].lng],Math.max(map.getZoom(),11)); showDetail(vis[0]); }
+    var q=els.search.value.trim().toLowerCase();
+    var ranked=rankedPlaces(q);
+    hideSuggest();
+    if(ranked.length){ map.flyTo([ranked[0].lat,ranked[0].lng],Math.max(map.getZoom(),13)); showDetail(ranked[0]); }
+    else if(q) showToast("검색 결과가 없습니다.");
   });
   map.on("zoomend",refreshMarkers);
+  map.on("moveend",refreshMarkers); // 이동 후에도 카드 겹침을 다시 계산
 
   fetch("data.json?v="+Date.now(),{cache:"no-store"})
     .then(function(res){ if(!res.ok) throw new Error("data.json "+res.status); return res.json(); })
