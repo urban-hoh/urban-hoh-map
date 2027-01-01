@@ -405,25 +405,6 @@
    ]
   },
   {
-   "id": 24,
-   "name": "서울대학교 환경대학원",
-   "locality": "서울특별시 관악구",
-   "region": "수도권",
-   "theme": "학술활동•컨퍼런스",
-   "lat": 37.46542,
-   "lng": 126.95344,
-   "records": [
-    {
-     "date": "2025-05-29",
-     "category": "학술활동•컨퍼런스",
-     "title": "도시관측챌린지를 마치며 돌아본 관찰·기록 습관",
-     "summary": "도시관측챌린지를 마치며 관찰과 기록의 습관을 돌아본 회고.",
-     "url": "https://www.instagram.com/p/DKPa8XnSEMr/",
-     "image": "thumbs/DKPa8XnSEMr.jpg"
-    }
-   ]
-  },
-  {
    "id": 25,
    "name": "판교 제2·3 테크노밸리",
    "locality": "경기도 성남시 수정구",
@@ -1168,6 +1149,25 @@
      "image": "thumbs/Dgo1feKEgtj.jpg"
     }
    ]
+  },
+  {
+   "id": 63,
+   "name": "성남시",
+   "locality": "경기도 성남시 중원구",
+   "region": "수도권",
+   "theme": "스마트시티•Urban AI",
+   "lat": 37.420073,
+   "lng": 127.126537,
+   "records": [
+    {
+     "date": "2025-01-26",
+     "category": "스마트시티•Urban AI",
+     "title": "바닥신호등 고장·비용·에너지, 줄일 수 있을까",
+     "summary": "바닥형 보행신호등의 고장·비용·에너지 문제를 지적한 스마트시티 기술 비판.",
+     "url": "https://www.instagram.com/p/DFSD0YaSVMW/",
+     "image": "thumbs/DFSD0YaSVMW.jpg"
+    }
+   ]
   }
  ],
  "unmapped": [
@@ -1178,14 +1178,6 @@
    "summary": "도시관측 챌린지 크루 참여와 오리엔테이션 참석 기록.",
    "url": "https://www.instagram.com/p/DF2AJSIS1A_/",
    "image": "thumbs/DF2AJSIS1A_.jpg"
-  },
-  {
-   "date": "2025-01-26",
-   "category": "스마트시티•Urban AI",
-   "title": "바닥신호등 고장·비용·에너지, 줄일 수 있을까",
-   "summary": "바닥형 보행신호등의 고장·비용·에너지 문제를 지적한 스마트시티 기술 비판.",
-   "url": "https://www.instagram.com/p/DFSD0YaSVMW/",
-   "image": "thumbs/DFSD0YaSVMW.jpg"
   }
  ]
 }
