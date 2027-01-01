@@ -11,17 +11,9 @@
    "lng": 127.11176411,
    "records": [
     {
-     "date": "2025-01-12",
-     "category": "신도시",
-     "title": "놀이터는 어디에 있어야 할까",
-     "summary": "판교신도시 놀이터 입지를 QGIS로 분석하고 중정형 배치를 제안한 탐구.",
-     "url": "https://www.instagram.com/p/DEvHzwUS0Ha/",
-     "image": "thumbs/DEvHzwUS0Ha.jpg"
-    },
-    {
      "date": "2022-02-22",
      "category": "신도시",
-     "title": "가운데 마당이 아이들을 지킨다",
+     "title": "경기행복주택 중정형 배치가 만든 아이들 놀이 공간",
      "summary": "중정형 배치로 아이들의 놀이 공간을 확보한 판교 경기행복주택의 주거 형태 관찰.",
      "url": "https://www.instagram.com/p/CaSB5fRl_K3/",
      "image": "thumbs/CaSB5fRl_K3.jpg"
@@ -29,56 +21,10 @@
     {
      "date": "2022-01-31",
      "category": "신도시",
-     "title": "지상에서도 지하에서도 들어가는 상가",
+     "title": "판교테크노밸리 상가, 지상·지하 동시 진입 구조",
      "summary": "판교테크노밸리 상가의 지상·지하 동시 진입 구조와 외부 계단형 상가의 접근성을 살펴본 탐방.",
      "url": "https://www.instagram.com/p/CZXCJzIhKYI/",
      "image": "thumbs/CZXCJzIhKYI.jpg"
-    }
-   ]
-  },
-  {
-   "id": 2,
-   "name": "공릉천",
-   "locality": "경기도 고양시",
-   "region": "수도권",
-   "theme": "수변도시",
-   "lat": 37.65023919,
-   "lng": 126.87240159,
-   "records": [
-    {
-     "date": "2022-02-03",
-     "category": "수변도시",
-     "title": "마을 안전을 앱으로 만들면",
-     "summary": "공릉천 일대 마을 안전 활동을 돕는 방범대 앱을 직접 만들어 본 과정.",
-     "url": "https://www.instagram.com/p/CZeu5HchOjK/",
-     "image": "thumbs/CZeu5HchOjK.jpg"
-    },
-    {
-     "date": "2022-02-01",
-     "category": "수변도시",
-     "title": "공릉천을 지키는 카드뉴스",
-     "summary": "공릉천의 가치를 알리고 보전을 촉구하는 카드뉴스 캠페인 활동 기록.",
-     "url": "https://www.instagram.com/p/CZb-DrkFbH0/",
-     "image": "thumbs/CZb-DrkFbH0.jpg"
-    }
-   ]
-  },
-  {
-   "id": 3,
-   "name": "서울대학교",
-   "locality": "서울특별시 관악구",
-   "region": "수도권",
-   "theme": "기타",
-   "lat": 37.464223,
-   "lng": 126.952242,
-   "records": [
-    {
-     "date": "2022-02-04",
-     "category": "기타",
-     "title": "서울대는 왜 길 찾기가 어려울까",
-     "summary": "넓은 캠퍼스의 길 찾기와 중앙부 건물 접근성을 체감한 서울대 방문 기록.",
-     "url": "https://www.instagram.com/p/CZjnaiwhTN6/",
-     "image": "thumbs/CZjnaiwhTN6.jpg"
     }
    ]
   },
@@ -94,7 +40,7 @@
     {
      "date": "2023-01-16",
      "category": "기타",
-     "title": "백화점 천장에 균열이 생기면",
+     "title": "백화점 천장 균열이 묻는 대형 상업시설 안전",
      "summary": "백화점 천장 균열 문제를 계기로 대형 상업시설의 구조 안전과 보수 필요성을 지적.",
      "url": "https://www.instagram.com/p/CnexZT3P0Nk/",
      "image": "thumbs/CnexZT3P0Nk.jpg"
@@ -113,45 +59,10 @@
     {
      "date": "2023-04-01",
      "category": "수변도시",
-     "title": "한강 다리 두 개를 걷다",
+     "title": "반포대교·잠수교 아래 한강 수변 걷기",
      "summary": "한강의 반포대교와 잠수교를 담은 짧은 수변 답사 기록.",
      "url": "https://www.instagram.com/p/CqhGj9ZrzdX/",
      "image": "thumbs/CqhGj9ZrzdX.jpg"
-    }
-   ]
-  },
-  {
-   "id": 6,
-   "name": "성남시청",
-   "locality": "경기도 성남시",
-   "region": "수도권",
-   "theme": "학술활동•컨퍼런스",
-   "lat": 37.42003381,
-   "lng": 127.12665848,
-   "records": [
-    {
-     "date": "2024-07-18",
-     "category": "학술활동•컨퍼런스",
-     "title": "명예시장의 사업 계획서",
-     "summary": "명예시장 업무를 위해 마련한 사업 계획서를 소개한 게시물.",
-     "url": "https://www.instagram.com/p/C9jugcaygkk/",
-     "image": "thumbs/C9jugcaygkk.jpg"
-    },
-    {
-     "date": "2024-07-09",
-     "category": "학술활동•컨퍼런스",
-     "title": "도시개발 보고를 직접 듣다",
-     "summary": "명예시장 활동으로 도시개발 사업 보고와 운동장 일대를 둘러본 기록.",
-     "url": "https://www.instagram.com/p/C9QCAFMSgCu/",
-     "image": "thumbs/C9QCAFMSgCu.jpg"
-    },
-    {
-     "date": "2024-01-18",
-     "category": "스마트시티•Urban AI",
-     "title": "스마트시티는 모두를 품을 수 있을까",
-     "summary": "성남시 명예시장 활동을 앞두고 스마트시티와 포용적 도시에 대한 포부를 밝힌 글.",
-     "url": "https://www.instagram.com/p/C2P4eJpR5GQ/",
-     "image": "thumbs/C2P4eJpR5GQ.jpg"
     }
    ]
   },
@@ -167,7 +78,7 @@
     {
      "date": "2024-01-24",
      "category": "신도시",
-     "title": "한국 아파트는 어떻게 자랐을까",
+     "title": "한국형 신도시와 아파트 주거의 발전 과정",
      "summary": "한국형 신도시와 아파트 주거의 발전 과정을 살펴본 박물관 관람 기록.",
      "url": "https://www.instagram.com/p/C2fJFIxLBMu/",
      "image": "thumbs/C2fJFIxLBMu.jpg"
@@ -186,7 +97,7 @@
     {
      "date": "2025-07-16",
      "category": "스마트시티•Urban AI",
-     "title": "스마트빌리지, 기술과 도시의 간극",
+     "title": "스마트빌리지 기술과 수변 도시 형태의 간극",
      "summary": "스마트빌리지와 수변공간을 관찰하며 기술 시도와 도시 형태의 간극을 평가.",
      "url": "https://www.instagram.com/p/DMVJAMKSv_e/",
      "image": "thumbs/DMVJAMKSv_e.jpg"
@@ -194,18 +105,10 @@
     {
      "date": "2025-07-16",
      "category": "스마트시티•Urban AI",
-     "title": "전망대에서 본 에코델타의 과제",
+     "title": "전망대에서 본 단계별 개발과 교통 접근성 과제",
      "summary": "에코델타시티 전망대에서 단계별 개발 계획과 교통 접근성 과제를 확인.",
      "url": "https://www.instagram.com/p/DMSxQWQyWHG/",
      "image": "thumbs/DMSxQWQyWHG.jpg"
-    },
-    {
-     "date": "2024-02-29",
-     "category": "스마트시티•Urban AI",
-     "title": "동네 이름 하나로 갈린 찬반",
-     "summary": "부산 에코델타시티 법정동 명칭 변경을 둘러싼 찬반 논의를 정리.",
-     "url": "https://www.instagram.com/p/C377ipwRJcL/",
-     "image": "thumbs/C377ipwRJcL.jpg"
     }
    ]
   },
@@ -221,7 +124,7 @@
     {
      "date": "2024-04-06",
      "category": "도시정비•재생",
-     "title": "번화가 옆, 너무 좁은 방 한 칸",
+     "title": "번화가 옆 극도로 좁은 쪽방의 주거 현실",
      "summary": "극도로 좁고 열악한 쪽방촌 주거 환경과 인근 번화가와의 대비를 확인한 답사.",
      "url": "https://www.instagram.com/p/C5a0ncjLG-K/",
      "image": "thumbs/C5a0ncjLG-K.jpg"
@@ -240,7 +143,7 @@
     {
      "date": "2024-04-06",
      "category": "교통•역세권 개발",
-     "title": "GTX-A를 타면 외곽이 가까워질까",
+     "title": "GTX-A 수서~성남 개통, 외곽 접근성은 어떻게 바뀔까",
      "summary": "개통 직후 GTX-A 수서~성남 구간을 타고 외곽 접근성과 도시 변화를 전망.",
      "url": "https://www.instagram.com/p/C5vZNhbL-Wm/",
      "image": "thumbs/C5vZNhbL-Wm.jpg"
@@ -259,7 +162,7 @@
     {
      "date": "2024-05-02",
      "category": "도시정비•재생",
-     "title": "도로를 묻고 공원을 올리면",
+     "title": "분당수서로 지하화, 상부 공원이 줄일 소음·열섬",
      "summary": "분당수서로 지하화와 상부 공원화의 소음·여가·열섬 완화 효과를 평가.",
      "url": "https://www.instagram.com/p/C6fQVr0SrVQ/",
      "image": "thumbs/C6fQVr0SrVQ.jpg"
@@ -278,7 +181,7 @@
     {
      "date": "2025-09-28",
      "category": "학술활동•컨퍼런스",
-     "title": "수직녹지의 가치는 어떻게 잴까",
+     "title": "비엔날레 수직녹지의 가치는 어떻게 잴까",
      "summary": "서울도시건축비엔날레 작품을 둘러보며 수직녹지의 가치 측정을 고민한 답사.",
      "url": "https://www.instagram.com/p/DPJjC9eEpGp/",
      "image": "thumbs/DPJjC9eEpGp.jpg"
@@ -286,7 +189,7 @@
     {
      "date": "2024-12-20",
      "category": "학술활동•컨퍼런스",
-     "title": "공공성과 사업성, 둘 다 잡을 수 있을까",
+     "title": "신속통합기획, 공공성과 사업성은 함께 갈 수 있을까",
      "summary": "신속통합기획 전시에서 공공성과 사업성의 균형, 시민참여 흐름을 확인.",
      "url": "https://www.instagram.com/p/DEAToBxSeUG/",
      "image": "thumbs/DEAToBxSeUG.jpg"
@@ -294,7 +197,7 @@
     {
      "date": "2024-05-11",
      "category": "학술활동•컨퍼런스",
-     "title": "도시 모형 앞에서 본 재개발",
+     "title": "재개발 설계·도시 모형·건축상 전시 관람",
      "summary": "재개발 설계와 도시 모형, 건축상 전시를 관람한 전시관 방문 기록.",
      "url": "https://www.instagram.com/p/C61ce2HySZE/",
      "image": "thumbs/C61ce2HySZE.jpg"
@@ -313,7 +216,7 @@
     {
      "date": "2026-10-06",
      "category": "스마트시티•Urban AI",
-     "title": "AI가 도시를 연결할까 통제할까",
+     "title": "AI 공공행정과 도시데이터, 연결과 통제 사이",
      "summary": "AI 공공행정과 도시데이터 사례를 통해 스마트시티의 연결·통제를 정리한 전시 기록.",
      "url": "https://www.instagram.com/p/DebLbCakuUm/",
      "image": "thumbs/DebLbCakuUm.jpg"
@@ -321,37 +224,10 @@
     {
      "date": "2024-05-15",
      "category": "학술활동•컨퍼런스",
-     "title": "선로 없는 트램이 달린다면",
+     "title": "국토교통기술대전에서 만난 선로 없는 전기 트램",
      "summary": "국토교통기술대전에서 선로 없는 전기 트램 등 교통·스마트시티 기술을 살펴본 기록.",
      "url": "https://www.instagram.com/p/C6_mhuZSYY6/",
      "image": "thumbs/C6_mhuZSYY6.jpg"
-    }
-   ]
-  },
-  {
-   "id": 14,
-   "name": "건국대학교",
-   "locality": "서울특별시 광진구",
-   "region": "수도권",
-   "theme": "스마트시티•Urban AI",
-   "lat": 37.54165507,
-   "lng": 127.07881033,
-   "records": [
-    {
-     "date": "2025-10-13",
-     "category": "스마트시티•Urban AI",
-     "title": "주차할 수 있는 곳을 지도로",
-     "summary": "도로 정보로 주정차 구역을 표시하는 디지털 정밀지도 구축 연구 소개.",
-     "url": "https://www.instagram.com/p/DPx1V9-kkU9/",
-     "image": "thumbs/DPx1V9-kkU9.jpg"
-    },
-    {
-     "date": "2024-06-10",
-     "category": "기타",
-     "title": "건물 사이 빈터에 정원을",
-     "summary": "건물 사이 공기 흐름과 보행 연결을 개선하는 캠퍼스 공터정원 설계안.",
-     "url": "https://www.instagram.com/p/C8DwraaSL8z/",
-     "image": "thumbs/C8DwraaSL8z.jpg"
     }
    ]
   },
@@ -367,7 +243,7 @@
     {
      "date": "2025-07-29",
      "category": "도시 장소성",
-     "title": "오사카 골목에서 읽은 생활문화",
+     "title": "주택가 골목 주차장·상점이 보여주는 생활문화",
      "summary": "오사카 주택가 골목의 소규모 주차장과 상점, 주거 형태에서 생활문화를 읽은 기록.",
      "url": "https://www.instagram.com/p/DM5H9N2yeVx/",
      "image": "thumbs/DM5H9N2yeVx.jpg"
@@ -375,7 +251,7 @@
     {
      "date": "2024-06-27",
      "category": "기타",
-     "title": "격자 도로가 만든 오사카의 동네",
+     "title": "격자 도로망과 근린주구론은 어떻게 다를까",
      "summary": "오사카의 격자형 도로망과 근린 구조를 근린주구론과 대조한 관찰.",
      "url": "https://www.instagram.com/p/C9DPF69StZx/",
      "image": "thumbs/C9DPF69StZx.jpg"
@@ -383,29 +259,10 @@
     {
      "date": "2024-06-27",
      "category": "교통•역세권 개발",
-     "title": "오사카 지하철은 서울과 뭐가 다를까",
+     "title": "요금·급행·복수 승강장, 서울과 비교한 지하철",
      "summary": "오사카 지하철의 요금·급행 체계와 복수 승강장 구조를 서울과 비교.",
      "url": "https://www.instagram.com/p/C9AUIybStbm/",
      "image": "thumbs/C9AUIybStbm.jpg"
-    }
-   ]
-  },
-  {
-   "id": 16,
-   "name": "릴로안 CIJ어학원",
-   "locality": "릴로안, 필리핀",
-   "region": "필리핀",
-   "theme": "기타",
-   "lat": 10.4,
-   "lng": 123.98333333333,
-   "records": [
-    {
-     "date": "2024-07-14",
-     "category": "기타",
-     "title": "세부에서 도시문화를 묻다",
-     "summary": "세부 릴로안 어학원 체류와 현지 도시문화에 대한 논의 예고.",
-     "url": "https://www.instagram.com/p/C_TDuybSf55/",
-     "image": "thumbs/C_TDuybSf55.jpg"
     }
    ]
   },
@@ -421,7 +278,7 @@
     {
      "date": "2024-07-24",
      "category": "신도시",
-     "title": "밤에도 활기찬 IT파크의 이면",
+     "title": "업무 중심 IT파크의 출퇴근 정체와 야간 활기",
      "summary": "세부 IT파크의 업무 중심 토지이용과 출퇴근 정체, 야간 활기를 관찰.",
      "url": "https://www.instagram.com/p/C_gGGgtyWMt/",
      "image": "thumbs/C_gGGgtyWMt.jpg"
@@ -440,7 +297,7 @@
     {
      "date": "2024-08-07",
      "category": "신도시",
-     "title": "대로 하나에 몰린 고밀 복합지구",
+     "title": "대로 하나를 축으로 한 고밀 복합지구 개발",
      "summary": "대로 하나를 축으로 한 고밀 복합지구 막탄 뉴타운의 개발 방식을 관찰.",
      "url": "https://www.instagram.com/p/C_gJHlPSOY7/",
      "image": "thumbs/C_gJHlPSOY7.jpg"
@@ -459,7 +316,7 @@
     {
      "date": "2025-09-27",
      "category": "교통•역세권 개발",
-     "title": "레벨 4 자율주행을 직접 타다",
+     "title": "박람회에서 체험한 레벨 4 자율주행 차량",
      "summary": "공간정보·도시기술 박람회에서 레벨 4 자율주행 차량을 체험한 기록.",
      "url": "https://www.instagram.com/p/DPIIvvnEt_K/",
      "image": "thumbs/DPIIvvnEt_K.jpg"
@@ -467,29 +324,10 @@
     {
      "date": "2024-09-04",
      "category": "스마트시티•Urban AI",
-     "title": "디지털트윈으로 도시를 본다면",
+     "title": "월드 스마트시티 엑스포 디지털트윈 활용 사례",
      "summary": "월드 스마트시티 엑스포에서 디지털트윈 등 도시 기술 활용 사례를 살펴본 기록.",
      "url": "https://www.instagram.com/p/C_lF2lOS0-O/",
      "image": "thumbs/C_lF2lOS0-O.jpg"
-    }
-   ]
-  },
-  {
-   "id": 20,
-   "name": "국회의사당",
-   "locality": "서울특별시 영등포구",
-   "region": "수도권",
-   "theme": "도시 장소성",
-   "lat": 37.53300942,
-   "lng": 126.91637023,
-   "records": [
-    {
-     "date": "2024-12-08",
-     "category": "기타",
-     "title": "거리는 왜 민주주의의 공간일까",
-     "summary": "계엄 사태를 계기로 거리가 지닌 민주주의 공공 공간의 의미를 되새긴 글.",
-     "url": "https://www.instagram.com/p/DDT9khGygmV/",
-     "image": "thumbs/DDT9khGygmV.jpg"
     }
    ]
   },
@@ -505,7 +343,7 @@
     {
      "date": "2024-12-28",
      "category": "신도시",
-     "title": "담장을 낮추니 걷기 좋아진 마곡",
+     "title": "담장을 낮춘 단지와 오픈스페이스, 걷기 좋아졌을까",
      "summary": "담장을 낮춘 주거단지와 지식산업 집적, 걷기 좋은 오픈스페이스를 살펴본 마곡 답사.",
      "url": "https://www.instagram.com/p/DEHjQuOSl3b/",
      "image": "thumbs/DEHjQuOSl3b.jpg"
@@ -524,7 +362,7 @@
     {
      "date": "2025-02-05",
      "category": "수변도시",
-     "title": "운하는 있는데 머무를 이유가 없다",
+     "title": "포항운하 수로·보행 공간, 왜 머무르지 않을까",
      "summary": "포항운하의 수로와 보행 공간을 살펴보고 머무를 이유와 연결성 부족을 지적.",
      "url": "https://www.instagram.com/p/DGlJsYsSrYL/",
      "image": "thumbs/DGlJsYsSrYL.jpg"
@@ -543,7 +381,7 @@
     {
      "date": "2025-02-28",
      "category": "도시정비•재생",
-     "title": "가든파이브는 왜 비어 있을까",
+     "title": "가든파이브 공실이 보여준 설계되지 않은 이용 방식",
      "summary": "가든파이브의 높은 공실을 통해 이용 방식까지 설계하지 못한 개발의 한계를 분석.",
      "url": "https://www.instagram.com/p/DGvSj56y4yi/",
      "image": "thumbs/DGvSj56y4yi.jpg"
@@ -551,7 +389,7 @@
     {
      "date": "2025-02-28",
      "category": "기타",
-     "title": "공개공지가 고밀의 답답함을 줄인다",
+     "title": "변화 있는 입면·공개공지가 줄이는 고밀의 답답함",
      "summary": "변화 있는 입면과 공개공지가 고밀 지역의 답답함을 줄이는 방식을 관찰.",
      "url": "https://www.instagram.com/p/DGs32bJSh_Y/",
      "image": "thumbs/DGs32bJSh_Y.jpg"
@@ -559,7 +397,7 @@
     {
      "date": "2025-02-28",
      "category": "기타",
-     "title": "벽처럼 선 건물과 남은 공실",
+     "title": "고도제한·용적률이 만든 파크하비오 벽 같은 건물",
      "summary": "고도제한과 용적률이 만든 파크하비오의 벽 같은 건물과 공실 문제를 분석.",
      "url": "https://www.instagram.com/p/DGn-dy5SI0v/",
      "image": "thumbs/DGn-dy5SI0v.jpg"
@@ -578,18 +416,10 @@
     {
      "date": "2025-05-29",
      "category": "학술활동•컨퍼런스",
-     "title": "100일 동안 도시를 관찰하면",
+     "title": "도시관측챌린지를 마치며 돌아본 관찰·기록 습관",
      "summary": "도시관측챌린지를 마치며 관찰과 기록의 습관을 돌아본 회고.",
      "url": "https://www.instagram.com/p/DKPa8XnSEMr/",
      "image": "thumbs/DKPa8XnSEMr.jpg"
-    },
-    {
-     "date": "2025-03-21",
-     "category": "학술활동•컨퍼런스",
-     "title": "환경대학원 오픈하우스에 가다",
-     "summary": "환경대학원 오픈하우스에서 입시 설명과 공간을 둘러본 방문 기록.",
-     "url": "https://www.instagram.com/p/DHdOIcwSAsV/",
-     "image": "thumbs/DHdOIcwSAsV.jpg"
     }
    ]
   },
@@ -605,7 +435,7 @@
     {
      "date": "2025-03-22",
      "category": "교통•역세권 개발",
-     "title": "판교 테크노밸리, 교통은 충분할까",
+     "title": "제2·3테크노밸리를 교통 관점으로 본 답사·보고서",
      "summary": "판교 제2·3테크노밸리를 교통 관점에서 살펴본 답사와 보고서 정리.",
      "url": "https://www.instagram.com/p/DHh7Du0S68M/",
      "image": "thumbs/DHh7Du0S68M.jpg"
@@ -624,7 +454,7 @@
     {
      "date": "2025-05-28",
      "category": "도시 장소성",
-     "title": "좁은 골목이 만드는 자양동의 얼굴",
+     "title": "좁은 골목·낮은 주택이 만든 자양동 장소성",
      "summary": "좁은 골목과 낮은 주택이 섞인 자양동의 일상 풍경과 장소성을 기록.",
      "url": "https://www.instagram.com/p/DKM4duTS60d/",
      "image": "thumbs/DKM4duTS60d.jpg"
@@ -643,7 +473,7 @@
     {
      "date": "2025-07-12",
      "category": "도시정비•재생",
-     "title": "대학가에 고층이 들어서면",
+     "title": "대학가 고층 아파트 개발은 지역 정체성을 지울까",
      "summary": "대학가 주변 고층 아파트 개발과 지역 정체성 약화를 고민한 답사.",
      "url": "https://www.instagram.com/p/DMB0AVXSAjq/",
      "image": "thumbs/DMB0AVXSAjq.jpg"
@@ -662,7 +492,7 @@
     {
      "date": "2025-07-13",
      "category": "교통•역세권 개발",
-     "title": "자전거도로는 어떻게 나눠야 안전할까",
+     "title": "자전거도로 분리 방식, 보행 안전은 어떻게 지킬까",
      "summary": "송파 자전거도로의 분리 방식을 비교하며 보행·자전거 안전 확보를 강조.",
      "url": "https://www.instagram.com/p/DMDbSyryp_r/",
      "image": "thumbs/DMDbSyryp_r.jpg"
@@ -681,7 +511,7 @@
     {
      "date": "2025-07-17",
      "category": "스마트시티•Urban AI",
-     "title": "부산에서 본 스마트시티의 현재",
+     "title": "스마트시티 엑스포 디지털트윈·수요응답형 교통 전시",
      "summary": "스마트시티 엑스포에서 디지털트윈과 수요응답형 교통 전시를 살펴본 후기.",
      "url": "https://www.instagram.com/p/DMNeyItS1Sp/",
      "image": "thumbs/DMNeyItS1Sp.jpg"
@@ -700,7 +530,7 @@
     {
      "date": "2025-07-29",
      "category": "도시정비•재생",
-     "title": "우메다는 지하로 이어진다",
+     "title": "우메키타 재생과 지하 네트워크, 나카노시마 수변",
      "summary": "우메키타 재생과 우메다 지하 네트워크, 나카노시마 수변 공간을 살펴본 답사.",
      "url": "https://www.instagram.com/p/DNHl5tWy9IQ/",
      "image": "thumbs/DNHl5tWy9IQ.jpg"
@@ -719,7 +549,7 @@
     {
      "date": "2025-07-15",
      "category": "신도시",
-     "title": "송도는 걷기 좋은 계획도시일까",
+     "title": "기능 나뉜 계획도시의 보행·자전거와 센트럴파크 수로",
      "summary": "기능이 나뉜 계획도시 송도의 보행·자전거 환경과 센트럴파크 수로를 관찰.",
      "url": "https://www.instagram.com/p/DNddQaHyskY/",
      "image": "thumbs/DNddQaHyskY.jpg"
@@ -738,7 +568,7 @@
     {
      "date": "2025-08-16",
      "category": "수변도시",
-     "title": "십자 운하가 중심축인 청라",
+     "title": "십자형 운하는 생활 중심축일까, 침수·수질 과제는",
      "summary": "십자형 운하가 생활 중심축으로 작동하는 청라와 침수·수질 과제를 함께 짚은 답사.",
      "url": "https://www.instagram.com/p/DNfalJuSspk/",
      "image": "thumbs/DNfalJuSspk.jpg"
@@ -757,15 +587,7 @@
     {
      "date": "2025-09-22",
      "category": "도시 장소성",
-     "title": "Z Valley, 층마다 다른 공간",
-     "summary": "문화·휴식 거점 Z Valley의 층별 구성과 공간 의도를 설명한 출품작 소개.",
-     "url": "https://www.instagram.com/p/DO7mB0AElYp/",
-     "image": "thumbs/DO7mB0AElYp.jpg"
-    },
-    {
-     "date": "2025-09-22",
-     "category": "도시 장소성",
-     "title": "구로공단의 기억을 문화로",
+     "title": "구로공단 노동의 기억을 되살리는 문화 거점 제안",
      "summary": "구로공단 노동자들의 기억을 되살리는 문화 거점 제안의 사이트 분석.",
      "url": "https://www.instagram.com/p/DO5yWMlko_N/",
      "image": "thumbs/DO5yWMlko_N.jpg"
@@ -784,7 +606,7 @@
     {
      "date": "2025-12-29",
      "category": "교통•역세권 개발",
-     "title": "위례선 트램 공사 현장에 가다",
+     "title": "개통 앞 위례선 공사 현장의 안전·역명 문제",
      "summary": "개통 예정 위례선 트램 공사 현장을 살펴보고 안전·역명 문제를 지적.",
      "url": "https://www.instagram.com/p/DS2gG0SEpFs/",
      "image": "thumbs/DS2gG0SEpFs.jpg"
@@ -803,7 +625,7 @@
     {
      "date": "2025-12-30",
      "category": "도시정비•재생",
-     "title": "등하굣길이 놀이터가 되면",
+     "title": "등하교 골목을 활용한 초량 골목놀이터 사례",
      "summary": "등하교 골목을 활용한 초량 골목놀이터 조성 사례를 살펴본 답사.",
      "url": "https://www.instagram.com/p/DS5DE5Kkn02/",
      "image": "thumbs/DS5DE5Kkn02.jpg"
@@ -822,7 +644,7 @@
     {
      "date": "2025-12-30",
      "category": "도시 장소성",
-     "title": "부산타워에서 본 가로망의 구조",
+     "title": "타워 야경 속 시장 건축물이 만든 가로망 읽기",
      "summary": "부산타워 야경 속에서 시장 건축물들이 만드는 가로망과 도시 구조를 관찰.",
      "url": "https://www.instagram.com/p/DS57ZyTEu7r/",
      "image": "thumbs/DS57ZyTEu7r.jpg"
@@ -841,7 +663,7 @@
     {
      "date": "2026-01-09",
      "category": "도시 장소성",
-     "title": "광화문에 전광판이 들어서면",
+     "title": "광화문스퀘어 전광판, 역사 장소 상업화 딜레마",
      "summary": "광화문스퀘어 옥외전광판 사업을 두고 역사적 장소의 상업화 딜레마를 검토.",
      "url": "https://www.instagram.com/p/DTS0xW0kvkI/",
      "image": "thumbs/DTS0xW0kvkI.jpg"
@@ -860,7 +682,7 @@
     {
      "date": "2026-01-27",
      "category": "교통•역세권 개발",
-     "title": "홍콩은 어떻게 이렇게 빽빽할까",
+     "title": "고층·고밀 구조와 입체 보행망, 역 중심 복합개발",
      "summary": "고층·고밀 구조와 입체 보행망, 역 중심 복합개발이 만드는 홍콩의 도시 조직.",
      "url": "https://www.instagram.com/p/DUioYR6kiQR/",
      "image": "thumbs/DUioYR6kiQR.jpg"
@@ -868,7 +690,7 @@
     {
      "date": "2026-01-27",
      "category": "교통•역세권 개발",
-     "title": "홍콩 트램은 왜 아직 달릴까",
+     "title": "위례선과 비교한 홍콩 트램 유지의 복합 요인",
      "summary": "홍콩 트램 운영을 위례선 계획과 비교하며 트램 유지의 복합 요인을 해석.",
      "url": "https://www.instagram.com/p/DUgDV8VknCn/",
      "image": "thumbs/DUgDV8VknCn.jpg"
@@ -876,7 +698,7 @@
     {
      "date": "2026-01-27",
      "category": "교통•역세권 개발",
-     "title": "신호등을 위에 달면 고장이 줄까",
+     "title": "보행 신호를 위에 달면 고장 위험이 줄까",
      "summary": "보행 신호를 상부에 설치해 고장 위험을 줄이는 홍콩 방식을 관찰.",
      "url": "https://www.instagram.com/p/DUS-6CCkkUp/",
      "image": "thumbs/DUS-6CCkkUp.jpg"
@@ -895,7 +717,7 @@
     {
      "date": "2026-01-27",
      "category": "신도시",
-     "title": "선전 접경에 새 도시를 짓는다",
+     "title": "선전 접경 북부 주택·일자리 노던 메트로폴리스 계획",
      "summary": "선전 접경 북부에 주택·일자리를 조성하는 노던 메트로폴리스 계획 정리.",
      "url": "https://www.instagram.com/p/DUm_0bTkkjp/",
      "image": "thumbs/DUm_0bTkkjp.jpg"
@@ -914,7 +736,7 @@
     {
      "date": "2026-01-27",
      "category": "신도시",
-     "title": "인공섬에서 15분 생활권이 될까",
+     "title": "해상 매립 인공섬·철도가 만드는 15분 생활권",
      "summary": "해상 매립 인공섬과 철도 연결로 15분 생활권을 구현하려는 홍콩 확장 전략.",
      "url": "https://www.instagram.com/p/DUx0K36Ekcl/",
      "image": "thumbs/DUx0K36Ekcl.jpg"
@@ -933,7 +755,7 @@
     {
      "date": "2026-03-16",
      "category": "교통•역세권 개발",
-     "title": "도쿄역 앞 광장이 달라졌다",
+     "title": "마루노우치 광장과 야에스 그랑루프, 역과 도시 잇기",
      "summary": "도쿄역 마루노우치 광장과 야에스구치 그랑루프의 역 중심 개발을 살펴본 답사.",
      "url": "https://www.instagram.com/p/DWgo86fkpy_/",
      "image": "thumbs/DWgo86fkpy_.jpg"
@@ -952,7 +774,7 @@
     {
      "date": "2026-03-16",
      "category": "교통•역세권 개발",
-     "title": "지붕 아래 머무는 역, 다카나와",
+     "title": "막구조 지붕 아래 개방적 체류 공간의 역",
      "summary": "막구조 지붕과 개방적 체류 공간을 갖춘 다카나와 게이트웨이역 관찰.",
      "url": "https://www.instagram.com/p/DWlpJNqkvfx/",
      "image": "thumbs/DWlpJNqkvfx.jpg"
@@ -971,7 +793,7 @@
     {
      "date": "2026-03-16",
      "category": "교통•역세권 개발",
-     "title": "신주쿠역은 층층이 쌓인 도시",
+     "title": "교통 기능을 층별로 쌓은 입체적 역 공간",
      "summary": "교통 기능을 층별로 쌓아 올린 신주쿠역의 입체적 공간 활용 확인.",
      "url": "https://www.instagram.com/p/DWtZz3uktCC/",
      "image": "thumbs/DWtZz3uktCC.jpg"
@@ -990,7 +812,7 @@
     {
      "date": "2026-03-16",
      "category": "교통•역세권 개발",
-     "title": "시부야역은 왜 계속 공사 중일까",
+     "title": "어반 코어 중심 고밀 복합개발과 동선 과제",
      "summary": "어반 코어를 중심으로 재편되는 시부야역의 고밀 복합개발과 동선 과제를 살펴본 답사.",
      "url": "https://www.instagram.com/p/DW1MxFjEtt-/",
      "image": "thumbs/DW1MxFjEtt-.jpg"
@@ -1009,7 +831,7 @@
     {
      "date": "2026-03-16",
      "category": "교통•역세권 개발",
-     "title": "건물 저층부를 비워 길을 냈다",
+     "title": "저층부를 비워 보행 통로를 관통시킨 개발",
      "summary": "저층부를 비워 보행 통로를 관통시킨 교바시역 일대 개발 방식 관찰.",
      "url": "https://www.instagram.com/p/DW34J0jkqrl/",
      "image": "thumbs/DW34J0jkqrl.jpg"
@@ -1028,7 +850,7 @@
     {
      "date": "2026-03-16",
      "category": "교통•역세권 개발",
-     "title": "차와 사람이 층으로 나뉜 역",
+     "title": "차량·보행자를 층으로 나눈 교통 적층 구조",
      "summary": "차량과 보행자를 층위별로 분리한 신요코하마역의 교통 적층 구조.",
      "url": "https://www.instagram.com/p/DW9DGUaEnAA/",
      "image": "thumbs/DW9DGUaEnAA.jpg"
@@ -1047,7 +869,7 @@
     {
      "date": "2026-03-16",
      "category": "교통•역세권 개발",
-     "title": "반원 광장이 역과 동네를 잇는다",
+     "title": "반원형 광장이 상업·주거를 잇는 생활 중심 TOD",
      "summary": "반원형 광장이 역과 상업·주거를 잇는 타마플라자역의 생활 중심 TOD.",
      "url": "https://www.instagram.com/p/DXEHHJ2kUxW/",
      "image": "thumbs/DXEHHJ2kUxW.jpg"
@@ -1066,7 +888,7 @@
     {
      "date": "2026-03-16",
      "category": "교통•역세권 개발",
-     "title": "지하역에 자연광이 들어오면",
+     "title": "큰 보이드·자연광이 바꾼 지하역 경험",
      "summary": "큰 보이드와 자연광으로 지하역 경험을 바꾼 미나토미라이역 관찰.",
      "url": "https://www.instagram.com/p/DXGjvoikYUR/",
      "image": "thumbs/DXGjvoikYUR.jpg"
@@ -1085,7 +907,7 @@
     {
      "date": "2026-04-16",
      "category": "교통•역세권 개발",
-     "title": "한강버스는 통근 수단이 될 수 있을까",
+     "title": "직접 타 본 한강버스, 통근일까 관광일까",
      "summary": "한강버스를 직접 타 보고 통근 수단보다 관광 콘텐츠에 가깝다고 판단한 기록.",
      "url": "https://www.instagram.com/p/DXMOkPWkkLU/",
      "image": "thumbs/DXMOkPWkkLU.jpg"
@@ -1104,7 +926,7 @@
     {
      "date": "2026-01-27",
      "category": "교통•역세권 개발",
-     "title": "스타 페리에서 본 한강의 가능성",
+     "title": "스타 페리와 비교한 한강 수상교통 재정의",
      "summary": "홍콩 스타 페리와 비교해 한강 수상교통의 재정의 필요성을 제시.",
      "url": "https://www.instagram.com/p/DXPJ_YMkoYy/",
      "image": "thumbs/DXPJ_YMkoYy.jpg"
@@ -1123,7 +945,7 @@
     {
      "date": "2026-04-13",
      "category": "교통•역세권 개발",
-     "title": "위례 트램은 어떻게 달릴까",
+     "title": "전용궤도·별도 신호체계 트램의 개방성 과제",
      "summary": "전용궤도와 별도 신호체계를 갖춘 위례 트램의 운영 방식과 개방성 과제.",
      "url": "https://www.instagram.com/p/DXRd5grktPN/",
      "image": "thumbs/DXRd5grktPN.jpg"
@@ -1142,7 +964,7 @@
     {
      "date": "2026-04-15",
      "category": "도시 장소성",
-     "title": "종묘 축선 앞에 고층이 서면",
+     "title": "세운4구역 고층 재개발은 종묘 축선을 가릴까",
      "summary": "종묘의 축선과 세운4구역 고층 재개발이 경관에 미칠 영향을 우려한 답사.",
      "url": "https://www.instagram.com/p/DXUSG8sEoPg/",
      "image": "thumbs/DXUSG8sEoPg.jpg"
@@ -1161,7 +983,7 @@
     {
      "date": "2026-04-15",
      "category": "도시 장소성",
-     "title": "덕수궁은 현대 건물과 어떻게 공존할까",
+     "title": "개방적 궁궐 공간과 현대 경관, 종묘와 비교",
      "summary": "덕수궁의 개방적 공간과 현대 경관의 공존을 종묘와 비교한 답사.",
      "url": "https://www.instagram.com/p/DXX4xQ5ktHX/",
      "image": "thumbs/DXX4xQ5ktHX.jpg"
@@ -1180,7 +1002,7 @@
     {
      "date": "2026-01-27",
      "category": "스마트시티•Urban AI",
-     "title": "전자폐기물을 도시 자산으로",
+     "title": "통합형 전자폐기물 처리와 자원순환 네트워크 제안",
      "summary": "홍콩 통합형 전자폐기물 처리 시설과 도시 단위 자원순환 네트워크를 제안한 프로젝트.",
      "url": "https://www.instagram.com/p/DXbwGR4kryQ/",
      "image": "thumbs/DXbwGR4kryQ.jpg"
@@ -1199,7 +1021,7 @@
     {
      "date": "2026-03-20",
      "category": "신도시",
-     "title": "구릉을 따라 이어지는 보행길",
+     "title": "구릉 지형 살린 보행 네트워크가 잇는 생활권",
      "summary": "구릉 지형을 살린 보행 네트워크가 생활권을 잇는 고호쿠 뉴타운 관찰.",
      "url": "https://www.instagram.com/p/DYCetaDEmBq/",
      "image": "thumbs/DYCetaDEmBq.jpg"
@@ -1218,7 +1040,7 @@
     {
      "date": "2026-03-21",
      "category": "신도시",
-     "title": "타마 뉴타운은 걷는 사람을 위해",
+     "title": "발전 단계별 주거지와 보행 중심 공간 답사",
      "summary": "발전 단계별 주거지와 보행 중심 공간을 살펴본 타마 뉴타운 답사.",
      "url": "https://www.instagram.com/p/DYHsvcIEgjt/",
      "image": "thumbs/DYHsvcIEgjt.jpg"
@@ -1237,7 +1059,7 @@
     {
      "date": "2026-03-23",
      "category": "신도시",
-     "title": "넓은 부지가 동네를 끊어 놓았다",
+     "title": "광대한 철도·도로 부지는 왜 연결을 끊을까",
      "summary": "광대한 철도·도로 부지가 연결성을 끊는 지바 뉴타운 분석.",
      "url": "https://www.instagram.com/p/DYMDn0bETw2/",
      "image": "thumbs/DYMDn0bETw2.jpg"
@@ -1256,7 +1078,7 @@
     {
      "date": "2026-03-16",
      "category": "신도시",
-     "title": "2층 보행망으로 이어진 마쿠하리",
+     "title": "기능별 지구 분할과 2층 보행 네트워크",
      "summary": "기능별 지구 분할과 2층 보행 네트워크를 갖춘 마쿠하리 신도심 관찰.",
      "url": "https://www.instagram.com/p/DYPhPKPkvEb/",
      "image": "thumbs/DYPhPKPkvEb.jpg"
@@ -1275,7 +1097,7 @@
     {
      "date": "2026-05-08",
      "category": "신도시",
-     "title": "호수공원은 좋은데 활력은 어디에",
+     "title": "인프라 지하화·호수공원과 테크노밸리 활력 과제",
      "summary": "인프라 지하화와 호수공원 경관을 살피고 테크노밸리 활력 과제를 짚은 동탄 답사.",
      "url": "https://www.instagram.com/p/DYb--6EEq_V/",
      "image": "thumbs/DYb--6EEq_V.jpg"
@@ -1294,7 +1116,7 @@
     {
      "date": "2026-08-03",
      "category": "도시정비•재생",
-     "title": "고가도로를 녹지길로 바꾸면",
+     "title": "고가도로 녹지 보행길, 운영·관리가 왜 중요할까",
      "summary": "옛 고가도로를 녹지 보행길로 바꾼 서울로7017의 운영·관리 중요성을 짚은 답사.",
      "url": "https://www.instagram.com/p/DdyBjlHElkI/",
      "image": "thumbs/DdyBjlHElkI.jpg"
@@ -1313,7 +1135,7 @@
     {
      "date": "2026-11-30",
      "category": "도시 장소성",
-     "title": "첫 도시계획과 실제 서울의 간극",
+     "title": "첫 도시기본계획 목표와 실제 성장의 간극",
      "summary": "첫 서울도시기본계획의 목표와 실제 성장의 간극, 계획 수정의 필요성을 정리.",
      "url": "https://www.instagram.com/p/DgW8Iu-EmyK/",
      "image": "thumbs/DgW8Iu-EmyK.jpg"
@@ -1321,7 +1143,7 @@
     {
      "date": "2026-11-26",
      "category": "도시 장소성",
-     "title": "1966년 계획에 시민은 뭐라 했을까",
+     "title": "1966년 도시계획 전시와 시민 반응 되짚기",
      "summary": "1966년 도시계획 전시와 시민 반응을 되짚은 대관람 기록.",
      "url": "https://www.instagram.com/p/DgM18YTktJq/",
      "image": "thumbs/DgM18YTktJq.jpg"
@@ -1340,7 +1162,7 @@
     {
      "date": "2026-11-13",
      "category": "도시정비•재생",
-     "title": "정비사업과 생활 SOC를 함께",
+     "title": "신속통합기획·모아타운과 생활 SOC 통합 배치",
      "summary": "신속통합기획·모아타운 등 정비사업 제도와 생활 SOC 통합 배치 사례를 살핀 박람회 기록.",
      "url": "https://www.instagram.com/p/Dgo1feKEgtj/",
      "image": "thumbs/Dgo1feKEgtj.jpg"
@@ -1350,308 +1172,20 @@
  ],
  "unmapped": [
   {
-   "date": "2026-03-16",
-   "category": "신도시",
-   "title": "간토 네 신도시에서 배운 것",
-   "summary": "간토 네 신도시 답사를 종합해 TOD와 신도시 개발의 맞물림을 분석한 최종편.",
-   "url": "https://www.instagram.com/p/DcuaXypkr31/",
-   "image": "thumbs/DcuaXypkr31.jpg"
-  },
-  {
-   "date": "2026-03-16",
-   "category": "교통•역세권 개발",
-   "title": "일본 TOD 답사, 전반부 이야기",
-   "summary": "일본 간토지방 TOD 답사를 종합한 보고서 전반부 소개.",
-   "url": "https://www.instagram.com/p/DX6Mo3zkeUL/",
-   "image": "thumbs/DX6Mo3zkeUL.jpg"
-  },
-  {
-   "date": "2026-03-11",
-   "category": "기타",
-   "title": "데이터 분석 자격을 따다",
-   "summary": "데이터 분석 준전문가 자격 취득 기록.",
-   "url": "https://www.instagram.com/p/DVvFN9nkkTO/",
-   "image": "thumbs/DVvFN9nkkTO.jpg"
-  },
-  {
-   "date": "2026-01-07",
-   "category": "기타",
-   "title": "장학생이 되어 다짐한 것",
-   "summary": "장학생 선발 소감과 융합적 도시학 공부에 대한 다짐.",
-   "url": "https://www.instagram.com/p/DTNuOyCEhmu/",
-   "image": "thumbs/DTNuOyCEhmu.jpg"
-  },
-  {
-   "date": "2025-09-26",
-   "category": "기타",
-   "title": "지도를 만드는 자격을 따다",
-   "summary": "지도제작기능사 자격 취득과 지도의 역할에 대한 소감.",
-   "url": "https://www.instagram.com/p/DPFmKYFEr8s/",
-   "image": "thumbs/DPFmKYFEr8s.jpg"
-  },
-  {
-   "date": "2025-08-14",
-   "category": "기타",
-   "title": "비행기에서 본 국토의 불빛",
-   "summary": "귀국 항공편에서 본 국토의 불빛과 도로축이 드러내는 도시 구조 기록.",
-   "url": "https://www.instagram.com/p/DNV9d65SDXZ/",
-   "image": "thumbs/DNV9d65SDXZ.jpg"
-  },
-  {
-   "date": "2025-07-22",
-   "category": "기타",
-   "title": "도시는 어떻게 줄어들어야 할까",
-   "summary": "콤팩트시티와 스마트 축소, 메가리전 전략을 소개한 서평.",
-   "url": "https://www.instagram.com/p/DMadPNQSzgB/",
-   "image": "thumbs/DMadPNQSzgB.jpg"
-  },
-  {
-   "date": "2025-07-06",
-   "category": "기타",
-   "title": "메타버스도 상업화되는 이유",
-   "summary": "메타버스의 기능 분화와 상업화를 현실 도시 현상과 비교한 글.",
-   "url": "https://www.instagram.com/p/DLy-YNKyYZm/",
-   "image": "thumbs/DLy-YNKyYZm.jpg"
-  },
-  {
-   "date": "2025-07-05",
-   "category": "기타",
-   "title": "메타버스에도 장소성이 생길까",
-   "summary": "공간 생산 개념을 메타버스에 적용해 장소성 형성을 설명한 글.",
-   "url": "https://www.instagram.com/p/DLuwAWFyYVo/",
-   "image": "thumbs/DLuwAWFyYVo.jpg"
-  },
-  {
-   "date": "2025-07-04",
-   "category": "스마트시티•Urban AI",
-   "title": "메타버스는 사회적 공간일까",
-   "summary": "메타버스가 사회적 공간으로 작용할 수 있는지 검토한 글.",
-   "url": "https://www.instagram.com/p/DLsYL-jyHUz/",
-   "image": "thumbs/DLsYL-jyHUz.jpg"
-  },
-  {
-   "date": "2025-06-04",
-   "category": "교통•역세권 개발",
-   "title": "교통데이터로 본 판교의 도로",
-   "summary": "교통데이터로 판교 제2·3테크노밸리 주변 도로를 분석한 공모전 프로젝트.",
-   "url": "https://www.instagram.com/p/DKfA7nAyFUf/",
-   "image": "thumbs/DKfA7nAyFUf.jpg"
-  },
-  {
-   "date": "2025-05-27",
-   "category": "기타",
-   "title": "스마트시티 수업과 공모전 근황",
-   "summary": "스마트시티 수업과 공공데이터 공모전 참가 소식을 전한 학기 근황.",
-   "url": "https://www.instagram.com/p/DKKLBL6SNYa/",
-   "image": "thumbs/DKKLBL6SNYa.jpg"
-  },
-  {
-   "date": "2025-04-27",
-   "category": "기타",
-   "title": "서울은 정말 과밀할까",
-   "summary": "서울 과밀 통념을 용적률·건폐율·녹지 접근성 지표로 다시 검토한 글.",
-   "url": "https://www.instagram.com/p/DI8gfpKSdzk/",
-   "image": "thumbs/DI8gfpKSdzk.jpg"
-  },
-  {
    "date": "2025-02-09",
    "category": "학술활동•컨퍼런스",
-   "title": "도시관측 챌린지를 시작하다",
+   "title": "도시관측 챌린지 크루 오리엔테이션 참석 기록",
    "summary": "도시관측 챌린지 크루 참여와 오리엔테이션 참석 기록.",
    "url": "https://www.instagram.com/p/DF2AJSIS1A_/",
    "image": "thumbs/DF2AJSIS1A_.jpg"
   },
   {
-   "date": "2025-02-02",
-   "category": "신도시",
-   "title": "신도시 22곳 경계를 직접 그리다",
-   "summary": "법정동 데이터로 1~3기 신도시 22곳의 경계를 직접 제작한 GIS 작업.",
-   "url": "https://www.instagram.com/p/DFksmxvSM4e/",
-   "image": "thumbs/DFksmxvSM4e.jpg"
-  },
-  {
    "date": "2025-01-26",
    "category": "스마트시티•Urban AI",
-   "title": "바닥 신호등은 왜 자주 고장 날까",
+   "title": "바닥신호등 고장·비용·에너지, 줄일 수 있을까",
    "summary": "바닥형 보행신호등의 고장·비용·에너지 문제를 지적한 스마트시티 기술 비판.",
    "url": "https://www.instagram.com/p/DFSD0YaSVMW/",
    "image": "thumbs/DFSD0YaSVMW.jpg"
-  },
-  {
-   "date": "2025-01-13",
-   "category": "기타",
-   "title": "인명구조함 위치도를 만들다",
-   "summary": "QGIS 기능을 익히며 서귀포 인명구조함 위치도를 제작한 실습 기록.",
-   "url": "https://www.instagram.com/p/DExTL7eSdaZ/",
-   "image": "thumbs/DExTL7eSdaZ.jpg"
-  },
-  {
-   "date": "2025-01-07",
-   "category": "학술활동•컨퍼런스",
-   "title": "GIS를 배우기로 한 이유",
-   "summary": "GIS 기초와 QGIS 활용법을 익히려는 학습 계획 소개.",
-   "url": "https://www.instagram.com/p/DEjpp3VS_nE/",
-   "image": "thumbs/DEjpp3VS_nE.jpg"
-  },
-  {
-   "date": "2024-12-31",
-   "category": "기타",
-   "title": "연말에 다잡은 도시공학의 의지",
-   "summary": "도시공학 공부를 향한 의지를 다잡은 연말 회고.",
-   "url": "https://www.instagram.com/p/DEPw2U8SLd6/",
-   "image": "thumbs/DEPw2U8SLd6.jpg"
-  },
-  {
-   "date": "2024-12-29",
-   "category": "학술활동•컨퍼런스",
-   "title": "젠트리피케이션, 어떻게 대응할까",
-   "summary": "국내외 젠트리피케이션 사례와 대응 방안을 다룬 레포트 소개.",
-   "url": "https://www.instagram.com/p/DEKQMnRy7VJ/",
-   "image": "thumbs/DEKQMnRy7VJ.jpg"
-  },
-  {
-   "date": "2024-11-29",
-   "category": "기타",
-   "title": "주거환경 개선 후원을 시작하다",
-   "summary": "주거환경 개선을 위한 정기 후원을 시작한 실천 기록.",
-   "url": "https://www.instagram.com/p/DC9llQ1yj2g/",
-   "image": "thumbs/DC9llQ1yj2g.jpg"
-  },
-  {
-   "date": "2024-11-08",
-   "category": "신도시",
-   "title": "새 택지 후보지, 균형발전은 어디에",
-   "summary": "수도권 신규 택지 후보지 발표를 두고 균형발전 관점에서 제기한 문제의식.",
-   "url": "https://www.instagram.com/p/DCHj1raSh_s/",
-   "image": "thumbs/DCHj1raSh_s.jpg"
-  },
-  {
-   "date": "2024-10-26",
-   "category": "교통•역세권 개발",
-   "title": "철도를 묻으면 상업시설만 남을까",
-   "summary": "서울 철도지하화 통합개발 계획의 비용과 상업시설 과잉 우려를 검토.",
-   "url": "https://www.instagram.com/p/DBmGMtASm5F/",
-   "image": "thumbs/DBmGMtASm5F.jpg"
-  },
-  {
-   "date": "2024-10-12",
-   "category": "신도시",
-   "title": "동탄은 자족도시가 되었을까",
-   "summary": "동탄 다큐멘터리를 통해 신도시의 자족성과 녹지 문제를 되짚은 글.",
-   "url": "https://www.instagram.com/p/DBCCoHWyA3C/",
-   "image": "thumbs/DBCCoHWyA3C.jpg"
-  },
-  {
-   "date": "2024-10-08",
-   "category": "학술활동•컨퍼런스",
-   "title": "도시 경계 너머를 보는 법",
-   "summary": "행정 경계 너머로 도시를 이해하는 행성적 도시화 관점을 정리.",
-   "url": "https://www.instagram.com/p/DA3gn14SP-b/",
-   "image": "thumbs/DA3gn14SP-b.jpg"
-  },
-  {
-   "date": "2024-07-01",
-   "category": "기타",
-   "title": "비행기에서 본 서울의 밤",
-   "summary": "비행기에서 내려다본 서울 야경과 한강의 흐름을 기록.",
-   "url": "https://www.instagram.com/p/C84qc9_S_41/",
-   "image": "thumbs/C84qc9_S_41.jpg"
-  },
-  {
-   "date": "2024-04-23",
-   "category": "기타",
-   "title": "지속가능경영을 도시에 적용하면",
-   "summary": "지속가능경영의 방향을 도시에 적용해 이상적인 도시상을 그려 본 글.",
-   "url": "https://www.instagram.com/p/C6GzPYZyR3Q/",
-   "image": "thumbs/C6GzPYZyR3Q.jpg"
-  },
-  {
-   "date": "2024-04-15",
-   "category": "기타",
-   "title": "선거 지도가 보여준 지역의 벽",
-   "summary": "총선 결과 지도를 보며 지역 간 인식 장벽과 도시 공간의 단절을 우려한 글.",
-   "url": "https://www.instagram.com/p/C5yaJBmy48K/",
-   "image": "thumbs/C5yaJBmy48K.jpg"
-  },
-  {
-   "date": "2024-03-22",
-   "category": "기타",
-   "title": "대학 첫 학기를 돌아보다",
-   "summary": "대학 첫 학기와 도시 관련 동아리·프로젝트 활동을 돌아본 기록.",
-   "url": "https://www.instagram.com/p/C40rPLHL9xs/",
-   "image": "thumbs/C40rPLHL9xs.jpg"
-  },
-  {
-   "date": "2024-02-20",
-   "category": "스마트시티•Urban AI",
-   "title": "스마트시티에서 소외되는 사람",
-   "summary": "스마트시티가 지향해야 할 가치와 기술로 인한 도시 소외 문제를 다룬 글.",
-   "url": "https://www.instagram.com/p/C3k8rdfxjtI/",
-   "image": "thumbs/C3k8rdfxjtI.jpg"
-  },
-  {
-   "date": "2024-01-05",
-   "category": "기타",
-   "title": "도시를 공부하기로 한 다짐",
-   "summary": "도시 분야 진학을 향한 다짐을 정리한 기록.",
-   "url": "https://www.instagram.com/p/C1uhIN_PNQl/",
-   "image": "thumbs/C1uhIN_PNQl.jpg"
-  },
-  {
-   "date": "2022-12-23",
-   "category": "학술활동•컨퍼런스",
-   "title": "새만금에 친환경 공원을 제안하다",
-   "summary": "시민 참여형 친환경 공원 아이디어로 참여한 새만금 ESG 공모전 기록.",
-   "url": "https://www.instagram.com/p/Cmgh4XxruhN/",
-   "image": "thumbs/Cmgh4XxruhN.jpg"
-  },
-  {
-   "date": "2022-09-02",
-   "category": "기타",
-   "title": "청소년방송 기사가 차트 상위권에",
-   "summary": "청소년방송 기사들이 차트 상위권을 차지한 활동 기록.",
-   "url": "https://www.instagram.com/p/CiAg84BrsvQ/",
-   "image": "thumbs/CiAg84BrsvQ.jpg"
-  },
-  {
-   "date": "2022-08-20",
-   "category": "스마트시티•Urban AI",
-   "title": "책으로 배우는 스마트시티",
-   "summary": "스마트시티 개념을 책으로 꾸준히 공부하는 학습 기록.",
-   "url": "https://www.instagram.com/p/Che97OiJ8kx/",
-   "image": "thumbs/Che97OiJ8kx.jpg"
-  },
-  {
-   "date": "2022-07-13",
-   "category": "학술활동•컨퍼런스",
-   "title": "이달의 콘텐츠로 선정되다",
-   "summary": "청소년방송에 기고한 글이 이달의 콘텐츠로 선정된 소식.",
-   "url": "https://www.instagram.com/p/Cf-7e7QBnWW/",
-   "image": "thumbs/Cf-7e7QBnWW.jpg"
-  },
-  {
-   "date": "2022-05-07",
-   "category": "기타",
-   "title": "수도권 집중을 어떻게 나눌까",
-   "summary": "수도권 인구 집중이 만드는 주택·교통 문제를 짚고 기능 특화 도시를 통한 분산을 제안.",
-   "url": "https://www.instagram.com/p/CdQySsKp9M6/",
-   "image": "thumbs/CdQySsKp9M6.jpg"
-  },
-  {
-   "date": "2022-04-15",
-   "category": "학술활동•컨퍼런스",
-   "title": "국토교통부에 의견을 내다",
-   "summary": "도로 관련 의견 제출로 참여한 국토교통부 의견 수렴 이벤트 기록.",
-   "url": "https://www.instagram.com/p/CcXjgbELJ-M/",
-   "image": "thumbs/CcXjgbELJ-M.jpg"
-  },
-  {
-   "date": "2022-03-12",
-   "category": "도시정비•재생",
-   "title": "용적률을 올리면 집이 늘어날까",
-   "summary": "1기 신도시 용적률 상향 공약을 두고 밀집 우려와 공급 기대를 함께 검토한 글.",
-   "url": "https://www.instagram.com/p/CbAsdX2pUe4/",
-   "image": "thumbs/CbAsdX2pUe4.jpg"
   }
  ]
 }
