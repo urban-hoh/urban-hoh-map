@@ -103,7 +103,7 @@
       <button class="danger" id="logoutBtn" type="button">토큰 삭제</button>
     </div>
     <div id="placeList"></div>
-    <h2 style="margin:22px 4px 10px;font-size:17px">지도 밖 전시·행사</h2>
+    <h2 style="margin:22px 4px 10px;font-size:17px">지도 밖 학술활동</h2>
     <div id="unmappedList"></div>
   </section>
 </main>
@@ -118,7 +118,7 @@
 <script>
 (function(){
   "use strict";
-  var CATEGORIES=["신도시","교통•역세권 개발","수변도시","스마트시티•Urban AI","도시재생·장소성","기타·학술활동"];
+  var CATEGORIES=["신도시","교통•역세권 개발","수변도시","스마트시티•Urban AI","도시재생·장소성","기타"];
   var API_BASE="https://api.github.com/repos/urban-hoh/urban-hoh-map/contents/";
   var API=API_BASE+"data.json";
   var THUMB_PARTS=8;
@@ -415,9 +415,9 @@
     dateIn.addEventListener("change",function(){ if(dateIn.value){ r.date=dateIn.value; markDirty(); } });
     div.appendChild(field("날짜",dateIn));
     div.appendChild(thumbRow(r));
-    div.appendChild(field("카테고리 (복수 선택 가능)",
+    if(!isUnmapped) div.appendChild(field("카테고리 (복수 선택 가능)",
       categoryCheckboxes(r.category,function(v){r.category=v;})));
-    if(isUnmapped) div.appendChild(field("장소명 (지도 밖 전시·행사 목록에 표시)",
+    if(isUnmapped) div.appendChild(field("장소명 (지도 밖 학술활동 목록에 표시)",
       textInput(r.place,function(v){r.place=v;})));
     div.appendChild(field("제목",textInput(r.title,function(v){r.title=v;})));
     var ta=document.createElement("textarea"); ta.value=r.summary||"";
@@ -466,7 +466,7 @@
     wrap.appendChild(box);
     return wrap;
   }
-  // 지도 밖 전시·행사 기록을 지도에 올리기: 새 장소를 만들거나 기존 장소에 넣기
+  // 지도 밖 학술활동 기록을 지도에 올리기: 새 장소를 만들거나 기존 장소에 넣기
   function unmappedPlaceEl(r){
     var wrap=document.createElement("div");
     var box=geocodeBox("지도에 올리기 (장소 만들기)",
@@ -480,12 +480,13 @@
           name:name,
           locality:localityIn.value.trim()||localityOf(result),
           region:regionSel.value||regionOf(result),
-          theme:packValue(asArray(r.category).length?asArray(r.category):["기타·학술활동"]),
+          theme:"기타",
           lat:result.lat, lng:result.lng,
           address:query||result.display_name,
           records:[r]
         };
         delete r.place;
+        if(!asArray(r.category).length) r.category="기타";
         data.places.push(place);
         data.unmapped=data.unmapped.filter(function(x){return x!==r;});
         markDirty();
@@ -526,6 +527,8 @@
         var target=data.places.filter(function(p){return String(p.id)===sel.value;})[0];
         if(!target) return;
         delete r.place;
+        if(!asArray(r.category).length)
+          r.category=Array.isArray(target.theme)?target.theme.slice():target.theme;
         target.records.push(r);
         data.unmapped=data.unmapped.filter(function(x){return x!==r;});
         markDirty();
@@ -564,7 +567,7 @@
       els.placeList.appendChild(det);
     });
     data.unmapped.forEach(function(r){
-      var hay=((r.place||"")+" "+asArray(r.category).join(" ")+" "+(r.title||"")+" "+(r.summary||"")).toLowerCase();
+      var hay=((r.place||"")+" "+(r.title||"")+" "+(r.summary||"")).toLowerCase();
       if(q && hay.indexOf(q)===-1) return;
       els.unmappedList.appendChild(recordEl(r,true));
       els.unmappedList.appendChild(unmappedPlaceEl(r));
