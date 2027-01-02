@@ -524,8 +524,16 @@
     return n; /* 지도 밖 학술활동은 카운트에 넣지 않는다 */
   }
 
+  /* 마커 색: 카테고리 선택 시 그 카테고리를 가진 기록이 있는 장소는 선택한
+     카테고리 색으로, 미선택 시 기존 규칙대로 장소 테마(첫 값) 색으로 표시 */
+  function markerColor(p){
+    var sel=state.themes.size?state.themes.values().next().value:null;
+    if(sel && p.records.some(function(r){return catsOf(r).indexOf(sel)!==-1;}))
+      return colorOf(sel);
+    return colorOf(primaryTheme(p));
+  }
   function cardIcon(p){
-    var rec=latestRec(p), color=colorOf(primaryTheme(p)), src=imageSrc(rec);
+    var rec=latestRec(p), color=markerColor(p), src=imageSrc(rec);
     var inner = src
       ? '<img src="'+esc(src)+'" alt="" loading="lazy">'
       : '<div class="ph" style="background:'+color+'">'+esc(p.name)+'</div>';
@@ -536,7 +544,7 @@
   }
   function dotIcon(p){
     return L.divIcon({className:"pin-card",iconSize:[16,16],iconAnchor:[8,8],
-      html:'<div class="dot-marker" style="width:16px;height:16px;background:'+colorOf(primaryTheme(p))+'"></div>'});
+      html:'<div class="dot-marker" style="width:16px;height:16px;background:'+markerColor(p)+'"></div>'});
   }
   function refreshMarkers(){
     var cardMode = map.getZoom()>=CARD_ZOOM;
@@ -560,8 +568,10 @@
       var m=state.markers[p.id]; if(!m) return;
       if(visIds[p.id]){ if(!map.hasLayer(m)) m.addTo(map); }
       else if(map.hasLayer(m)) map.removeLayer(m);
-      var mode=cardIds[p.id]?"card":"dot";
-      if(state.markerMode[p.id]!==mode){ m.setIcon(mode==="card"?cardIcon(p):dotIcon(p)); state.markerMode[p.id]=mode; }
+      var kind=cardIds[p.id]?"card":"dot";
+      /* 색이 바뀌면(카테고리 선택/해제) 카드·점 모드가 같아도 아이콘을 다시 그린다 */
+      var mode=kind+"|"+markerColor(p);
+      if(state.markerMode[p.id]!==mode){ m.setIcon(kind==="card"?cardIcon(p):dotIcon(p)); state.markerMode[p.id]=mode; }
     });
     state.cardMode=cardMode;
     var q=els.search.value.trim().toLowerCase();

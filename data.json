@@ -77,7 +77,11 @@
    "records": [
     {
      "date": "2025-07-16",
-     "category": "스마트시티•Urban AI",
+     "category": [
+      "스마트시티•Urban AI",
+      "수변도시",
+      "신도시"
+     ],
      "title": "스마트빌리지 기술과 수변 도시 형태의 간극",
      "summary": "스마트빌리지와 수변공간을 관찰하며 기술 시도와 도시 형태의 간극을 평가.",
      "url": "https://www.instagram.com/p/DMVJAMKSv_e/",
@@ -85,7 +89,11 @@
     },
     {
      "date": "2025-07-16",
-     "category": "스마트시티•Urban AI",
+     "category": [
+      "스마트시티•Urban AI",
+      "수변도시",
+      "신도시"
+     ],
      "title": "전망대에서 본 단계별 개발과 교통 접근성 과제",
      "summary": "에코델타시티 전망대에서 단계별 개발 계획과 교통 접근성 과제를 확인.",
      "url": "https://www.instagram.com/p/DMSxQWQyWHG/",
@@ -307,7 +315,10 @@
    "records": [
     {
      "date": "2025-03-22",
-     "category": "교통•역세권 개발",
+     "category": [
+      "교통•역세권 개발",
+      "신도시"
+     ],
      "title": "제2·3테크노밸리를 교통 관점으로 본 답사·보고서",
      "summary": "판교 제2·3테크노밸리를 교통 관점에서 살펴본 답사와 보고서 정리.",
      "url": "https://www.instagram.com/p/DHh7Du0S68M/",
@@ -383,7 +394,10 @@
    "records": [
     {
      "date": "2025-07-29",
-     "category": "도시재생·장소성",
+     "category": [
+      "도시재생·장소성",
+      "수변도시"
+     ],
      "title": "우메키타 재생과 지하 네트워크, 나카노시마 수변",
      "summary": "우메키타 재생과 우메다 지하 네트워크, 나카노시마 수변 공간을 살펴본 답사.",
      "url": "https://www.instagram.com/p/DNHl5tWy9IQ/",
@@ -402,7 +416,10 @@
    "records": [
     {
      "date": "2025-07-15",
-     "category": "신도시",
+     "category": [
+      "신도시",
+      "수변도시"
+     ],
      "title": "기능 나뉜 계획도시의 보행·자전거와 센트럴파크 수로",
      "summary": "기능이 나뉜 계획도시 송도의 보행·자전거 환경과 센트럴파크 수로를 관찰.",
      "url": "https://www.instagram.com/p/DNddQaHyskY/",
@@ -421,7 +438,10 @@
    "records": [
     {
      "date": "2025-08-16",
-     "category": "수변도시",
+     "category": [
+      "수변도시",
+      "신도시"
+     ],
      "title": "십자형 운하는 생활 중심축일까, 침수·수질 과제는",
      "summary": "십자형 운하가 생활 중심축으로 작동하는 청라와 침수·수질 과제를 함께 짚은 답사.",
      "url": "https://www.instagram.com/p/DNfalJuSspk/",
@@ -551,7 +571,10 @@
     },
     {
      "date": "2026-01-27",
-     "category": "교통•역세권 개발",
+     "category": [
+      "교통•역세권 개발",
+      "스마트시티•Urban AI"
+     ],
      "title": "보행 신호를 위에 달면 고장 위험이 줄까",
      "summary": "보행 신호를 상부에 설치해 고장 위험을 줄이는 홍콩 방식을 관찰.",
      "url": "https://www.instagram.com/p/DUS-6CCkkUp/",
@@ -589,7 +612,10 @@
    "records": [
     {
      "date": "2026-01-27",
-     "category": "신도시",
+     "category": [
+      "신도시",
+      "교통•역세권 개발"
+     ],
      "title": "해상 매립 인공섬·철도가 만드는 15분 생활권",
      "summary": "해상 매립 인공섬과 철도 연결로 15분 생활권을 구현하려는 홍콩 확장 전략.",
      "url": "https://www.instagram.com/p/DUx0K36Ekcl/",
@@ -760,7 +786,10 @@
    "records": [
     {
      "date": "2026-04-16",
-     "category": "교통•역세권 개발",
+     "category": [
+      "교통•역세권 개발",
+      "수변도시"
+     ],
      "title": "직접 타 본 한강버스, 통근일까 관광일까",
      "summary": "한강버스를 직접 타 보고 통근 수단보다 관광 콘텐츠에 가깝다고 판단한 기록.",
      "url": "https://www.instagram.com/p/DXMOkPWkkLU/",
@@ -779,7 +808,10 @@
    "records": [
     {
      "date": "2026-01-27",
-     "category": "교통•역세권 개발",
+     "category": [
+      "교통•역세권 개발",
+      "수변도시"
+     ],
      "title": "스타 페리와 비교한 한강 수상교통 재정의",
      "summary": "홍콩 스타 페리와 비교해 한강 수상교통의 재정의 필요성을 제시.",
      "url": "https://www.instagram.com/p/DXPJ_YMkoYy/",
@@ -798,7 +830,10 @@
    "records": [
     {
      "date": "2026-04-13",
-     "category": "교통•역세권 개발",
+     "category": [
+      "교통•역세권 개발",
+      "신도시"
+     ],
      "title": "전용궤도·별도 신호체계 트램의 개방성 과제",
      "summary": "전용궤도와 별도 신호체계를 갖춘 위례 트램의 운영 방식과 개방성 과제.",
      "url": "https://www.instagram.com/p/DXRd5grktPN/",
@@ -855,7 +890,10 @@
    "records": [
     {
      "date": "2026-01-27",
-     "category": "스마트시티•Urban AI",
+     "category": [
+      "스마트시티•Urban AI",
+      "기타"
+     ],
      "title": "통합형 전자폐기물 처리와 자원순환 네트워크 제안",
      "summary": "홍콩 통합형 전자폐기물 처리 시설과 도시 단위 자원순환 네트워크를 제안한 프로젝트.",
      "url": "https://www.instagram.com/p/DXbwGR4kryQ/",
@@ -950,7 +988,10 @@
    "records": [
     {
      "date": "2026-05-08",
-     "category": "신도시",
+     "category": [
+      "신도시",
+      "스마트시티•Urban AI"
+     ],
      "title": "인프라 지하화·호수공원과 테크노밸리 활력 과제",
      "summary": "인프라 지하화와 호수공원 경관을 살피고 테크노밸리 활력 과제를 짚은 동탄 답사.",
      "url": "https://www.instagram.com/p/DYb--6EEq_V/",
@@ -988,7 +1029,10 @@
    "records": [
     {
      "date": "2025-01-26",
-     "category": "스마트시티•Urban AI",
+     "category": [
+      "스마트시티•Urban AI",
+      "교통•역세권 개발"
+     ],
      "title": "바닥신호등 고장·비용·에너지, 줄일 수 있을까",
      "summary": "바닥형 보행신호등의 고장·비용·에너지 문제를 지적한 스마트시티 기술 비판.",
      "url": "https://www.instagram.com/p/DFSD0YaSVMW/",

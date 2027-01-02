@@ -174,11 +174,16 @@
           els.dirtyNote.textContent="카테고리는 최소 1개 선택해주세요.";
           return;
         }
-        // CATEGORIES 순서대로 정렬해 저장
+        // 기존 선택 순서를 유지하고, 새로 추가한 카테고리는 뒤에
+        // CATEGORIES 순서로 붙여 저장한다(첫 값이 대표 카테고리)
         checked.sort(function(a,b){
-          var ia=options.indexOf(a), ib=options.indexOf(b);
-          return ia-ib;
+          var ia=selected.indexOf(a), ib=selected.indexOf(b);
+          if(ia!==-1 && ib!==-1) return ia-ib;
+          if(ia!==-1) return -1;
+          if(ib!==-1) return 1;
+          return options.indexOf(a)-options.indexOf(b);
         });
+        selected=checked.slice();
         onChange(packValue(checked));
         markDirty();
       });
