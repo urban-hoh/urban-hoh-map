@@ -1128,6 +1128,14 @@
      "summary": "1966년 도시계획 전시와 시민 반응을 되짚은 대관람 기록.",
      "url": "https://www.instagram.com/p/DgM18YTktJq/",
      "image": "thumbs/DgM18YTktJq.jpg"
+    },
+    {
+     "date": "2026-11-12",
+     "category": "도시재생·장소성",
+     "title": "도시기본계획은 왜 필요한가, 서울 60년 심포지엄",
+     "summary": "서울역사박물관 심포지엄에서 도시기본계획의 필요성과 서울 공간구조 변천을 들은 기록.",
+     "url": "https://www.instagram.com/p/Dfn8eNnEsJX/",
+     "image": "thumbs/Dfn8eNnEsJX.jpg"
     }
    ]
   },
@@ -1166,6 +1174,114 @@
      "summary": "바닥형 보행신호등의 고장·비용·에너지 문제를 지적한 스마트시티 기술 비판.",
      "url": "https://www.instagram.com/p/DFSD0YaSVMW/",
      "image": "thumbs/DFSD0YaSVMW.jpg"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "name": "교토대학교 가쓰라 캠퍼스",
+   "locality": "일본 교토부 교토시 니시쿄구",
+   "region": "일본",
+   "theme": "기타·학술활동",
+   "lat": 34.9832082,
+   "lng": 135.6776535,
+   "records": [
+    {
+     "date": "2025-08-05",
+     "category": "기타·학술활동",
+     "title": "교토대 페로브스카이트 강연과 SDGs 도시개발",
+     "summary": "교토대학교 가쓰라 캠퍼스에서 페로브스카이트 태양전지와 지속가능한 도시개발을 들은 강연 기록.",
+     "url": "https://www.instagram.com/p/DM-jc7JSxvk/",
+     "image": "thumbs/DM-jc7JSxvk.jpg"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "name": "한양대학교 도시대학원",
+   "locality": "서울특별시 성동구",
+   "region": "수도권",
+   "theme": "기타·학술활동",
+   "lat": 37.5569876,
+   "lng": 127.0470893,
+   "records": [
+    {
+     "date": "2026-03-08",
+     "category": "스마트시티•Urban AI",
+     "title": "피지컬 AI 로봇·자율주행이 바꾸는 도시설계",
+     "summary": "한국도시설계학회 동계 Camp에서 피지컬 AI·자율주행이 도시설계에 미칠 변화를 들은 기록.",
+     "url": "https://www.instagram.com/p/DVoK9U6EuPn/",
+     "image": "thumbs/DVoK9U6EuPn.jpg"
+    },
+    {
+     "date": "2025-09-02",
+     "category": "스마트시티•Urban AI",
+     "title": "도시설계와 AI, 도시 단위·설계 도구 두 갈래",
+     "summary": "한국도시설계학회 여름 캠프에서 AI 도시와 설계 도구로서의 AI를 정리한 수료 기록.",
+     "url": "https://www.instagram.com/p/DOFLervkg6l/",
+     "image": "thumbs/DOFLervkg6l.jpg"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "name": "서울대학교 환경대학원",
+   "locality": "서울특별시 관악구",
+   "region": "수도권",
+   "theme": "기타·학술활동",
+   "lat": 37.458115,
+   "lng": 126.9521607,
+   "records": [
+    {
+     "date": "2026-01-19",
+     "category": "기타·학술활동",
+     "title": "ODA 도시 지원과 런던·파리·서울 도시성 비교",
+     "summary": "USDL 공개포럼에서 ODA 도시 분야 전망과 런던·파리·서울의 도시성 차이를 들은 기록.",
+     "url": "https://www.instagram.com/p/DTr6ByLkjH2/",
+     "image": "thumbs/DTr6ByLkjH2.jpg"
+    },
+    {
+     "date": "2026-01-18",
+     "category": "기타·학술활동",
+     "title": "뉴스 속 재난과 도시 변화 과정의 번역·제도화",
+     "summary": "USDL 공개포럼에서 위험사회·재난 논의와 도시 변화의 번역·제도화 과정을 정리한 기록.",
+     "url": "https://www.instagram.com/p/DTpxNcvEvzk/",
+     "image": "thumbs/DTpxNcvEvzk.jpg"
+    },
+    {
+     "date": "2026-01-17",
+     "category": "기타·학술활동",
+     "title": "도시설계 전문영역의 미래와 복합화·공공성",
+     "summary": "USDL 공개포럼에서 도시설계 전문영역의 미래와 복합화·공공성 균형을 들은 기록.",
+     "url": "https://www.instagram.com/p/DTmxCYJkrzu/",
+     "image": "thumbs/DTmxCYJkrzu.jpg"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "name": "광운대학교",
+   "locality": "서울특별시 노원구",
+   "region": "수도권",
+   "theme": "기타·학술활동",
+   "lat": 37.6197648,
+   "lng": 127.0597566,
+   "records": [
+    {
+     "date": "2026-04-24",
+     "category": "교통•역세권 개발",
+     "title": "철도역세권 플레이스메이킹과 장기 가치상승 전략",
+     "summary": "춘계 학술대회 특별세션에서 철도역세권 플레이스메이킹과 장기 운영·가치 형성을 들은 기록.",
+     "url": "https://www.instagram.com/p/DXgp5FtEuDD/",
+     "image": "thumbs/DXgp5FtEuDD.jpg"
+    },
+    {
+     "date": "2026-04-23",
+     "category": "도시재생·장소성",
+     "title": "노원 베드타운 구조와 직주락 미래도시 구상",
+     "summary": "춘계 학술대회 기조강연에서 노원구 베드타운 구조와 직주락 미래도시 구상을 들은 기록.",
+     "url": "https://www.instagram.com/p/DXeZGDOkkVc/",
+     "image": "thumbs/DXeZGDOkkVc.jpg"
     }
    ]
   }
