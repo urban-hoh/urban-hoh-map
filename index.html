@@ -244,7 +244,7 @@
 <div class="toast" id="toast"></div>
 <button type="button" class="bottombar" id="bottombar" aria-haspopup="dialog">⌃ 지도 밖 학술활동 <span class="n" id="unmappedCount"></span></button>
 <div class="first-hint" id="firstHint" role="note">
-  <span>사진 카드를 눌러 기록 보기 · 카테고리는 여러 개 선택 가능</span>
+  <span>사진 카드를 눌러 기록 보기</span>
   <button type="button" class="hint-close" id="firstHintClose" aria-label="안내 닫기">✕</button>
 </div>
 
@@ -661,7 +661,10 @@
         b.innerHTML='<span class="dot" style="background:'+colorOf(t)+'"></span>'+esc(t)+
                     ' <span class="n">'+counts[t]+'곳</span>';
         b.addEventListener("click",function(){
-          if(state.themes.has(t)) state.themes.delete(t); else state.themes.add(t);
+          /* 단일 선택: 다른 카테고리를 누르면 기존 선택을 해제하고 그 카테고리로 이동,
+             선택된 칩을 다시 누르면 해제되어 전체로 돌아간다 */
+          if(state.themes.has(t)) state.themes.clear();
+          else { state.themes.clear(); state.themes.add(t); }
           els.chiprow.querySelectorAll("button.chip[data-theme]").forEach(function(c){
             var on=!state.themes.size||state.themes.has(c.dataset.theme);
             c.classList.toggle("on",on); c.setAttribute("aria-pressed",on?"true":"false"); });
