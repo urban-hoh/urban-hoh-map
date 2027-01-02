@@ -67,25 +67,6 @@
    ]
   },
   {
-   "id": 7,
-   "name": "토지주택박물관",
-   "locality": "경상남도 진주시",
-   "region": "영남",
-   "theme": "신도시",
-   "lat": 35.17822767,
-   "lng": 128.14782742,
-   "records": [
-    {
-     "date": "2024-01-24",
-     "category": "신도시",
-     "title": "한국형 신도시와 아파트 주거의 발전 과정",
-     "summary": "한국형 신도시와 아파트 주거의 발전 과정을 살펴본 박물관 관람 기록.",
-     "url": "https://www.instagram.com/p/C2fJFIxLBMu/",
-     "image": "thumbs/C2fJFIxLBMu.jpg"
-    }
-   ]
-  },
-  {
    "id": 8,
    "name": "부산 에코델타시티",
    "locality": "부산광역시 강서구",
@@ -170,68 +151,6 @@
    ]
   },
   {
-   "id": 12,
-   "name": "서울도시건축전시관",
-   "locality": "서울특별시 중구",
-   "region": "수도권",
-   "theme": "기타·학술활동",
-   "lat": 37.56686494,
-   "lng": 126.97667619,
-   "records": [
-    {
-     "date": "2025-09-28",
-     "category": "기타·학술활동",
-     "title": "비엔날레 수직녹지의 가치는 어떻게 잴까",
-     "summary": "서울도시건축비엔날레 작품을 둘러보며 수직녹지의 가치 측정을 고민한 답사.",
-     "url": "https://www.instagram.com/p/DPJjC9eEpGp/",
-     "image": "thumbs/DPJjC9eEpGp.jpg"
-    },
-    {
-     "date": "2024-12-20",
-     "category": "기타·학술활동",
-     "title": "신속통합기획, 공공성과 사업성은 함께 갈 수 있을까",
-     "summary": "신속통합기획 전시에서 공공성과 사업성의 균형, 시민참여 흐름을 확인.",
-     "url": "https://www.instagram.com/p/DEAToBxSeUG/",
-     "image": "thumbs/DEAToBxSeUG.jpg"
-    },
-    {
-     "date": "2024-05-11",
-     "category": "기타·학술활동",
-     "title": "재개발 설계·도시 모형·건축상 전시 관람",
-     "summary": "재개발 설계와 도시 모형, 건축상 전시를 관람한 전시관 방문 기록.",
-     "url": "https://www.instagram.com/p/C61ce2HySZE/",
-     "image": "thumbs/C61ce2HySZE.jpg"
-    }
-   ]
-  },
-  {
-   "id": 13,
-   "name": "코엑스",
-   "locality": "서울특별시 강남구",
-   "region": "수도권",
-   "theme": "기타·학술활동",
-   "lat": 37.511802,
-   "lng": 127.059147,
-   "records": [
-    {
-     "date": "2026-10-06",
-     "category": "스마트시티•Urban AI",
-     "title": "AI 공공행정과 도시데이터, 연결과 통제 사이",
-     "summary": "AI 공공행정과 도시데이터 사례를 통해 스마트시티의 연결·통제를 정리한 전시 기록.",
-     "url": "https://www.instagram.com/p/DebLbCakuUm/",
-     "image": "thumbs/DebLbCakuUm.jpg"
-    },
-    {
-     "date": "2024-05-15",
-     "category": "기타·학술활동",
-     "title": "국토교통기술대전에서 만난 선로 없는 전기 트램",
-     "summary": "국토교통기술대전에서 선로 없는 전기 트램 등 교통·스마트시티 기술을 살펴본 기록.",
-     "url": "https://www.instagram.com/p/C6_mhuZSYY6/",
-     "image": "thumbs/C6_mhuZSYY6.jpg"
-    }
-   ]
-  },
-  {
    "id": 15,
    "name": "오사카",
    "locality": "오사카시, 일본",
@@ -301,33 +220,6 @@
      "summary": "대로 하나를 축으로 한 고밀 복합지구 막탄 뉴타운의 개발 방식을 관찰.",
      "url": "https://www.instagram.com/p/C_gJHlPSOY7/",
      "image": "thumbs/C_gJHlPSOY7.jpg"
-    }
-   ]
-  },
-  {
-   "id": 19,
-   "name": "킨텍스",
-   "locality": "경기도 고양시",
-   "region": "수도권",
-   "theme": "스마트시티•Urban AI",
-   "lat": 37.66857422,
-   "lng": 126.74531053,
-   "records": [
-    {
-     "date": "2025-09-27",
-     "category": "교통•역세권 개발",
-     "title": "박람회에서 체험한 레벨 4 자율주행 차량",
-     "summary": "공간정보·도시기술 박람회에서 레벨 4 자율주행 차량을 체험한 기록.",
-     "url": "https://www.instagram.com/p/DPIIvvnEt_K/",
-     "image": "thumbs/DPIIvvnEt_K.jpg"
-    },
-    {
-     "date": "2024-09-04",
-     "category": "스마트시티•Urban AI",
-     "title": "월드 스마트시티 엑스포 디지털트윈 활용 사례",
-     "summary": "월드 스마트시티 엑스포에서 디지털트윈 등 도시 기술 활용 사례를 살펴본 기록.",
-     "url": "https://www.instagram.com/p/C_lF2lOS0-O/",
-     "image": "thumbs/C_lF2lOS0-O.jpg"
     }
    ]
   },
@@ -477,25 +369,6 @@
      "summary": "송파 자전거도로의 분리 방식을 비교하며 보행·자전거 안전 확보를 강조.",
      "url": "https://www.instagram.com/p/DMDbSyryp_r/",
      "image": "thumbs/DMDbSyryp_r.jpg"
-    }
-   ]
-  },
-  {
-   "id": 29,
-   "name": "벡스코",
-   "locality": "부산광역시 해운대구",
-   "region": "영남",
-   "theme": "스마트시티•Urban AI",
-   "lat": 35.16582436,
-   "lng": 129.13506522,
-   "records": [
-    {
-     "date": "2025-07-17",
-     "category": "스마트시티•Urban AI",
-     "title": "스마트시티 엑스포 디지털트윈·수요응답형 교통 전시",
-     "summary": "스마트시티 엑스포에서 디지털트윈과 수요응답형 교통 전시를 살펴본 후기.",
-     "url": "https://www.instagram.com/p/DMNeyItS1Sp/",
-     "image": "thumbs/DMNeyItS1Sp.jpg"
     }
    ]
   },
@@ -1105,60 +978,6 @@
    ]
   },
   {
-   "id": 61,
-   "name": "서울역사박물관",
-   "locality": "서울특별시 종로구",
-   "region": "수도권",
-   "theme": "도시재생·장소성",
-   "lat": 37.57042684,
-   "lng": 126.97045818,
-   "records": [
-    {
-     "date": "2026-11-30",
-     "category": "도시재생·장소성",
-     "title": "첫 도시기본계획 목표와 실제 성장의 간극",
-     "summary": "첫 서울도시기본계획의 목표와 실제 성장의 간극, 계획 수정의 필요성을 정리.",
-     "url": "https://www.instagram.com/p/DgW8Iu-EmyK/",
-     "image": "thumbs/DgW8Iu-EmyK.jpg"
-    },
-    {
-     "date": "2026-11-26",
-     "category": "도시재생·장소성",
-     "title": "1966년 도시계획 전시와 시민 반응 되짚기",
-     "summary": "1966년 도시계획 전시와 시민 반응을 되짚은 대관람 기록.",
-     "url": "https://www.instagram.com/p/DgM18YTktJq/",
-     "image": "thumbs/DgM18YTktJq.jpg"
-    },
-    {
-     "date": "2026-11-12",
-     "category": "도시재생·장소성",
-     "title": "도시기본계획은 왜 필요한가, 서울 60년 심포지엄",
-     "summary": "서울역사박물관 심포지엄에서 도시기본계획의 필요성과 서울 공간구조 변천을 들은 기록.",
-     "url": "https://www.instagram.com/p/Dfn8eNnEsJX/",
-     "image": "thumbs/Dfn8eNnEsJX.jpg"
-    }
-   ]
-  },
-  {
-   "id": 62,
-   "name": "aT센터",
-   "locality": "서울특별시 서초구",
-   "region": "수도권",
-   "theme": "도시재생·장소성",
-   "lat": 37.46835678,
-   "lng": 127.03902097,
-   "records": [
-    {
-     "date": "2026-11-13",
-     "category": "도시재생·장소성",
-     "title": "신속통합기획·모아타운과 생활 SOC 통합 배치",
-     "summary": "신속통합기획·모아타운 등 정비사업 제도와 생활 SOC 통합 배치 사례를 살핀 박람회 기록.",
-     "url": "https://www.instagram.com/p/Dgo1feKEgtj/",
-     "image": "thumbs/Dgo1feKEgtj.jpg"
-    }
-   ]
-  },
-  {
    "id": 63,
    "name": "성남시",
    "locality": "경기도 성남시 중원구",
@@ -1176,117 +995,153 @@
      "image": "thumbs/DFSD0YaSVMW.jpg"
     }
    ]
-  },
-  {
-   "id": 64,
-   "name": "교토대학교 가쓰라 캠퍼스",
-   "locality": "일본 교토부 교토시 니시쿄구",
-   "region": "일본",
-   "theme": "기타·학술활동",
-   "lat": 34.9832082,
-   "lng": 135.6776535,
-   "records": [
-    {
-     "date": "2025-08-05",
-     "category": "기타·학술활동",
-     "title": "교토대 페로브스카이트 강연과 SDGs 도시개발",
-     "summary": "교토대학교 가쓰라 캠퍼스에서 페로브스카이트 태양전지와 지속가능한 도시개발을 들은 강연 기록.",
-     "url": "https://www.instagram.com/p/DM-jc7JSxvk/",
-     "image": "thumbs/DM-jc7JSxvk.jpg"
-    }
-   ]
-  },
-  {
-   "id": 65,
-   "name": "한양대학교 도시대학원",
-   "locality": "서울특별시 성동구",
-   "region": "수도권",
-   "theme": "기타·학술활동",
-   "lat": 37.5569876,
-   "lng": 127.0470893,
-   "records": [
-    {
-     "date": "2026-03-08",
-     "category": "스마트시티•Urban AI",
-     "title": "피지컬 AI 로봇·자율주행이 바꾸는 도시설계",
-     "summary": "한국도시설계학회 동계 Camp에서 피지컬 AI·자율주행이 도시설계에 미칠 변화를 들은 기록.",
-     "url": "https://www.instagram.com/p/DVoK9U6EuPn/",
-     "image": "thumbs/DVoK9U6EuPn.jpg"
-    },
-    {
-     "date": "2025-09-02",
-     "category": "스마트시티•Urban AI",
-     "title": "도시설계와 AI, 도시 단위·설계 도구 두 갈래",
-     "summary": "한국도시설계학회 여름 캠프에서 AI 도시와 설계 도구로서의 AI를 정리한 수료 기록.",
-     "url": "https://www.instagram.com/p/DOFLervkg6l/",
-     "image": "thumbs/DOFLervkg6l.jpg"
-    }
-   ]
-  },
-  {
-   "id": 66,
-   "name": "서울대학교 환경대학원",
-   "locality": "서울특별시 관악구",
-   "region": "수도권",
-   "theme": "기타·학술활동",
-   "lat": 37.458115,
-   "lng": 126.9521607,
-   "records": [
-    {
-     "date": "2026-01-19",
-     "category": "기타·학술활동",
-     "title": "ODA 도시 지원과 런던·파리·서울 도시성 비교",
-     "summary": "USDL 공개포럼에서 ODA 도시 분야 전망과 런던·파리·서울의 도시성 차이를 들은 기록.",
-     "url": "https://www.instagram.com/p/DTr6ByLkjH2/",
-     "image": "thumbs/DTr6ByLkjH2.jpg"
-    },
-    {
-     "date": "2026-01-18",
-     "category": "기타·학술활동",
-     "title": "뉴스 속 재난과 도시 변화 과정의 번역·제도화",
-     "summary": "USDL 공개포럼에서 위험사회·재난 논의와 도시 변화의 번역·제도화 과정을 정리한 기록.",
-     "url": "https://www.instagram.com/p/DTpxNcvEvzk/",
-     "image": "thumbs/DTpxNcvEvzk.jpg"
-    },
-    {
-     "date": "2026-01-17",
-     "category": "기타·학술활동",
-     "title": "도시설계 전문영역의 미래와 복합화·공공성",
-     "summary": "USDL 공개포럼에서 도시설계 전문영역의 미래와 복합화·공공성 균형을 들은 기록.",
-     "url": "https://www.instagram.com/p/DTmxCYJkrzu/",
-     "image": "thumbs/DTmxCYJkrzu.jpg"
-    }
-   ]
-  },
-  {
-   "id": 67,
-   "name": "광운대학교",
-   "locality": "서울특별시 노원구",
-   "region": "수도권",
-   "theme": "기타·학술활동",
-   "lat": 37.6197648,
-   "lng": 127.0597566,
-   "records": [
-    {
-     "date": "2026-04-24",
-     "category": "교통•역세권 개발",
-     "title": "철도역세권 플레이스메이킹과 장기 가치상승 전략",
-     "summary": "춘계 학술대회 특별세션에서 철도역세권 플레이스메이킹과 장기 운영·가치 형성을 들은 기록.",
-     "url": "https://www.instagram.com/p/DXgp5FtEuDD/",
-     "image": "thumbs/DXgp5FtEuDD.jpg"
-    },
-    {
-     "date": "2026-04-23",
-     "category": "도시재생·장소성",
-     "title": "노원 베드타운 구조와 직주락 미래도시 구상",
-     "summary": "춘계 학술대회 기조강연에서 노원구 베드타운 구조와 직주락 미래도시 구상을 들은 기록.",
-     "url": "https://www.instagram.com/p/DXeZGDOkkVc/",
-     "image": "thumbs/DXeZGDOkkVc.jpg"
-    }
-   ]
   }
  ],
  "unmapped": [
+  {
+   "date": "2026-11-30",
+   "place": "서울역사박물관",
+   "category": "도시재생·장소성",
+   "title": "첫 도시기본계획 목표와 실제 성장의 간극",
+   "summary": "첫 서울도시기본계획의 목표와 실제 성장의 간극, 계획 수정의 필요성을 정리.",
+   "url": "https://www.instagram.com/p/DgW8Iu-EmyK/",
+   "image": "thumbs/DgW8Iu-EmyK.jpg"
+  },
+  {
+   "date": "2026-11-26",
+   "place": "서울역사박물관",
+   "category": "도시재생·장소성",
+   "title": "1966년 도시계획 전시와 시민 반응 되짚기",
+   "summary": "1966년 도시계획 전시와 시민 반응을 되짚은 대관람 기록.",
+   "url": "https://www.instagram.com/p/DgM18YTktJq/",
+   "image": "thumbs/DgM18YTktJq.jpg"
+  },
+  {
+   "date": "2026-11-13",
+   "place": "aT센터",
+   "category": "도시재생·장소성",
+   "title": "신속통합기획·모아타운과 생활 SOC 통합 배치",
+   "summary": "신속통합기획·모아타운 등 정비사업 제도와 생활 SOC 통합 배치 사례를 살핀 박람회 기록.",
+   "url": "https://www.instagram.com/p/Dgo1feKEgtj/",
+   "image": "thumbs/Dgo1feKEgtj.jpg"
+  },
+  {
+   "date": "2026-11-12",
+   "place": "서울역사박물관",
+   "category": "도시재생·장소성",
+   "title": "도시기본계획은 왜 필요한가, 서울 60년 심포지엄",
+   "summary": "서울역사박물관 심포지엄에서 도시기본계획의 필요성과 서울 공간구조 변천을 들은 기록.",
+   "url": "https://www.instagram.com/p/Dfn8eNnEsJX/",
+   "image": "thumbs/Dfn8eNnEsJX.jpg"
+  },
+  {
+   "date": "2026-10-06",
+   "place": "코엑스",
+   "category": "스마트시티•Urban AI",
+   "title": "AI 공공행정과 도시데이터, 연결과 통제 사이",
+   "summary": "AI 공공행정과 도시데이터 사례를 통해 스마트시티의 연결·통제를 정리한 전시 기록.",
+   "url": "https://www.instagram.com/p/DebLbCakuUm/",
+   "image": "thumbs/DebLbCakuUm.jpg"
+  },
+  {
+   "date": "2026-04-24",
+   "place": "광운대학교",
+   "category": "교통•역세권 개발",
+   "title": "철도역세권 플레이스메이킹과 장기 가치상승 전략",
+   "summary": "춘계 학술대회 특별세션에서 철도역세권 플레이스메이킹과 장기 운영·가치 형성을 들은 기록.",
+   "url": "https://www.instagram.com/p/DXgp5FtEuDD/",
+   "image": "thumbs/DXgp5FtEuDD.jpg"
+  },
+  {
+   "date": "2026-04-23",
+   "place": "광운대학교",
+   "category": "도시재생·장소성",
+   "title": "노원 베드타운 구조와 직주락 미래도시 구상",
+   "summary": "춘계 학술대회 기조강연에서 노원구 베드타운 구조와 직주락 미래도시 구상을 들은 기록.",
+   "url": "https://www.instagram.com/p/DXeZGDOkkVc/",
+   "image": "thumbs/DXeZGDOkkVc.jpg"
+  },
+  {
+   "date": "2026-03-08",
+   "place": "한양대학교 도시대학원",
+   "category": "스마트시티•Urban AI",
+   "title": "피지컬 AI 로봇·자율주행이 바꾸는 도시설계",
+   "summary": "한국도시설계학회 동계 Camp에서 피지컬 AI·자율주행이 도시설계에 미칠 변화를 들은 기록.",
+   "url": "https://www.instagram.com/p/DVoK9U6EuPn/",
+   "image": "thumbs/DVoK9U6EuPn.jpg"
+  },
+  {
+   "date": "2026-01-19",
+   "place": "서울대학교 환경대학원",
+   "category": "기타·학술활동",
+   "title": "ODA 도시 지원과 런던·파리·서울 도시성 비교",
+   "summary": "USDL 공개포럼에서 ODA 도시 분야 전망과 런던·파리·서울의 도시성 차이를 들은 기록.",
+   "url": "https://www.instagram.com/p/DTr6ByLkjH2/",
+   "image": "thumbs/DTr6ByLkjH2.jpg"
+  },
+  {
+   "date": "2026-01-18",
+   "place": "서울대학교 환경대학원",
+   "category": "기타·학술활동",
+   "title": "뉴스 속 재난과 도시 변화 과정의 번역·제도화",
+   "summary": "USDL 공개포럼에서 위험사회·재난 논의와 도시 변화의 번역·제도화 과정을 정리한 기록.",
+   "url": "https://www.instagram.com/p/DTpxNcvEvzk/",
+   "image": "thumbs/DTpxNcvEvzk.jpg"
+  },
+  {
+   "date": "2026-01-17",
+   "place": "서울대학교 환경대학원",
+   "category": "기타·학술활동",
+   "title": "도시설계 전문영역의 미래와 복합화·공공성",
+   "summary": "USDL 공개포럼에서 도시설계 전문영역의 미래와 복합화·공공성 균형을 들은 기록.",
+   "url": "https://www.instagram.com/p/DTmxCYJkrzu/",
+   "image": "thumbs/DTmxCYJkrzu.jpg"
+  },
+  {
+   "date": "2025-09-28",
+   "place": "서울도시건축전시관",
+   "category": "기타·학술활동",
+   "title": "비엔날레 수직녹지의 가치는 어떻게 잴까",
+   "summary": "서울도시건축비엔날레 작품을 둘러보며 수직녹지의 가치 측정을 고민한 답사.",
+   "url": "https://www.instagram.com/p/DPJjC9eEpGp/",
+   "image": "thumbs/DPJjC9eEpGp.jpg"
+  },
+  {
+   "date": "2025-09-27",
+   "place": "킨텍스",
+   "category": "교통•역세권 개발",
+   "title": "박람회에서 체험한 레벨 4 자율주행 차량",
+   "summary": "공간정보·도시기술 박람회에서 레벨 4 자율주행 차량을 체험한 기록.",
+   "url": "https://www.instagram.com/p/DPIIvvnEt_K/",
+   "image": "thumbs/DPIIvvnEt_K.jpg"
+  },
+  {
+   "date": "2025-09-02",
+   "place": "한양대학교 도시대학원",
+   "category": "스마트시티•Urban AI",
+   "title": "도시설계와 AI, 도시 단위·설계 도구 두 갈래",
+   "summary": "한국도시설계학회 여름 캠프에서 AI 도시와 설계 도구로서의 AI를 정리한 수료 기록.",
+   "url": "https://www.instagram.com/p/DOFLervkg6l/",
+   "image": "thumbs/DOFLervkg6l.jpg"
+  },
+  {
+   "date": "2025-08-05",
+   "place": "교토대학교 가쓰라 캠퍼스",
+   "category": "기타·학술활동",
+   "title": "교토대 페로브스카이트 강연과 SDGs 도시개발",
+   "summary": "교토대학교 가쓰라 캠퍼스에서 페로브스카이트 태양전지와 지속가능한 도시개발을 들은 강연 기록.",
+   "url": "https://www.instagram.com/p/DM-jc7JSxvk/",
+   "image": "thumbs/DM-jc7JSxvk.jpg"
+  },
+  {
+   "date": "2025-07-17",
+   "place": "벡스코",
+   "category": "스마트시티•Urban AI",
+   "title": "스마트시티 엑스포 디지털트윈·수요응답형 교통 전시",
+   "summary": "스마트시티 엑스포에서 디지털트윈과 수요응답형 교통 전시를 살펴본 후기.",
+   "url": "https://www.instagram.com/p/DMNeyItS1Sp/",
+   "image": "thumbs/DMNeyItS1Sp.jpg"
+  },
   {
    "date": "2025-02-09",
    "category": "기타·학술활동",
@@ -1294,6 +1149,51 @@
    "summary": "도시관측 챌린지 크루 참여와 오리엔테이션 참석 기록.",
    "url": "https://www.instagram.com/p/DF2AJSIS1A_/",
    "image": "thumbs/DF2AJSIS1A_.jpg"
+  },
+  {
+   "date": "2024-12-20",
+   "place": "서울도시건축전시관",
+   "category": "기타·학술활동",
+   "title": "신속통합기획, 공공성과 사업성은 함께 갈 수 있을까",
+   "summary": "신속통합기획 전시에서 공공성과 사업성의 균형, 시민참여 흐름을 확인.",
+   "url": "https://www.instagram.com/p/DEAToBxSeUG/",
+   "image": "thumbs/DEAToBxSeUG.jpg"
+  },
+  {
+   "date": "2024-09-04",
+   "place": "킨텍스",
+   "category": "스마트시티•Urban AI",
+   "title": "월드 스마트시티 엑스포 디지털트윈 활용 사례",
+   "summary": "월드 스마트시티 엑스포에서 디지털트윈 등 도시 기술 활용 사례를 살펴본 기록.",
+   "url": "https://www.instagram.com/p/C_lF2lOS0-O/",
+   "image": "thumbs/C_lF2lOS0-O.jpg"
+  },
+  {
+   "date": "2024-05-15",
+   "place": "코엑스",
+   "category": "기타·학술활동",
+   "title": "국토교통기술대전에서 만난 선로 없는 전기 트램",
+   "summary": "국토교통기술대전에서 선로 없는 전기 트램 등 교통·스마트시티 기술을 살펴본 기록.",
+   "url": "https://www.instagram.com/p/C6_mhuZSYY6/",
+   "image": "thumbs/C6_mhuZSYY6.jpg"
+  },
+  {
+   "date": "2024-05-11",
+   "place": "서울도시건축전시관",
+   "category": "기타·학술활동",
+   "title": "재개발 설계·도시 모형·건축상 전시 관람",
+   "summary": "재개발 설계와 도시 모형, 건축상 전시를 관람한 전시관 방문 기록.",
+   "url": "https://www.instagram.com/p/C61ce2HySZE/",
+   "image": "thumbs/C61ce2HySZE.jpg"
+  },
+  {
+   "date": "2024-01-24",
+   "place": "토지주택박물관",
+   "category": "신도시",
+   "title": "한국형 신도시와 아파트 주거의 발전 과정",
+   "summary": "한국형 신도시와 아파트 주거의 발전 과정을 살펴본 박물관 관람 기록.",
+   "url": "https://www.instagram.com/p/C2fJFIxLBMu/",
+   "image": "thumbs/C2fJFIxLBMu.jpg"
   }
  ]
 }
