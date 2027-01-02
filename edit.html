@@ -55,13 +55,27 @@
   .savebar .inner{max-width:860px;margin:0 auto;display:flex;gap:10px;align-items:center}
   .savebar .primary{flex:1;min-width:130px}
   #dirtyNote{font-size:13px;font-weight:700;color:#8a5a00;line-height:1.45}
+  .geobox{border:1px solid #dbe4f2;border-radius:12px;padding:12px;margin-top:12px;background:#f7faff}
+  .geobox h3{margin:0 0 4px;font-size:15px}
+  .georow{display:flex;gap:8px;margin-top:8px}
+  .georow input,.georow select{flex:1;min-width:0}
+  .georow button{flex:0 0 auto}
+  .georesults{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+  .georesults button{text-align:left;background:#fff;border:1px solid #ccd6e4;padding:10px 12px;
+    font-size:14px;line-height:1.45;color:#223}
+  .georesults button:hover{border-color:#1644D6}
+  .georesults .coords{display:block;font-size:12px;color:#5a6a80;margin-top:2px}
+  .geonote{font-size:13px;color:#5a6a80;line-height:1.6;margin-top:8px}
+  .geonote b{color:#1644D6}
+  .coordgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:560px){.coordgrid{grid-template-columns:1fr}}
   .hidden{display:none!important}
 </style>
 </head>
 <body>
 <header>
   <h1>urban_hoh map 편집</h1>
-  <p>요약·카테고리(복수 선택)·썸네일을 직접 수정하는 호스트 전용 페이지</p>
+  <p>요약·카테고리(복수 선택)·썸네일·장소 위치(주소 검색)를 직접 수정하는 호스트 전용 페이지</p>
 </header>
 <main>
   <section class="card" id="tokenCard">
@@ -187,6 +201,130 @@
     return wrap;
   }
 
+  // ---- 주소 → 좌표 (OpenStreetMap Nominatim, 키 불필요) ----
+  // 버튼을 눌렀을 때만 1회 조회한다(Nominatim 이용 정책: 초당 1회 이하).
+  // 한국어 도로명 주소·장소명은 대체로 잡히지만, 건물 번호가 지도에 없으면
+  // 결과가 없을 수 있어 단계적으로 단순화해 다시 조회한다.
+  function parseCoords(q){
+    var m=/^\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*$/.exec(q||"");
+    if(!m) return null;
+    var lat=parseFloat(m[1]), lng=parseFloat(m[2]);
+    if(lat<-90||lat>90||lng<-180||lng>180) return null;
+    return {lat:lat,lng:lng,display_name:lat+", "+lng,address:{}};
+  }
+  function nominatim(q){
+    var url="https://nominatim.openstreetmap.org/search?format=jsonv2&limit=5"+
+      "&addressdetails=1&accept-language=ko&q="+encodeURIComponent(q);
+    return fetch(url,{headers:{"Accept":"application/json"}}).then(function(res){
+      if(!res.ok) throw new Error("주소 검색 실패 ("+res.status+")");
+      return res.json();
+    }).then(function(list){
+      return (list||[]).map(function(x){
+        return {lat:parseFloat(x.lat),lng:parseFloat(x.lon),
+          display_name:x.display_name||"",name:x.name||"",address:x.address||{}};
+      }).filter(function(x){return isFinite(x.lat)&&isFinite(x.lng);});
+    });
+  }
+  function geocode(q){
+    q=String(q||"").trim();
+    if(!q) return Promise.reject(new Error("주소나 장소명을 입력해주세요."));
+    var direct=parseCoords(q);
+    if(direct) return Promise.resolve([direct]);
+    var tries=[q];
+    var noParen=q.replace(/\([^)]*\)/g," ").replace(/\s+/g," ").trim();
+    if(noParen&&noParen!==q) tries.push(noParen);
+    // "…로 123" 건물 번호가 지도에 없으면 도로명까지만으로 재조회
+    var noNumber=noParen.replace(/\s+\d+(?:-\d+)?\s*$/,"").trim();
+    if(noNumber&&tries.indexOf(noNumber)===-1) tries.push(noNumber);
+    var chain=Promise.resolve([]);
+    tries.forEach(function(t){
+      chain=chain.then(function(found){
+        if(found.length) return found;
+        return nominatim(t);
+      });
+    });
+    return chain;
+  }
+  function localityOf(result){
+    var a=result.address||{};
+    var parts=[a.state,a.city||a.county,a.borough||a.city_district].filter(Boolean);
+    // display_name은 "장소명, 번지, 도로, 동, 구, 시, 도, 우편번호, 국가" 순이라
+    // 주소 구성요소가 비면 뒤쪽 행정구역만 골라 쓴다.
+    if(!parts.length && result.display_name){
+      var segs=result.display_name.split(",").map(function(s){return s.trim();})
+        .filter(function(s){return s&&!/^\d{5}$/.test(s)&&s!=="대한민국";});
+      parts=segs.slice(-3).reverse();
+    }
+    return parts.join(" ");
+  }
+  function regionOf(result){
+    var s=(result.display_name||"")+" "+localityOf(result);
+    if(/홍콩|Hong Kong/i.test(s)) return "홍콩";
+    if(/필리핀|Philippines|세부|Cebu/i.test(s)) return "필리핀";
+    if(/일본|Japan|도쿄|오사카|교토|요코하마|지바|가나가와/i.test(s)) return "일본";
+    if(/부산|대구|울산|경상|포항|진주/.test(s)) return "영남";
+    if(/광주|전라|제주/.test(s)) return "호남·제주";
+    if(/대전|세종|충청/.test(s)) return "충청";
+    if(/강원/.test(s)) return "강원";
+    return "수도권";
+  }
+  // 주소 입력 + 검색 버튼 + 후보 목록 UI. 후보를 고르면 onPick(result)가 불린다.
+  function geocodeBox(title,hint,onPick){
+    var box=document.createElement("div"); box.className="geobox";
+    var h=document.createElement("h3"); h.textContent=title; box.appendChild(h);
+    var note=document.createElement("div"); note.className="geonote"; note.textContent=hint;
+    box.appendChild(note);
+    var row=document.createElement("div"); row.className="georow";
+    var inp=document.createElement("input"); inp.type="text";
+    inp.placeholder="예: 서울특별시 종로구 새문안로 55 / 서울역사박물관 / 37.5704, 126.9705";
+    inp.autocomplete="off";
+    var btn=document.createElement("button"); btn.type="button";
+    btn.className="ghost"; btn.textContent="주소 찾기";
+    row.appendChild(inp); row.appendChild(btn); box.appendChild(row);
+    var results=document.createElement("div"); results.className="georesults";
+    box.appendChild(results);
+    var status=document.createElement("div"); status.className="geonote";
+    box.appendChild(status);
+    function search(){
+      btn.disabled=true; btn.textContent="찾는 중…";
+      results.innerHTML=""; status.textContent="";
+      geocode(inp.value).then(function(list){
+        if(!list.length){
+          status.textContent="결과가 없어요. 도로명 주소나 장소명만으로 다시 시도해 보세요. "+
+            "해외 장소는 현지어·영문 이름(예: 京都大学)이 잘 잡히고, "+
+            "지도 앱에서 복사한 좌표(위도, 경도)를 그대로 붙여넣어도 됩니다.";
+          return;
+        }
+        status.textContent="맞는 위치를 골라주세요.";
+        list.forEach(function(r){
+          var b=document.createElement("button"); b.type="button";
+          b.innerHTML=esc(r.display_name)+'<span class="coords">위도 '+
+            r.lat.toFixed(6)+" · 경도 "+r.lng.toFixed(6)+"</span>";
+          b.addEventListener("click",function(){
+            results.innerHTML="";
+            status.innerHTML="선택됨: <b>"+esc(r.display_name)+"</b> (위도 "+
+              r.lat.toFixed(6)+", 경도 "+r.lng.toFixed(6)+")";
+            onPick(r,inp.value.trim());
+          });
+          results.appendChild(b);
+        });
+      }).catch(function(e){
+        status.textContent=e.message||"주소 검색에 실패했어요.";
+      }).finally(function(){
+        btn.disabled=false; btn.textContent="주소 찾기";
+      });
+    }
+    btn.addEventListener("click",search);
+    inp.addEventListener("keydown",function(e){
+      if(e.key==="Enter"){ e.preventDefault(); search(); }
+    });
+    box._setQuery=function(v){ inp.value=v||""; };
+    return box;
+  }
+  function nextPlaceId(){
+    return data.places.reduce(function(m,p){return Math.max(m,p.id||0);},0)+1;
+  }
+
   function shortcodeOf(r){
     if(!r) return null;
     var m=/thumbs\/([^\/]+)\.jpg/.exec(r.image||"");
@@ -285,11 +423,121 @@
     div.appendChild(field("요약 (지도에는 표시 안 됨)",ta));
     return div;
   }
+  // 기존 장소의 핀 위치 수정: 주소 검색으로 좌표를 바꾸거나 숫자로 직접 조정
+  function placeLocationEl(p){
+    var wrap=document.createElement("div");
+    var current=document.createElement("div"); current.className="geonote";
+    function showCurrent(){
+      current.innerHTML="현재 핀: <b>위도 "+Number(p.lat).toFixed(6)+
+        ", 경도 "+Number(p.lng).toFixed(6)+"</b>"+
+        (p.address ? "<br>저장된 주소: "+esc(p.address) : "");
+    }
+    showCurrent();
+    var box=geocodeBox("위치 (주소로 핀 옮기기)",
+      "주소나 장소명을 입력해 찾은 후보를 고르면 이 장소의 핀이 그 좌표로 옮겨져요. "+
+      "저장하기를 눌러야 지도에 반영됩니다.",
+      function(r,query){
+        p.lat=r.lat; p.lng=r.lng;
+        p.address=query||r.display_name;
+        latIn.value=r.lat; lngIn.value=r.lng;
+        showCurrent(); markDirty();
+        els.dirtyNote.textContent="위치 변경됨 — 저장하면 반영돼요.";
+      });
+    if(p.address) box._setQuery(p.address);
+    box.appendChild(current);
+    var coordGrid=document.createElement("div"); coordGrid.className="coordgrid";
+    var latIn=document.createElement("input"); latIn.type="text";
+    latIn.inputMode="decimal"; latIn.value=p.lat;
+    var lngIn=document.createElement("input"); lngIn.type="text";
+    lngIn.inputMode="decimal"; lngIn.value=p.lng;
+    function applyManual(){
+      var lat=parseFloat(latIn.value), lng=parseFloat(lngIn.value);
+      if(isFinite(lat)&&lat>=-90&&lat<=90&&isFinite(lng)&&lng>=-180&&lng<=180){
+        p.lat=lat; p.lng=lng; showCurrent(); markDirty();
+      }
+    }
+    latIn.addEventListener("change",applyManual);
+    lngIn.addEventListener("change",applyManual);
+    coordGrid.appendChild(field("위도 (직접 입력)",latIn));
+    coordGrid.appendChild(field("경도 (직접 입력)",lngIn));
+    box.appendChild(coordGrid);
+    wrap.appendChild(box);
+    return wrap;
+  }
+  // 지도 밖 기록을 지도에 올리기: 새 장소를 만들거나 기존 장소에 넣기
+  function unmappedPlaceEl(r){
+    var wrap=document.createElement("div");
+    var box=geocodeBox("지도에 올리기 (장소 만들기)",
+      "장소 이름과 주소를 입력해 후보를 고르면 새 장소가 만들어지고 이 기록이 그 핀에 들어가요. "+
+      "동네·지역과 권역은 비워두면 주소에서 자동으로 채웁니다.",
+      function(result,query){
+        var name=nameIn.value.trim()||result.name||
+          (result.display_name||"").split(",")[0].trim()||r.title||"새 장소";
+        var place={
+          id:nextPlaceId(),
+          name:name,
+          locality:localityIn.value.trim()||localityOf(result),
+          region:regionSel.value||regionOf(result),
+          theme:packValue(asArray(r.category).length?asArray(r.category):["기타·학술활동"]),
+          lat:result.lat, lng:result.lng,
+          address:query||result.display_name,
+          records:[r]
+        };
+        data.places.push(place);
+        data.unmapped=data.unmapped.filter(function(x){return x!==r;});
+        markDirty();
+        els.dirtyNote.textContent="‘"+name+"’ 장소가 만들어졌어요 — 저장하면 지도에 반영돼요.";
+        render();
+      });
+    var grid=document.createElement("div"); grid.className="grid";
+    var nameIn=document.createElement("input"); nameIn.type="text";
+    nameIn.placeholder="예: 교토대학교";
+    var localityIn=document.createElement("input"); localityIn.type="text";
+    localityIn.placeholder="비우면 주소에서 자동";
+    var regionSel=document.createElement("select");
+    ["","수도권","영남","호남·제주","충청","강원","일본","홍콩","필리핀"].forEach(function(v){
+      var o=document.createElement("option"); o.value=v;
+      o.textContent=v||"권역 자동"; regionSel.appendChild(o);
+    });
+    grid.appendChild(field("장소 이름",nameIn));
+    grid.appendChild(field("동네·지역",localityIn));
+    grid.appendChild(field("권역",regionSel));
+    // 이름·지역·권역 입력을 주소 검색칸보다 앞에 둔다
+    box.insertBefore(grid,box.children[2]);
+    wrap.appendChild(box);
+    if(data.places.length){
+      var exist=document.createElement("div"); exist.className="geobox";
+      var h=document.createElement("h3"); h.textContent="기존 장소에 넣기";
+      exist.appendChild(h);
+      var row=document.createElement("div"); row.className="georow";
+      var sel=document.createElement("select");
+      data.places.slice().sort(function(a,b){return a.name.localeCompare(b.name,"ko");})
+        .forEach(function(p){
+          var o=document.createElement("option"); o.value=String(p.id);
+          o.textContent=p.name+(p.locality?" ("+p.locality+")":"");
+          sel.appendChild(o);
+        });
+      var btn=document.createElement("button"); btn.type="button";
+      btn.className="ghost"; btn.textContent="이 장소에 넣기";
+      btn.addEventListener("click",function(){
+        var target=data.places.filter(function(p){return String(p.id)===sel.value;})[0];
+        if(!target) return;
+        target.records.push(r);
+        data.unmapped=data.unmapped.filter(function(x){return x!==r;});
+        markDirty();
+        els.dirtyNote.textContent="‘"+target.name+"’에 기록을 넣었어요 — 저장하면 반영돼요.";
+        render();
+      });
+      row.appendChild(sel); row.appendChild(btn); exist.appendChild(row);
+      wrap.appendChild(exist);
+    }
+    return wrap;
+  }
   function render(){
     var q=els.search.value.trim().toLowerCase();
     els.placeList.innerHTML=""; els.unmappedList.innerHTML="";
     data.places.forEach(function(p){
-      var hay=(p.name+" "+(p.locality||"")+" "+asArray(p.theme).join(" ")+" "+
+      var hay=(p.name+" "+(p.locality||"")+" "+(p.address||"")+" "+asArray(p.theme).join(" ")+" "+
         p.records.map(function(r){return asArray(r.category).join(" ")+" "+(r.title||"")+" "+(r.summary||"");}).join(" ")).toLowerCase();
       if(q && hay.indexOf(q)===-1) return;
       var det=document.createElement("details"); det.className="place";
@@ -302,9 +550,11 @@
       var grid=document.createElement("div"); grid.className="grid";
       grid.appendChild(field("장소 이름",textInput(p.name,function(v){p.name=v;})));
       grid.appendChild(field("동네·지역",textInput(p.locality,function(v){p.locality=v;})));
+      grid.appendChild(field("권역",textInput(p.region,function(v){p.region=v;})));
       grid.appendChild(field("카테고리(테마) (복수 선택 가능)",
         categoryCheckboxes(p.theme,function(v){p.theme=v;}),true));
       body.appendChild(grid);
+      body.appendChild(placeLocationEl(p));
       p.records.forEach(function(r){ body.appendChild(recordEl(r)); });
       det.appendChild(body);
       els.placeList.appendChild(det);
@@ -313,6 +563,7 @@
       var hay=(asArray(r.category).join(" ")+" "+(r.title||"")+" "+(r.summary||"")).toLowerCase();
       if(q && hay.indexOf(q)===-1) return;
       els.unmappedList.appendChild(recordEl(r));
+      els.unmappedList.appendChild(unmappedPlaceEl(r));
     });
   }
 
