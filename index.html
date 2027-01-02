@@ -753,7 +753,7 @@
   });
 
   function buildChips(){
-    /* 순서: 전체 초기화 · 지역 · 연도 | 카테고리 (탐색 축을 앞에, 주제 칩을 뒤에) */
+    /* 순서: 전체 초기화 · 카테고리 | 지역 · 연도 (주제 칩을 앞에, 탐색 축을 뒤에, 연도는 맨 뒤) */
     var allBtn=document.createElement("button");
     allBtn.type="button"; allBtn.className="chip chip-all on"; allBtn.title="모든 필터 초기화";
     allBtn.setAttribute("aria-pressed","true");
@@ -767,6 +767,27 @@
     els.chiprow.appendChild(allBtn);
     var counts={};
     state.places.forEach(function(p){var seen={};p.records.forEach(function(r){catsOf(r).forEach(function(t){if(!seen[t]){seen[t]=1;counts[t]=(counts[t]||0)+1;}});});}); /* 칩 숫자는 해당 카테고리 기록이 있는 장소 수 */
+    Object.keys(THEME_COLORS).filter(function(t){return counts[t];})
+      .concat(Object.keys(counts).filter(function(t){return !THEME_COLORS[t];}))
+      .forEach(function(t){
+        var b=document.createElement("button");
+        b.type="button"; b.className="chip on"; b.dataset.theme=t; b.style.borderColor=colorOf(t);
+        b.setAttribute("aria-pressed","true");
+        b.title=t+" 기록이 있는 장소 "+counts[t]+"곳";
+        b.innerHTML='<span class="dot" style="background:'+colorOf(t)+'"></span>'+esc(t)+
+                    ' <span class="n">'+counts[t]+'곳</span>';
+        b.addEventListener("click",function(){
+          if(state.themes.has(t)) state.themes.delete(t); else state.themes.add(t);
+          els.chiprow.querySelectorAll("button.chip[data-theme]").forEach(function(c){
+            var on=!state.themes.size||state.themes.has(c.dataset.theme);
+            c.classList.toggle("on",on); c.setAttribute("aria-pressed",on?"true":"false"); });
+          refreshMarkers();
+        });
+        els.chiprow.appendChild(b);
+      });
+    var divider=document.createElement("span"); divider.className="chip-divider";
+    divider.setAttribute("aria-hidden","true");
+    els.chiprow.appendChild(divider);
     /* 지역 드롭다운 */
     var regionCounts={};
     state.places.forEach(function(p){regionCounts[p.region]=(regionCounts[p.region]||0)+1;});
@@ -805,27 +826,6 @@
       });
       els.chiprow.appendChild(seg);
     })();
-    var divider=document.createElement("span"); divider.className="chip-divider";
-    divider.setAttribute("aria-hidden","true");
-    els.chiprow.appendChild(divider);
-    Object.keys(THEME_COLORS).filter(function(t){return counts[t];})
-      .concat(Object.keys(counts).filter(function(t){return !THEME_COLORS[t];}))
-      .forEach(function(t){
-        var b=document.createElement("button");
-        b.type="button"; b.className="chip on"; b.dataset.theme=t; b.style.borderColor=colorOf(t);
-        b.setAttribute("aria-pressed","true");
-        b.title=t+" 기록이 있는 장소 "+counts[t]+"곳";
-        b.innerHTML='<span class="dot" style="background:'+colorOf(t)+'"></span>'+esc(t)+
-                    ' <span class="n">'+counts[t]+'곳</span>';
-        b.addEventListener("click",function(){
-          if(state.themes.has(t)) state.themes.delete(t); else state.themes.add(t);
-          els.chiprow.querySelectorAll("button.chip[data-theme]").forEach(function(c){
-            var on=!state.themes.size||state.themes.has(c.dataset.theme);
-            c.classList.toggle("on",on); c.setAttribute("aria-pressed",on?"true":"false"); });
-          refreshMarkers();
-        });
-        els.chiprow.appendChild(b);
-      });
     updateControlsTop();
   }
   /* 상단 바 높이에 맞춰 지도 버튼 위치 갱신(칩 줄바꿈·화면 폭 변화 대응) */
